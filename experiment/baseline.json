@@ -1,0 +1,527 @@
+{
+  "validation": {
+    "groups": {
+      "context": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "wording": {
+        "total": 33,
+        "valid": 33,
+        "rejected": 33,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 77,
+        "valid": 77,
+        "rejected": 77,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 72,
+        "valid": 0,
+        "rejected": 72,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 20,
+        "valid": 20,
+        "rejected": 20,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "please compute the sum of 83 and -56",
+        "expected": 27,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of -24 and 29",
+        "expected": 5,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 12 and 75",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of -79 and 3",
+        "expected": -76,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework compute the sum of 19 and 46",
+        "expected": 65,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 20 and 47",
+        "expected": 67,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of -76 and -7",
+        "expected": -83,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of -80 and -41",
+        "expected": -121,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework compute the sum of -59 and -39",
+        "expected": -98,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 86 and 24",
+        "expected": 110,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 50 and 40",
+        "expected": 90,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 15 and 72",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please compute the sum of -28 and -8",
+        "expected": -36,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of -29 and 65",
+        "expected": 36,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "compute the sum of 14 and -47",
+        "expected": -33,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please combine -68 with 51",
+        "expected": -17,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 35 with -38",
+        "expected": -3,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 87 with -41",
+        "expected": 46,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine -65 with -54",
+        "expected": -119,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework combine -47 with -85",
+        "expected": -132,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 56 with 74",
+        "expected": 130,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 23 with -64",
+        "expected": -41,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 50 with -34",
+        "expected": 16,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework combine 80 with 62",
+        "expected": 142,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 87 with 78",
+        "expected": 165,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 6 with -29",
+        "expected": -23,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 28 with -81",
+        "expected": -53,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please combine -34 with 5",
+        "expected": -29,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 26 with -77",
+        "expected": -51,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "combine 29 with -77",
+        "expected": -48,
+        "status": 1,
+        "output": null
+      }
+    ]
+  },
+  "test": {
+    "groups": {
+      "legacy": {
+        "total": 36,
+        "valid": 36,
+        "rejected": 0,
+        "exact": 36,
+        "execution": 36,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "new_values": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 0,
+        "exact": 72,
+        "execution": 72,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "context": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 72,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "wording": {
+        "total": 88,
+        "valid": 88,
+        "rejected": 88,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 110,
+        "valid": 110,
+        "rejected": 110,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 168,
+        "valid": 0,
+        "rejected": 168,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "negated": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "unsupported": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "oov": {
+        "total": 40,
+        "valid": 0,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "combinations": {
+        "total": 64,
+        "valid": 64,
+        "rejected": 64,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 30,
+        "exact": 10,
+        "execution": 10,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      },
+      "arithmetic": {
+        "total": 42,
+        "valid": 42,
+        "rejected": 0,
+        "exact": 42,
+        "execution": 42,
+        "silent_wrong": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "please find the sum of -90 and 79",
+        "expected": -11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 5 and -71",
+        "expected": -66,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -38 and -16",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -76 and -39",
+        "expected": -115,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework find the sum of 15 and 45",
+        "expected": 60,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -48 and 54",
+        "expected": 6,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -63 and -89",
+        "expected": -152,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 56 and 19",
+        "expected": 75,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework find the sum of -15 and -63",
+        "expected": -78,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -61 and -73",
+        "expected": -134,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -28 and 72",
+        "expected": 44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 32 and 38",
+        "expected": 70,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please find the sum of -65 and 86",
+        "expected": 21,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -64 and -66",
+        "expected": -130,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -73 and -84",
+        "expected": -157,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add 74 and 20",
+        "expected": 94,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -10 and 61",
+        "expected": 51,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -78 and 52",
+        "expected": -26,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 66 and 84",
+        "expected": 150,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework what do you get when you add -50 and 21",
+        "expected": -29,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 83 and -18",
+        "expected": 65,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -75 and -24",
+        "expected": -99,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 20 and -74",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework what do you get when you add 25 and 83",
+        "expected": 108,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -2 and -8",
+        "expected": -10,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 47 and -54",
+        "expected": -7,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -76 and 32",
+        "expected": -44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add -36 and 47",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 82 and 5",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 65 and -54",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      }
+    ]
+  }
+}
