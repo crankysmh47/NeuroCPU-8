@@ -1,0 +1,1398 @@
+{
+  "seed": 336,
+  "target_counts": {
+    "training": 25600,
+    "negative": 3600,
+    "unique": 128,
+    "unique_valid": 102
+  },
+  "vocabulary": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "@": 2,
+    "add": 3,
+    "adding": 4,
+    "adds": 5,
+    "after": 6,
+    "and": 7,
+    "answer": 8,
+    "as": 9,
+    "away": 10,
+    "below": 11,
+    "boost": 12,
+    "by": 13,
+    "calculate": 14,
+    "can": 15,
+    "combine": 16,
+    "decrease": 17,
+    "deduct": 18,
+    "difference": 19,
+    "divide": 20,
+    "divided": 21,
+    "divides": 22,
+    "dividing": 23,
+    "division": 24,
+    "divisor": 25,
+    "do": 26,
+    "does": 27,
+    "double": 28,
+    "doubles": 29,
+    "equal": 30,
+    "find": 31,
+    "fit": 32,
+    "from": 33,
+    "get": 34,
+    "gets": 35,
+    "go": 36,
+    "goes": 37,
+    "half": 38,
+    "halve": 39,
+    "halves": 40,
+    "how": 41,
+    "increase": 42,
+    "into": 43,
+    "is": 44,
+    "left": 45,
+    "less": 46,
+    "many": 47,
+    "minus": 48,
+    "mod": 49,
+    "modulo": 50,
+    "multiplies": 51,
+    "multiply": 52,
+    "multiplying": 53,
+    "never": 54,
+    "not": 55,
+    "numbers": 56,
+    "of": 57,
+    "often": 58,
+    "or": 59,
+    "out": 60,
+    "over": 61,
+    "parts": 62,
+    "plus": 63,
+    "product": 64,
+    "quotient": 65,
+    "reduce": 66,
+    "remainder": 67,
+    "remains": 68,
+    "remove": 69,
+    "result": 70,
+    "returns": 71,
+    "split": 72,
+    "subtract": 73,
+    "subtracted": 74,
+    "subtracting": 75,
+    "subtracts": 76,
+    "sum": 77,
+    "sums": 78,
+    "take": 79,
+    "taking": 80,
+    "the": 81,
+    "then": 82,
+    "times": 83,
+    "to": 84,
+    "together": 85,
+    "total": 86,
+    "totals": 87,
+    "triple": 88,
+    "triples": 89,
+    "two": 90,
+    "unknown": 91,
+    "use": 92,
+    "what": 93,
+    "when": 94,
+    "whole": 95,
+    "with": 96,
+    "you": 97
+  },
+  "models": {
+    "12x32": {
+      "parameters": 5988,
+      "epoch": 1,
+      "validation": {
+        "groups": {
+          "context": {
+            "total": 40,
+            "valid": 40,
+            "rejected": 8,
+            "exact": 28,
+            "execution": 28,
+            "silent_wrong": 4,
+            "wrong_result": 4,
+            "unsafe_accept": 0
+          },
+          "wording": {
+            "total": 33,
+            "valid": 33,
+            "rejected": 11,
+            "exact": 22,
+            "execution": 22,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 77,
+            "valid": 77,
+            "rejected": 11,
+            "exact": 55,
+            "execution": 56,
+            "silent_wrong": 10,
+            "wrong_result": 10,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 72,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 16,
+            "wrong_result": 16,
+            "unsafe_accept": 16
+          },
+          "reusable": {
+            "total": 20,
+            "valid": 20,
+            "rejected": 20,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          }
+        },
+        "examples": [
+          {
+            "text": "please compute the sum of 83 and -56",
+            "expected": 27,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -24 and 29",
+            "expected": 5,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 12 and 75",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -79 and 3",
+            "expected": -76,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework compute the sum of 19 and 46",
+            "expected": 65,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 20 and 47",
+            "expected": 67,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -76 and -7",
+            "expected": -83,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -80 and -41",
+            "expected": -121,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework compute the sum of -59 and -39",
+            "expected": -98,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 86 and 24",
+            "expected": 110,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 50 and 40",
+            "expected": 90,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 15 and 72",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please compute the sum of -28 and -8",
+            "expected": -36,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -29 and 65",
+            "expected": 36,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 14 and -47",
+            "expected": -33,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please compute -13 divided by 22",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -44 divided by -20",
+            "expected": 2,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -36 divided by 14",
+            "expected": -2,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute 66 divided by 54",
+            "expected": 1,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework compute -9 divided by 0",
+            "expected": null,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute 32 divided by -58",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -69 divided by 49",
+            "expected": -1,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -78 divided by -52",
+            "expected": 1,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework compute 74 divided by 20",
+            "expected": 3,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -43 divided by -51",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -79 divided by 40",
+            "expected": -1,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute 77 divided by 80",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please compute -35 divided by 43",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -67 divided by -51",
+            "expected": 1,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute -22 divided by 43",
+            "expected": 0,
+            "status": 1,
+            "output": null
+          }
+        ],
+        "v1_path": 0,
+        "semantic": {
+          "correct": 156,
+          "valid": 186,
+          "reject": 24,
+          "invalid": 72,
+          "classes": {
+            "ADD": {
+              "correct": 25,
+              "total": 40
+            },
+            "SUB": {
+              "correct": 15,
+              "total": 15
+            },
+            "RSUB": {
+              "correct": 30,
+              "total": 30
+            },
+            "MUL": {
+              "correct": 25,
+              "total": 25
+            },
+            "DIV": {
+              "correct": 15,
+              "total": 15
+            },
+            "RDIV": {
+              "correct": 15,
+              "total": 15
+            },
+            "MOD": {
+              "correct": 15,
+              "total": 15
+            },
+            "RMOD": {
+              "correct": 0,
+              "total": 15
+            },
+            "DOUBLE": {
+              "correct": 6,
+              "total": 6
+            },
+            "TRIPLE": {
+              "correct": 6,
+              "total": 6
+            },
+            "HALF": {
+              "correct": 4,
+              "total": 4
+            },
+            "REJECT": {
+              "correct": 24,
+              "total": 72
+            }
+          }
+        }
+      },
+      "curve": [
+        [
+          1,
+          0.04938,
+          105,
+          46
+        ],
+        [
+          2,
+          0.00742,
+          105,
+          62
+        ],
+        [
+          3,
+          0.004,
+          105,
+          62
+        ],
+        [
+          4,
+          0.00216,
+          105,
+          62
+        ],
+        [
+          5,
+          0.0014,
+          105,
+          62
+        ],
+        [
+          6,
+          0.00108,
+          105,
+          62
+        ],
+        [
+          7,
+          0.00083,
+          105,
+          62
+        ],
+        [
+          8,
+          0.00068,
+          105,
+          62
+        ],
+        [
+          9,
+          0.00059,
+          105,
+          62
+        ],
+        [
+          10,
+          0.00048,
+          105,
+          62
+        ],
+        [
+          11,
+          0.00043,
+          105,
+          62
+        ],
+        [
+          12,
+          0.00037,
+          105,
+          62
+        ],
+        [
+          13,
+          0.00031,
+          105,
+          62
+        ],
+        [
+          14,
+          0.00029,
+          105,
+          62
+        ]
+      ]
+    },
+    "16x48": {
+      "parameters": 11660,
+      "epoch": 1,
+      "validation": {
+        "groups": {
+          "context": {
+            "total": 40,
+            "valid": 40,
+            "rejected": 8,
+            "exact": 20,
+            "execution": 20,
+            "silent_wrong": 12,
+            "wrong_result": 12,
+            "unsafe_accept": 0
+          },
+          "wording": {
+            "total": 33,
+            "valid": 33,
+            "rejected": 11,
+            "exact": 11,
+            "execution": 11,
+            "silent_wrong": 11,
+            "wrong_result": 11,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 77,
+            "valid": 77,
+            "rejected": 11,
+            "exact": 44,
+            "execution": 46,
+            "silent_wrong": 21,
+            "wrong_result": 20,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 72,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 16,
+            "wrong_result": 16,
+            "unsafe_accept": 16
+          },
+          "reusable": {
+            "total": 20,
+            "valid": 20,
+            "rejected": 20,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          }
+        },
+        "examples": [
+          {
+            "text": "please compute the sum of 83 and -56",
+            "expected": 27,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -24 and 29",
+            "expected": 5,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 12 and 75",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -79 and 3",
+            "expected": -76,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework compute the sum of 19 and 46",
+            "expected": 65,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 20 and 47",
+            "expected": 67,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -76 and -7",
+            "expected": -83,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -80 and -41",
+            "expected": -121,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework compute the sum of -59 and -39",
+            "expected": -98,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 86 and 24",
+            "expected": 110,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 50 and 40",
+            "expected": 90,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 15 and 72",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please compute the sum of -28 and -8",
+            "expected": -36,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of -29 and 65",
+            "expected": 36,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "compute the sum of 14 and -47",
+            "expected": -33,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please combine -68 with 51",
+            "expected": -17,
+            "status": 7,
+            "output": -1
+          },
+          {
+            "text": "combine 35 with -38",
+            "expected": -3,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 87 with -41",
+            "expected": 46,
+            "status": 7,
+            "output": -2
+          },
+          {
+            "text": "combine -65 with -54",
+            "expected": -119,
+            "status": 7,
+            "output": 1
+          },
+          {
+            "text": "for my homework combine -47 with -85",
+            "expected": -132,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 56 with 74",
+            "expected": 130,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 23 with -64",
+            "expected": -41,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 50 with -34",
+            "expected": 16,
+            "status": 7,
+            "output": -1
+          },
+          {
+            "text": "please for my homework combine 80 with 62",
+            "expected": 142,
+            "status": 7,
+            "output": 1
+          },
+          {
+            "text": "combine 87 with 78",
+            "expected": 165,
+            "status": 7,
+            "output": 1
+          },
+          {
+            "text": "combine 6 with -29",
+            "expected": -23,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 28 with -81",
+            "expected": -53,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "please combine -34 with 5",
+            "expected": -29,
+            "status": 7,
+            "output": -6
+          },
+          {
+            "text": "combine 26 with -77",
+            "expected": -51,
+            "status": 7,
+            "output": 0
+          },
+          {
+            "text": "combine 29 with -77",
+            "expected": -48,
+            "status": 7,
+            "output": 0
+          }
+        ],
+        "v1_path": 0,
+        "semantic": {
+          "correct": 141,
+          "valid": 186,
+          "reject": 24,
+          "invalid": 72,
+          "classes": {
+            "ADD": {
+              "correct": 25,
+              "total": 40
+            },
+            "SUB": {
+              "correct": 15,
+              "total": 15
+            },
+            "RSUB": {
+              "correct": 30,
+              "total": 30
+            },
+            "MUL": {
+              "correct": 25,
+              "total": 25
+            },
+            "DIV": {
+              "correct": 15,
+              "total": 15
+            },
+            "RDIV": {
+              "correct": 0,
+              "total": 15
+            },
+            "MOD": {
+              "correct": 15,
+              "total": 15
+            },
+            "RMOD": {
+              "correct": 0,
+              "total": 15
+            },
+            "DOUBLE": {
+              "correct": 6,
+              "total": 6
+            },
+            "TRIPLE": {
+              "correct": 6,
+              "total": 6
+            },
+            "HALF": {
+              "correct": 4,
+              "total": 4
+            },
+            "REJECT": {
+              "correct": 24,
+              "total": 72
+            }
+          }
+        }
+      },
+      "curve": [
+        [
+          1,
+          0.01076,
+          75,
+          76
+        ],
+        [
+          2,
+          0.00307,
+          75,
+          76
+        ],
+        [
+          3,
+          0.00179,
+          75,
+          76
+        ],
+        [
+          4,
+          0.001,
+          75,
+          76
+        ],
+        [
+          5,
+          0.00062,
+          75,
+          76
+        ],
+        [
+          6,
+          0.00061,
+          75,
+          76
+        ],
+        [
+          7,
+          0.00044,
+          75,
+          76
+        ],
+        [
+          8,
+          0.00036,
+          75,
+          76
+        ],
+        [
+          9,
+          0.00031,
+          75,
+          76
+        ],
+        [
+          10,
+          0.00025,
+          75,
+          76
+        ],
+        [
+          11,
+          0.00025,
+          75,
+          76
+        ],
+        [
+          12,
+          0.0002,
+          75,
+          76
+        ],
+        [
+          13,
+          0.00018,
+          75,
+          76
+        ],
+        [
+          14,
+          0.00017,
+          75,
+          76
+        ]
+      ]
+    }
+  },
+  "included": [
+    [
+      "add {x} to {y}",
+      "ADD"
+    ],
+    [
+      "sum {x} and {y}",
+      "ADD"
+    ],
+    [
+      "the sum of {x} and {y}",
+      "ADD"
+    ],
+    [
+      "calculate {x} plus {y}",
+      "ADD"
+    ],
+    [
+      "find {x} plus {y}",
+      "ADD"
+    ],
+    [
+      "what is {x} plus {y}",
+      "ADD"
+    ],
+    [
+      "boost {x} by {y}",
+      "ADD"
+    ],
+    [
+      "combine {x} and {y}",
+      "ADD"
+    ],
+    [
+      "increase {x} by adding {y}",
+      "ADD"
+    ],
+    [
+      "find the total when adding {x} and {y}",
+      "ADD"
+    ],
+    [
+      "do you get {x} plus {y}",
+      "ADD"
+    ],
+    [
+      "{x} plus {y}",
+      "ADD"
+    ],
+    [
+      "add two numbers",
+      "ADD"
+    ],
+    [
+      "adds two numbers",
+      "ADD"
+    ],
+    [
+      "sums two numbers",
+      "ADD"
+    ],
+    [
+      "totals two numbers",
+      "ADD"
+    ],
+    [
+      "returns the sum of two numbers",
+      "ADD"
+    ],
+    [
+      "gets the sum of two numbers",
+      "ADD"
+    ],
+    [
+      "increase the result by {x}",
+      "ADD"
+    ],
+    [
+      "add {x} to the answer",
+      "ADD"
+    ],
+    [
+      "plus {x}",
+      "ADD"
+    ],
+    [
+      "the difference of {x} and {y}",
+      "SUB"
+    ],
+    [
+      "calculate {x} minus {y}",
+      "SUB"
+    ],
+    [
+      "{x} less {y}",
+      "SUB"
+    ],
+    [
+      "reduce {x} by {y}",
+      "SUB"
+    ],
+    [
+      "decrease {x} by subtracting {y}",
+      "SUB"
+    ],
+    [
+      "find what is left of {x} minus {y}",
+      "SUB"
+    ],
+    [
+      "{x} minus {y}",
+      "SUB"
+    ],
+    [
+      "subtract two numbers",
+      "SUB"
+    ],
+    [
+      "subtracts two numbers",
+      "SUB"
+    ],
+    [
+      "gets the difference of two numbers",
+      "SUB"
+    ],
+    [
+      "decrease the result by {x}",
+      "SUB"
+    ],
+    [
+      "take {x} from the answer",
+      "SUB"
+    ],
+    [
+      "minus {x}",
+      "SUB"
+    ],
+    [
+      "subtract {x}",
+      "SUB"
+    ],
+    [
+      "take {x} from {y}",
+      "RSUB"
+    ],
+    [
+      "subtract {x} away from {y}",
+      "RSUB"
+    ],
+    [
+      "{x} subtracted from {y}",
+      "RSUB"
+    ],
+    [
+      "find what remains after taking {x} from {y}",
+      "RSUB"
+    ],
+    [
+      "remove {x} out of {y}",
+      "RSUB"
+    ],
+    [
+      "what is {x} below {y}",
+      "RSUB"
+    ],
+    [
+      "deduct {x} away from {y}",
+      "RSUB"
+    ],
+    [
+      "subtract {x} from {y}",
+      "RSUB"
+    ],
+    [
+      "the product of {x} and {y}",
+      "MUL"
+    ],
+    [
+      "calculate {x} times {y}",
+      "MUL"
+    ],
+    [
+      "what is {x} times {y}",
+      "MUL"
+    ],
+    [
+      "get the product of multiplying {x} by {y}",
+      "MUL"
+    ],
+    [
+      "multiply {x} with {y}",
+      "MUL"
+    ],
+    [
+      "find the result of {x} times {y}",
+      "MUL"
+    ],
+    [
+      "multiply {x} and {y} together",
+      "MUL"
+    ],
+    [
+      "{x} times {y}",
+      "MUL"
+    ],
+    [
+      "multiply two numbers",
+      "MUL"
+    ],
+    [
+      "multiplies two numbers",
+      "MUL"
+    ],
+    [
+      "returns the product of two numbers",
+      "MUL"
+    ],
+    [
+      "multiply the answer by {x}",
+      "MUL"
+    ],
+    [
+      "times {x}",
+      "MUL"
+    ],
+    [
+      "multiply by {x}",
+      "MUL"
+    ],
+    [
+      "the quotient of {x} and {y}",
+      "DIV"
+    ],
+    [
+      "{x} divided by {y}",
+      "DIV"
+    ],
+    [
+      "calculate {x} over {y}",
+      "DIV"
+    ],
+    [
+      "find the quotient of dividing {x} by {y}",
+      "DIV"
+    ],
+    [
+      "split {x} into {y} equal parts",
+      "DIV"
+    ],
+    [
+      "get the result when {x} is divided by {y}",
+      "DIV"
+    ],
+    [
+      "divide {x} by {y}",
+      "DIV"
+    ],
+    [
+      "{x} over {y}",
+      "DIV"
+    ],
+    [
+      "divide two numbers",
+      "DIV"
+    ],
+    [
+      "divides two numbers",
+      "DIV"
+    ],
+    [
+      "gets the quotient of two numbers",
+      "DIV"
+    ],
+    [
+      "divide the result by {x}",
+      "DIV"
+    ],
+    [
+      "over {x}",
+      "DIV"
+    ],
+    [
+      "divide by {x}",
+      "DIV"
+    ],
+    [
+      "{x} into {y}",
+      "RDIV"
+    ],
+    [
+      "how often does {x} go into {y}",
+      "RDIV"
+    ],
+    [
+      "how many whole times can {x} fit into {y}",
+      "RDIV"
+    ],
+    [
+      "what is {x} into {y}",
+      "RDIV"
+    ],
+    [
+      "{x} modulo {y}",
+      "MOD"
+    ],
+    [
+      "the remainder of {x} over {y}",
+      "MOD"
+    ],
+    [
+      "find the remainder of {x} modulo {y}",
+      "MOD"
+    ],
+    [
+      "get the remainder after dividing {x} by {y}",
+      "MOD"
+    ],
+    [
+      "what remains of {x} after division by {y}",
+      "MOD"
+    ],
+    [
+      "{x} mod {y}",
+      "MOD"
+    ],
+    [
+      "returns the remainder of two numbers",
+      "MOD"
+    ],
+    [
+      "gets the remainder of two numbers",
+      "MOD"
+    ],
+    [
+      "modulo {x}",
+      "MOD"
+    ],
+    [
+      "take the remainder by {x}",
+      "MOD"
+    ],
+    [
+      "mod {x}",
+      "MOD"
+    ],
+    [
+      "{x} into {y} with remainder",
+      "RMOD"
+    ],
+    [
+      "get the remainder with {x} as divisor of {y}",
+      "RMOD"
+    ],
+    [
+      "{x} goes into {y} what is left",
+      "RMOD"
+    ],
+    [
+      "double the answer",
+      "DOUBLE"
+    ],
+    [
+      "doubles the result",
+      "DOUBLE"
+    ],
+    [
+      "double",
+      "DOUBLE"
+    ],
+    [
+      "double the result",
+      "DOUBLE"
+    ],
+    [
+      "triple the answer",
+      "TRIPLE"
+    ],
+    [
+      "triples the result",
+      "TRIPLE"
+    ],
+    [
+      "triple",
+      "TRIPLE"
+    ],
+    [
+      "triple the result",
+      "TRIPLE"
+    ],
+    [
+      "halve the result",
+      "HALF"
+    ],
+    [
+      "halves the result",
+      "HALF"
+    ],
+    [
+      "half the answer",
+      "HALF"
+    ],
+    [
+      "halve",
+      "HALF"
+    ],
+    [
+      "halve the answer",
+      "HALF"
+    ],
+    [
+      "not add {x} and {y}",
+      "REJECT"
+    ],
+    [
+      "do not subtract {x} from {y}",
+      "REJECT"
+    ],
+    [
+      "never multiply {x} by {y}",
+      "REJECT"
+    ],
+    [
+      "do not use {x} or {y}",
+      "REJECT"
+    ],
+    [
+      "add {x} or {y}",
+      "REJECT"
+    ],
+    [
+      "multiply by {x} or {y}",
+      "REJECT"
+    ],
+    [
+      "add {x} by {y}",
+      "REJECT"
+    ],
+    [
+      "divide {x} from {y}",
+      "REJECT"
+    ],
+    [
+      "product {x} minus {y}",
+      "REJECT"
+    ],
+    [
+      "subtract from {y}",
+      "REJECT"
+    ],
+    [
+      "multiply {x} divide {y}",
+      "REJECT"
+    ],
+    [
+      "add add {x} and {y}",
+      "REJECT"
+    ],
+    [
+      "get the product {x} {y}",
+      "REJECT"
+    ],
+    [
+      "what is {x} plus",
+      "REJECT"
+    ],
+    [
+      "add {x} and {y} and then",
+      "REJECT"
+    ],
+    [
+      "{x} into",
+      "REJECT"
+    ],
+    [
+      "subtract two",
+      "REJECT"
+    ],
+    [
+      "find the quotient of two",
+      "REJECT"
+    ],
+    [
+      "unknown {x} and {y}",
+      "REJECT"
+    ],
+    [
+      "do not double the result",
+      "REJECT"
+    ],
+    [
+      "double or halve the answer",
+      "REJECT"
+    ],
+    [
+      "{x} multiply by",
+      "REJECT"
+    ],
+    [
+      "difference of {x} or {y}",
+      "REJECT"
+    ],
+    [
+      "the remainder after subtracting {x} by {y}",
+      "REJECT"
+    ],
+    [
+      "the product of {x} or {y}",
+      "REJECT"
+    ],
+    [
+      "total {x} minus {y}",
+      "REJECT"
+    ]
+  ],
+  "excluded": [
+    "add {x} and {y}",
+    "add {x}",
+    "multiply {x} by {y}"
+  ],
+  "device": "cuda",
+  "torch": "2.12.0.dev20260222+cu128"
+}

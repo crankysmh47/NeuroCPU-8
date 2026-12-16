@@ -197,6 +197,7 @@ def baseline():
                     *sources,"-o",str(path)],cwd=ROOT,check=True)
     lib = c.CDLL(str(path))
     lib.compile.restype = lib.vm_run.restype = c.c_uint8
+    lib.verify.restype = c.c_bool
     lib.infer.argtypes = [c.POINTER(c.c_uint8),c.POINTER(c.c_int32)]
     return lib
 
@@ -205,19 +206,24 @@ def run(lib, text, bindings):
     status = lib.compile(text.encode(),c.byref(p),c.byref(reusable),c.byref(calls))
     if status:
         return None, status, None
+    result, value = execute_program(lib,p,bindings)
+    return bytes(p.code[:p.length]).hex(), result, value
+
+def execute_program(lib,p,bindings):
     vm = VM()
     status = lib.vm_run(c.byref(vm),c.byref(p))
     while status == 6 and vm.slot < len(bindings):
         vm.slots[vm.slot] = bindings[vm.slot]
         status = lib.vm_run(c.byref(vm),c.byref(p))
-    return bytes(p.code[:p.length]).hex(), status, vm.output if status == 7 else None
+    return status, vm.output if status == 7 else None
 
 def report(records, execute):
     groups = {}
     examples = []
     for row in records:
         group = groups.setdefault(row["group"],dict(total=0, valid=0, rejected=0, exact=0,
-                                                    execution=0, silent_wrong=0, unsafe_accept=0))
+                                                    execution=0, silent_wrong=0, wrong_result=0,
+                                                    unsafe_accept=0))
         raw,status,value = execute(row)
         valid = row["bytecode"] is not None
         exact = valid and raw == row["bytecode"]
@@ -226,6 +232,7 @@ def report(records, execute):
         silent = status == 7 and (not correct or not exact)
         for key, flag in dict(total=True,valid=valid,rejected=rejected,exact=exact,
                               execution=correct,silent_wrong=silent,
+                              wrong_result=status == 7 and not correct,
                               unsafe_accept=not valid and not rejected).items():
             group[key] += flag
         if len(examples) < 30 and valid and not (correct and exact):

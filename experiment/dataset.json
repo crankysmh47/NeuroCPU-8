@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "negative": 3600,
+    "continuation": 8261,
+    "binary": 11520,
+    "reusable": 2219
+  },
+  "unique_families": 128,
+  "excluded": [
+    "add {x} and {y}",
+    "add {x}",
+    "multiply {x} by {y}"
+  ],
+  "sha256_uncompressed": "42261758e3ee1eec1f347fac690c6fbe9116e8c4c6387760a05ae17c6e84812a"
+}

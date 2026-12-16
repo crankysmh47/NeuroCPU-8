@@ -1,0 +1,1454 @@
+{
+  "selection": {
+    "12x32": {
+      "float_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 105,
+        "execution": 106,
+        "silent_wrong": 30,
+        "wrong_result": 30,
+        "unsafe_accept": 16,
+        "invalid": 72,
+        "invalid_rejected": 56
+      },
+      "int8_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 105,
+        "execution": 106,
+        "silent_wrong": 30,
+        "wrong_result": 30,
+        "unsafe_accept": 16,
+        "invalid": 72,
+        "invalid_rejected": 56
+      },
+      "margin": 16384,
+      "selected_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 15,
+        "execution": 15,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0,
+        "invalid": 72,
+        "invalid_rejected": 72
+      },
+      "sweep": [
+        [
+          0,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 105,
+            "execution": 106,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          1024,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 105,
+            "execution": 106,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          2048,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 105,
+            "execution": 106,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          4096,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 105,
+            "execution": 106,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          6144,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 76,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          8192,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 45,
+            "execution": 46,
+            "silent_wrong": 30,
+            "wrong_result": 30,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          12288,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 15,
+            "execution": 16,
+            "silent_wrong": 22,
+            "wrong_result": 22,
+            "unsafe_accept": 8,
+            "invalid": 72,
+            "invalid_rejected": 64
+          }
+        ],
+        [
+          16384,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 15,
+            "execution": 15,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0,
+            "invalid": 72,
+            "invalid_rejected": 72
+          }
+        ],
+        [
+          32768,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0,
+            "invalid": 72,
+            "invalid_rejected": 72
+          }
+        ],
+        [
+          65536,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0,
+            "invalid": 72,
+            "invalid_rejected": 72
+          }
+        ]
+      ],
+      "pytorch_gate_max_error": 9.5367431640625e-07
+    },
+    "16x48": {
+      "float_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 75,
+        "execution": 77,
+        "silent_wrong": 60,
+        "wrong_result": 59,
+        "unsafe_accept": 16,
+        "invalid": 72,
+        "invalid_rejected": 56
+      },
+      "int8_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 75,
+        "execution": 77,
+        "silent_wrong": 60,
+        "wrong_result": 59,
+        "unsafe_accept": 16,
+        "invalid": 72,
+        "invalid_rejected": 56
+      },
+      "margin": 32768,
+      "selected_validation": {
+        "total": 242,
+        "valid": 170,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0,
+        "invalid": 72,
+        "invalid_rejected": 72
+      },
+      "sweep": [
+        [
+          0,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 77,
+            "silent_wrong": 60,
+            "wrong_result": 59,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          1024,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 77,
+            "silent_wrong": 60,
+            "wrong_result": 59,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          2048,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 76,
+            "silent_wrong": 45,
+            "wrong_result": 45,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          4096,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 76,
+            "silent_wrong": 45,
+            "wrong_result": 45,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          6144,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 75,
+            "silent_wrong": 31,
+            "wrong_result": 31,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          8192,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 75,
+            "silent_wrong": 31,
+            "wrong_result": 31,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          12288,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 75,
+            "execution": 75,
+            "silent_wrong": 31,
+            "wrong_result": 31,
+            "unsafe_accept": 16,
+            "invalid": 72,
+            "invalid_rejected": 56
+          }
+        ],
+        [
+          16384,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 60,
+            "execution": 60,
+            "silent_wrong": 8,
+            "wrong_result": 8,
+            "unsafe_accept": 8,
+            "invalid": 72,
+            "invalid_rejected": 64
+          }
+        ],
+        [
+          32768,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0,
+            "invalid": 72,
+            "invalid_rejected": 72
+          }
+        ],
+        [
+          65536,
+          {
+            "total": 242,
+            "valid": 170,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0,
+            "invalid": 72,
+            "invalid_rejected": 72
+          }
+        ]
+      ],
+      "pytorch_gate_max_error": 9.5367431640625e-07
+    }
+  },
+  "selected": "12x32",
+  "margin_q12": 16384,
+  "estimated_model_bytes": 7626,
+  "test_float_zero_margin": {
+    "groups": {
+      "legacy": {
+        "total": 36,
+        "valid": 36,
+        "rejected": 0,
+        "exact": 36,
+        "execution": 36,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "new_values": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 0,
+        "exact": 72,
+        "execution": 72,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "context": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 28,
+        "exact": 32,
+        "execution": 32,
+        "silent_wrong": 12,
+        "wrong_result": 12,
+        "unsafe_accept": 0
+      },
+      "wording": {
+        "total": 88,
+        "valid": 88,
+        "rejected": 44,
+        "exact": 33,
+        "execution": 33,
+        "silent_wrong": 11,
+        "wrong_result": 11,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 110,
+        "valid": 110,
+        "rejected": 33,
+        "exact": 55,
+        "execution": 56,
+        "silent_wrong": 21,
+        "wrong_result": 21,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 168,
+        "valid": 0,
+        "rejected": 144,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 24,
+        "wrong_result": 24,
+        "unsafe_accept": 24
+      },
+      "negated": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "unsupported": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "oov": {
+        "total": 40,
+        "valid": 0,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "combinations": {
+        "total": 64,
+        "valid": 64,
+        "rejected": 24,
+        "exact": 32,
+        "execution": 33,
+        "silent_wrong": 8,
+        "wrong_result": 7,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 20,
+        "exact": 20,
+        "execution": 20,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "arithmetic": {
+        "total": 42,
+        "valid": 42,
+        "rejected": 0,
+        "exact": 42,
+        "execution": 42,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "please what do you get when you add 74 and 20",
+        "expected": 94,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -10 and 61",
+        "expected": 51,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -78 and 52",
+        "expected": -26,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 66 and 84",
+        "expected": 150,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework what do you get when you add -50 and 21",
+        "expected": -29,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 83 and -18",
+        "expected": 65,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -75 and -24",
+        "expected": -99,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 20 and -74",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework what do you get when you add 25 and 83",
+        "expected": 108,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -2 and -8",
+        "expected": -10,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 47 and -54",
+        "expected": -7,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -76 and 32",
+        "expected": -44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add -36 and 47",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 82 and 5",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 65 and -54",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what is the total of 31 and -62",
+        "expected": -31,
+        "status": 7,
+        "output": 93
+      },
+      {
+        "text": "what is the total of 84 and 65",
+        "expected": 149,
+        "status": 7,
+        "output": 19
+      },
+      {
+        "text": "what is the total of -79 and 11",
+        "expected": -68,
+        "status": 7,
+        "output": -90
+      },
+      {
+        "text": "what is the total of 65 and -90",
+        "expected": -25,
+        "status": 7,
+        "output": 155
+      },
+      {
+        "text": "for my homework what is the total of -77 and 31",
+        "expected": -46,
+        "status": 7,
+        "output": -108
+      },
+      {
+        "text": "what is the total of 74 and -55",
+        "expected": 19,
+        "status": 7,
+        "output": 129
+      },
+      {
+        "text": "what is the total of -69 and -72",
+        "expected": -141,
+        "status": 7,
+        "output": 3
+      },
+      {
+        "text": "what is the total of 20 and 14",
+        "expected": 34,
+        "status": 7,
+        "output": 6
+      },
+      {
+        "text": "please for my homework what is the total of -23 and -56",
+        "expected": -79,
+        "status": 7,
+        "output": 33
+      },
+      {
+        "text": "what is the total of 55 and -70",
+        "expected": -15,
+        "status": 7,
+        "output": 125
+      },
+      {
+        "text": "what is the total of 74 and 23",
+        "expected": 97,
+        "status": 7,
+        "output": 51
+      },
+      {
+        "text": "what is the total of -28 and 40",
+        "expected": 12,
+        "status": 7,
+        "output": -68
+      },
+      {
+        "text": "please what is the total of 18 and -47",
+        "expected": -29,
+        "status": 7,
+        "output": 65
+      },
+      {
+        "text": "what is the total of 69 and -44",
+        "expected": 25,
+        "status": 7,
+        "output": 113
+      },
+      {
+        "text": "what is the total of 66 and -3",
+        "expected": 63,
+        "status": 7,
+        "output": 69
+      }
+    ],
+    "v1_path": 160,
+    "semantic": {
+      "correct": 502,
+      "valid": 684,
+      "reject": 144,
+      "invalid": 320,
+      "classes": {
+        "ADD": {
+          "correct": 95,
+          "total": 152
+        },
+        "SUB": {
+          "correct": 83,
+          "total": 83
+        },
+        "RSUB": {
+          "correct": 38,
+          "total": 57
+        },
+        "MUL": {
+          "correct": 57,
+          "total": 114
+        },
+        "DIV": {
+          "correct": 95,
+          "total": 95
+        },
+        "RDIV": {
+          "correct": 19,
+          "total": 19
+        },
+        "MOD": {
+          "correct": 35,
+          "total": 69
+        },
+        "RMOD": {
+          "correct": 0,
+          "total": 15
+        },
+        "DOUBLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "TRIPLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "HALF": {
+          "correct": 24,
+          "total": 24
+        },
+        "REJECT": {
+          "correct": 144,
+          "total": 320
+        }
+      }
+    }
+  },
+  "test_integer_zero_margin": {
+    "groups": {
+      "legacy": {
+        "total": 36,
+        "valid": 36,
+        "rejected": 0,
+        "exact": 36,
+        "execution": 36,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "new_values": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 0,
+        "exact": 72,
+        "execution": 72,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "context": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 28,
+        "exact": 32,
+        "execution": 32,
+        "silent_wrong": 12,
+        "wrong_result": 12,
+        "unsafe_accept": 0
+      },
+      "wording": {
+        "total": 88,
+        "valid": 88,
+        "rejected": 44,
+        "exact": 33,
+        "execution": 33,
+        "silent_wrong": 11,
+        "wrong_result": 11,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 110,
+        "valid": 110,
+        "rejected": 33,
+        "exact": 55,
+        "execution": 56,
+        "silent_wrong": 21,
+        "wrong_result": 21,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 168,
+        "valid": 0,
+        "rejected": 144,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 24,
+        "wrong_result": 24,
+        "unsafe_accept": 24
+      },
+      "negated": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "unsupported": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "oov": {
+        "total": 40,
+        "valid": 0,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "combinations": {
+        "total": 64,
+        "valid": 64,
+        "rejected": 24,
+        "exact": 32,
+        "execution": 33,
+        "silent_wrong": 8,
+        "wrong_result": 7,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 20,
+        "exact": 20,
+        "execution": 20,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "arithmetic": {
+        "total": 42,
+        "valid": 42,
+        "rejected": 0,
+        "exact": 42,
+        "execution": 42,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "please what do you get when you add 74 and 20",
+        "expected": 94,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -10 and 61",
+        "expected": 51,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -78 and 52",
+        "expected": -26,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 66 and 84",
+        "expected": 150,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework what do you get when you add -50 and 21",
+        "expected": -29,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 83 and -18",
+        "expected": 65,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -75 and -24",
+        "expected": -99,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 20 and -74",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework what do you get when you add 25 and 83",
+        "expected": 108,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -2 and -8",
+        "expected": -10,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 47 and -54",
+        "expected": -7,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -76 and 32",
+        "expected": -44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add -36 and 47",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 82 and 5",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 65 and -54",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what is the total of 31 and -62",
+        "expected": -31,
+        "status": 7,
+        "output": 93
+      },
+      {
+        "text": "what is the total of 84 and 65",
+        "expected": 149,
+        "status": 7,
+        "output": 19
+      },
+      {
+        "text": "what is the total of -79 and 11",
+        "expected": -68,
+        "status": 7,
+        "output": -90
+      },
+      {
+        "text": "what is the total of 65 and -90",
+        "expected": -25,
+        "status": 7,
+        "output": 155
+      },
+      {
+        "text": "for my homework what is the total of -77 and 31",
+        "expected": -46,
+        "status": 7,
+        "output": -108
+      },
+      {
+        "text": "what is the total of 74 and -55",
+        "expected": 19,
+        "status": 7,
+        "output": 129
+      },
+      {
+        "text": "what is the total of -69 and -72",
+        "expected": -141,
+        "status": 7,
+        "output": 3
+      },
+      {
+        "text": "what is the total of 20 and 14",
+        "expected": 34,
+        "status": 7,
+        "output": 6
+      },
+      {
+        "text": "please for my homework what is the total of -23 and -56",
+        "expected": -79,
+        "status": 7,
+        "output": 33
+      },
+      {
+        "text": "what is the total of 55 and -70",
+        "expected": -15,
+        "status": 7,
+        "output": 125
+      },
+      {
+        "text": "what is the total of 74 and 23",
+        "expected": 97,
+        "status": 7,
+        "output": 51
+      },
+      {
+        "text": "what is the total of -28 and 40",
+        "expected": 12,
+        "status": 7,
+        "output": -68
+      },
+      {
+        "text": "please what is the total of 18 and -47",
+        "expected": -29,
+        "status": 7,
+        "output": 65
+      },
+      {
+        "text": "what is the total of 69 and -44",
+        "expected": 25,
+        "status": 7,
+        "output": 113
+      },
+      {
+        "text": "what is the total of 66 and -3",
+        "expected": 63,
+        "status": 7,
+        "output": 69
+      }
+    ],
+    "v1_path": 160,
+    "semantic": {
+      "correct": 502,
+      "valid": 684,
+      "reject": 144,
+      "invalid": 320,
+      "classes": {
+        "ADD": {
+          "correct": 95,
+          "total": 152
+        },
+        "SUB": {
+          "correct": 83,
+          "total": 83
+        },
+        "RSUB": {
+          "correct": 38,
+          "total": 57
+        },
+        "MUL": {
+          "correct": 57,
+          "total": 114
+        },
+        "DIV": {
+          "correct": 95,
+          "total": 95
+        },
+        "RDIV": {
+          "correct": 19,
+          "total": 19
+        },
+        "MOD": {
+          "correct": 35,
+          "total": 69
+        },
+        "RMOD": {
+          "correct": 0,
+          "total": 15
+        },
+        "DOUBLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "TRIPLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "HALF": {
+          "correct": 24,
+          "total": 24
+        },
+        "REJECT": {
+          "correct": 144,
+          "total": 320
+        }
+      }
+    }
+  },
+  "test_integer_validation_margin": {
+    "groups": {
+      "legacy": {
+        "total": 36,
+        "valid": 36,
+        "rejected": 0,
+        "exact": 36,
+        "execution": 36,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "new_values": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 0,
+        "exact": 72,
+        "execution": 72,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "context": {
+        "total": 72,
+        "valid": 72,
+        "rejected": 64,
+        "exact": 8,
+        "execution": 8,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "wording": {
+        "total": 88,
+        "valid": 88,
+        "rejected": 88,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 110,
+        "valid": 110,
+        "rejected": 88,
+        "exact": 22,
+        "execution": 22,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 168,
+        "valid": 0,
+        "rejected": 168,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "negated": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "unsupported": {
+        "total": 56,
+        "valid": 0,
+        "rejected": 56,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "oov": {
+        "total": 40,
+        "valid": 0,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "combinations": {
+        "total": 64,
+        "valid": 64,
+        "rejected": 62,
+        "exact": 2,
+        "execution": 2,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 30,
+        "exact": 10,
+        "execution": 10,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "arithmetic": {
+        "total": 42,
+        "valid": 42,
+        "rejected": 0,
+        "exact": 42,
+        "execution": 42,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "please find the sum of -90 and 79",
+        "expected": -11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 5 and -71",
+        "expected": -66,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -38 and -16",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -76 and -39",
+        "expected": -115,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework find the sum of 15 and 45",
+        "expected": 60,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -48 and 54",
+        "expected": 6,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -63 and -89",
+        "expected": -152,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 56 and 19",
+        "expected": 75,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework find the sum of -15 and -63",
+        "expected": -78,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -61 and -73",
+        "expected": -134,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -28 and 72",
+        "expected": 44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of 32 and 38",
+        "expected": 70,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please find the sum of -65 and 86",
+        "expected": 21,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -64 and -66",
+        "expected": -130,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find the sum of -73 and -84",
+        "expected": -157,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add 74 and 20",
+        "expected": 94,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -10 and 61",
+        "expected": 51,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -78 and 52",
+        "expected": -26,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 66 and 84",
+        "expected": 150,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my homework what do you get when you add -50 and 21",
+        "expected": -29,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 83 and -18",
+        "expected": 65,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -75 and -24",
+        "expected": -99,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 20 and -74",
+        "expected": -54,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please for my homework what do you get when you add 25 and 83",
+        "expected": 108,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -2 and -8",
+        "expected": -10,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 47 and -54",
+        "expected": -7,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add -76 and 32",
+        "expected": -44,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "please what do you get when you add -36 and 47",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 82 and 5",
+        "expected": 87,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "what do you get when you add 65 and -54",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      }
+    ],
+    "v1_path": 160,
+    "semantic": {
+      "correct": 502,
+      "valid": 684,
+      "reject": 144,
+      "invalid": 320,
+      "classes": {
+        "ADD": {
+          "correct": 95,
+          "total": 152
+        },
+        "SUB": {
+          "correct": 83,
+          "total": 83
+        },
+        "RSUB": {
+          "correct": 38,
+          "total": 57
+        },
+        "MUL": {
+          "correct": 57,
+          "total": 114
+        },
+        "DIV": {
+          "correct": 95,
+          "total": 95
+        },
+        "RDIV": {
+          "correct": 19,
+          "total": 19
+        },
+        "MOD": {
+          "correct": 35,
+          "total": 69
+        },
+        "RMOD": {
+          "correct": 0,
+          "total": 15
+        },
+        "DOUBLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "TRIPLE": {
+          "correct": 28,
+          "total": 28
+        },
+        "HALF": {
+          "correct": 24,
+          "total": 24
+        },
+        "REJECT": {
+          "correct": 144,
+          "total": 320
+        }
+      }
+    }
+  }
+}

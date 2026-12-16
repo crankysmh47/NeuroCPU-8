@@ -1,3 +1,4 @@
 *.sh text eol=lf
 *.map -whitespace
 *.size.txt -whitespace
+experiment/manifest.jsonl text eol=lf

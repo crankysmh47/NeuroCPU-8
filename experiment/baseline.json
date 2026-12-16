@@ -8,6 +8,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "wording": {
@@ -17,6 +18,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "direction": {
@@ -26,6 +28,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "invalid": {
@@ -35,6 +38,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "reusable": {
@@ -44,6 +48,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       }
     },
@@ -239,6 +244,7 @@
         "exact": 36,
         "execution": 36,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "new_values": {
@@ -248,6 +254,7 @@
         "exact": 72,
         "execution": 72,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "context": {
@@ -257,6 +264,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "wording": {
@@ -266,6 +274,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "direction": {
@@ -275,6 +284,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "invalid": {
@@ -284,6 +294,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "negated": {
@@ -293,6 +304,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "unsupported": {
@@ -302,6 +314,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "oov": {
@@ -311,6 +324,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "combinations": {
@@ -320,6 +334,7 @@
         "exact": 0,
         "execution": 0,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "reusable": {
@@ -329,6 +344,7 @@
         "exact": 10,
         "execution": 10,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       },
       "arithmetic": {
@@ -338,6 +354,7 @@
         "exact": 42,
         "execution": 42,
         "silent_wrong": 0,
+        "wrong_result": 0,
         "unsafe_accept": 0
       }
     },
