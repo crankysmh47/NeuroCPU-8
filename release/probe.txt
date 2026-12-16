@@ -1,0 +1,11 @@
+weights (24, 92) (8, 24) 2400
+training
+correct 59 / 59
+held out
+correct 13 / 13
+malformed
+correct 0 / 4
+('add n minus n', 'REJECT') => ADD
+('divide n by', 'REJECT') => DIV
+('subtract from n', 'REJECT') => SUB
+('multiply multiply n', 'REJECT') => MUL

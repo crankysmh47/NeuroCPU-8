@@ -1,0 +1,5 @@
+Python 3.11.9
+NumPy 2.4.3 PyTorch 2.12.0.dev20260222+cu128
+gcc.exe (Rev8, Built by MSYS2 project) 15.2.0
+avr-gcc.exe (GCC) 7.3.0
+simavr 1.6+dfsg-3build2 (Ubuntu Noble, WSL)

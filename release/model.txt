@@ -1,0 +1,1 @@
+INT8 weights 1992 bytes; supported 19/19; infix wording holdout 1/5 before refit

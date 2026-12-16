@@ -1,0 +1,166 @@
+/* Drives the actual firmware through the simulated keypad pins. */
+#include <assert.h>
+#include <stdio.h>
+#include <string.h>
+#include "sim_avr.h"
+#include "sim_elf.h"
+#include "avr_ioport.h"
+#include "avr_uart.h"
+
+static avr_t *avr;
+static avr_irq_t *columns[4];
+static int key = -1;
+static unsigned selected, min_sp = 0x900;
+static char serial[2048], lcd[2][17];
+static size_t length;
+static unsigned last, address, upper, four_bit, low;
+
+static void matrix(void)
+{
+    for (unsigned c = 0; c < 4; ++c)
+        avr_raise_irq(columns[c], !(key >= 0 && c == (unsigned)key % 4 &&
+                                    (selected & (1u << (key / 4)))));
+}
+
+static void rows(avr_irq_t *irq, uint32_t value, void *unused)
+{
+    (void)irq; (void)unused;
+    selected = value & 15;
+    matrix();
+}
+
+static void uart(avr_irq_t *irq, uint32_t value, void *unused)
+{
+    (void)irq; (void)unused;
+    assert(length + 1 < sizeof serial);
+    serial[length++] = (char)value;
+}
+
+static void lcd_port(avr_irq_t *irq, uint32_t value, void *unused)
+{
+    (void)irq; (void)unused;
+    if ((last & 128) && !(value & 128)) {
+        unsigned nibble = (value >> 2) & 15;
+        if (!four_bit) four_bit = nibble == 2;
+        else if (!low) { upper = nibble << 4; low = 1; }
+        else {
+            unsigned byte = upper | nibble;
+            low = 0;
+            if (value & 64) {
+                if ((address & 63) < 16) lcd[address >= 64][address & 63] = (char)byte;
+                ++address;
+            } else if (byte & 128) address = byte & 127;
+            else if (byte == 1) {
+                memset(lcd[0],' ',16);
+                memset(lcd[1],' ',16);
+                address = 0;
+            }
+        }
+    }
+    last = value;
+}
+
+static void advance(unsigned ms)
+{
+    avr_cycle_count_t until = avr->cycle + 16000u * ms;
+    while (avr->cycle < until) {
+        int state = avr_run(avr);
+        assert(state != cpu_Crashed && state != cpu_Done);
+        unsigned sp = avr->data[0x5d] | (unsigned)avr->data[0x5e] << 8;
+        if (sp >= 0x100 && sp < min_sp) min_sp = sp;
+    }
+}
+
+static void press(char c)
+{
+    const char *layout = "123A456B789C*0#D";
+    const char *p = strchr(layout,c);
+    assert(p);
+    key = p - layout;
+    matrix();
+    advance(30);
+    key = -1;
+    matrix();
+    advance(30);
+}
+
+static void enter(const char *text)
+{
+    const char *const cycles[] = {"0","1-","abc2","def3","ghi4","jkl5","mno6","pqrs7","tuv8","wxyz9"};
+    for (; *text; ++text) {
+        if (*text == ' ') { press('*'); continue; }
+        unsigned digit = 0;
+        const char *p = NULL;
+        while (digit < 10 && !(p = strchr(cycles[digit],*text))) ++digit;
+        assert(p);
+        for (size_t i = 0; i <= (size_t)(p - cycles[digit]); ++i) press('0' + digit);
+        press('B');
+    }
+    press('#');
+    advance(180);
+}
+
+static void expect(const char *first, const char *second)
+{
+    char a[17], b[17];
+    snprintf(a,17,"%-16s",first);
+    snprintf(b,17,"%-16s",second);
+    if (strcmp(lcd[0],a) || strcmp(lcd[1],b))
+        fprintf(stderr,"LCD [%s] [%s], expected [%s] [%s]\n",lcd[0],lcd[1],a,b);
+    assert(!strcmp(lcd[0],a) && !strcmp(lcd[1],b));
+}
+
+int main(int argc, char **argv)
+{
+    assert(argc == 3);
+    elf_firmware_t image = {0};
+    assert(!elf_read_firmware(argv[1],&image));
+    avr = avr_make_mcu_by_name("atmega328p");
+    assert(avr && !avr_init(avr));
+    avr->frequency = 16000000;
+    avr_load_firmware(avr,&image);
+    uint32_t uart_flags = 0;
+    avr_ioctl(avr,AVR_IOCTL_UART_SET_FLAGS('0'),&uart_flags);
+    avr_irq_register_notify(avr_io_getirq(avr,AVR_IOCTL_UART_GETIRQ('0'),UART_IRQ_OUTPUT),uart,NULL);
+    avr_irq_register_notify(avr_io_getirq(avr,AVR_IOCTL_IOPORT_GETIRQ('D'),IOPORT_IRQ_REG_PORT),lcd_port,NULL);
+    for (unsigned c = 0; c < 4; ++c)
+        columns[c] = avr_io_getirq(avr,AVR_IOCTL_IOPORT_GETIRQ('C'),c);
+    avr_irq_register_notify(avr_io_getirq(avr,AVR_IOCTL_IOPORT_GETIRQ('B'),IOPORT_IRQ_DIRECTION_ALL),rows,NULL);
+    matrix();
+    advance(200);
+    if (!strcmp(argv[2],"diagnostic")) {
+        assert(strstr(serial,"SELF TEST PASS\n"));
+        expect("NEUROCPU-8 DIAG","PASS KEY:");
+        for (const char *p = "123A456B789C*0#D"; *p; ++p) {
+            press(*p);
+            char line[] = "PASS KEY: X";
+            line[10] = *p;
+            expect("NEUROCPU-8 DIAG",line);
+        }
+        avr_ioport_state_t a,b;
+        avr_ioctl(avr,AVR_IOCTL_IOPORT_GETSTATE('B'),&a);
+        advance(500);
+        avr_ioctl(avr,AVR_IOCTL_IOPORT_GETSTATE('B'),&b);
+        assert((a.port ^ b.port) & 32);
+    } else if (!strcmp(argv[2],"final")) {
+        for (const char *p = "23B3*12222*2663*5555"; *p; ++p) press(*p);
+        expect("add 12 and 5","");
+        press('#'); advance(150); expect("RESULT","17");
+        assert(strstr(serial,"10 0C 00\n11 05 00\n30 00 00\n00 00 00\nRESULT 17\n"));
+        enter("make a program that adds two numbers and doubles the result");
+        expect("ENTER A","");
+        enter("7"); expect("ENTER B","");
+        enter("5"); expect("RESULT","24");
+        press('D'); advance(150); expect("ENTER A","");
+        enter("2"); expect("ENTER B","");
+        enter("9"); expect("RESULT","22");
+        enter("divide 12 by 0"); expect("ERROR","DIV BY ZERO");
+        assert(strstr(serial,"ERROR 04\n"));
+    } else {
+        advance(800);
+        assert(strstr(serial,"AVR CASES PASS\n"));
+    }
+    printf("%s simulation passed; lowest observed SP = 0x%03X\n",argv[2],min_sp);
+    avr_terminate(avr);
+    return 0;
+}

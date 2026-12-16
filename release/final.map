@@ -1,0 +1,827 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o (__udivmodqi4)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o (__udivmodhi4)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o (__divmodhi4)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+                              c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o (exit)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o (__do_copy_data)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o (__do_clear_bss)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o (__mulhisi3)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+                              c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o) (__umulhisi3)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+                              c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o) (__usmulhisi3_tail)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+                              C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o (memcpy)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+                              C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o (memset)
+c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+                              C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o (strchr)
+
+Discarded input sections
+
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .text.literal  0x00000000        0x8 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc.div
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc   0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc.prologue
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc.builtins
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc.fmul
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text.libgcc.fixed
+                0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+ .text          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+ .data          0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+ .bss           0x00000000        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x00000000         0x00020000         xr
+data             0x00800060         0x0000ffa0         rw !x
+eeprom           0x00810000         0x00010000         rw !x
+fuse             0x00820000         0x00000003         rw !x
+lock             0x00830000         0x00000400         rw !x
+signature        0x00840000         0x00000400         rw !x
+user_signatures  0x00850000         0x00000400         rw !x
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+Address of section .data set to 0x800100
+LOAD c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+START GROUP
+LOAD c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a
+LOAD c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libm.a
+LOAD c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a
+LOAD c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libatmega328p.a
+END GROUP
+                0x00020000                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                0x0000ffa0                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                0x00010000                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x00000003]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x00000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x00000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x00000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+                0x00800060                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x00000000     0x2366
+ *(.vectors)
+ .vectors       0x00000000       0x68 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00000000                __vector_default
+                0x00000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x00000068                . = ALIGN (0x2)
+                0x00000068                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x00000068        0x0 linker stubs
+ *(.trampolines*)
+                0x00000068                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+ .progmem.data.opcodes.2080
+                0x00000068        0x7 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .progmem.data.plurals
+                0x0000006f       0x3c C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .progmem.data.grammar
+                0x000000ab       0x7e C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .progmem.data.__c.2004
+                0x00000129        0xd C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.2001
+                0x00000136        0xd C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.1998
+                0x00000143        0xe C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.1995
+                0x00000151        0x5 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.1992
+                0x00000156        0x9 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.1989
+                0x0000015f        0xc C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.1986
+                0x0000016b        0xf C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.2020
+                0x0000017a        0x8 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.2018
+                0x00000182        0x8 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.2014
+                0x0000018a        0x7 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.__c.2010
+                0x00000191        0x6 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.cycles
+                0x00000197       0x3c C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .progmem.data.vocabulary
+                0x000001d3       0xab C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+                0x000001d3                vocabulary
+ .progmem.data.weights_out
+                0x0000027e       0xa8 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+                0x0000027e                weights_out
+ .progmem.data.weights_in
+                0x00000326      0x720 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+                0x00000326                weights_in
+ .progmem.data.layout.2148
+                0x00000a46       0x11 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .progmem.data.__c.2170
+                0x00000a57       0x12 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .progmem.data.__c.2117
+                0x00000a69        0x7 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .progmem.data.__c.2111
+                0x00000a70        0x8 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                0x00000a78                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x00000a78                __ctors_start = .
+ *(.ctors)
+                0x00000a78                __ctors_end = .
+                0x00000a78                __dtors_start = .
+ *(.dtors)
+                0x00000a78                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x00000a78        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00000a78                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x00000a78        0xc c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x00000a84       0x16 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+                0x00000a84                __do_copy_data
+ .init4         0x00000a9a       0x10 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+                0x00000a9a                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x00000aaa        0x8 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ *(.init9)
+ *(.text)
+ .text          0x00000ab2        0x4 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00000ab2                __vector_22
+                0x00000ab2                __vector_1
+                0x00000ab2                __vector_24
+                0x00000ab2                __vector_12
+                0x00000ab2                __bad_interrupt
+                0x00000ab2                __vector_6
+                0x00000ab2                __vector_3
+                0x00000ab2                __vector_23
+                0x00000ab2                __vector_25
+                0x00000ab2                __vector_13
+                0x00000ab2                __vector_17
+                0x00000ab2                __vector_19
+                0x00000ab2                __vector_7
+                0x00000ab2                __vector_5
+                0x00000ab2                __vector_4
+                0x00000ab2                __vector_9
+                0x00000ab2                __vector_2
+                0x00000ab2                __vector_21
+                0x00000ab2                __vector_15
+                0x00000ab2                __vector_8
+                0x00000ab2                __vector_14
+                0x00000ab2                __vector_10
+                0x00000ab2                __vector_16
+                0x00000ab2                __vector_18
+                0x00000ab2                __vector_20
+ .text          0x00000ab6       0xbe C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+                0x00000ab6                infer
+ .text          0x00000b74      0x13e C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+                0x00000b74                arithmetic
+                0x00000bfe                vm_run
+                0x00000cb2                . = ALIGN (0x2)
+ *(.text.*)
+ .text.verify   0x00000cb2       0xda C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+                0x00000cb2                verify
+ .text.match    0x00000d8c       0x3a C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text.emit     0x00000dc6       0x36 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text.decimal  0x00000dfc       0xbc C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+                0x00000dfc                decimal
+ .text.advance  0x00000eb8      0x170 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text.take     0x00001028       0x14 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text.operand  0x0000103c       0x7e C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .text.compile  0x000010ba      0x5ea C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+                0x000010ba                compile
+ .text.write_message
+                0x000016a4       0x22 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .text.execute  0x000016c6       0x52 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .text.format_number
+                0x00001718       0x54 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                0x00001718                format_number
+ .text.ui_tick  0x0000176c       0x92 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                0x0000176c                ui_tick
+ .text.ui_key   0x000017fe      0x360 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                0x000017fe                ui_key
+ .text.ui_display
+                0x00001b5e      0x1d4 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                0x00001b5e                ui_display
+ .text.keys_sample
+                0x00001d32       0xae C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                0x00001d32                keys_sample
+ .text.uart     0x00001de0        0xe C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.uart_flash
+                0x00001dee       0x1c C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.uart_hex
+                0x00001e0a       0x32 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.lcd_nibble
+                0x00001e3c       0x20 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.lcd_byte
+                0x00001e5c       0x2c C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.lcd_refresh
+                0x00001e88       0xca C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .text.__vector_11
+                0x00001f52       0x4a C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                0x00001f52                __vector_11
+ .text.log_program
+                0x00001f9c       0x54 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                0x00001f9c                log_program
+ .text.log_result
+                0x00001ff0       0x74 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                0x00001ff0                log_result
+ .text.startup.main
+                0x00002064      0x224 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                0x00002064                main
+ .text.libgcc.div
+                0x00002288       0x18 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+                0x00002288                __udivmodqi4
+ .text.libgcc.div
+                0x000022a0       0x28 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+                0x000022a0                __udivmodhi4
+ .text.libgcc.div
+                0x000022c8       0x28 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+                0x000022c8                _div
+                0x000022c8                __divmodhi4
+ .text.libgcc.mul
+                0x000022f0       0x10 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+                0x000022f0                __mulhisi3
+ .text.libgcc.mul
+                0x00002300       0x1e c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+                0x00002300                __umulhisi3
+ .text.libgcc.mul
+                0x0000231e        0xe c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+                0x0000231e                __usmulhisi3
+                0x00002322                __usmulhisi3_tail
+ .text.avr-libc
+                0x0000232c       0x12 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+                0x0000232c                memcpy
+ .text.avr-libc
+                0x0000233e        0xe c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+                0x0000233e                memset
+ .text.avr-libc
+                0x0000234c       0x16 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+                0x0000234c                strchr
+                0x00002362                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x00002362        0x0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+                0x00002362                _exit
+                0x00002362                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x00002362        0x4 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+                0x00002366                _etext = .
+
+.data           0x00800100       0x1a load address 0x00002366
+                0x00800100                PROVIDE (__data_start, .)
+ *(.data)
+ *(.data*)
+ .data.cursor.2138
+                0x00800100        0x1 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ .rodata        0x00800101        0x3 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ *(.rodata*)
+ .rodata.advance.str1.1
+                0x00800104        0x6 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .rodata.CSWTCH.16
+                0x0080010a       0x10 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ *(.gnu.linkonce.r*)
+                0x0080011a                . = ALIGN (0x2)
+                0x0080011a                _edata = .
+                0x0080011a                PROVIDE (__data_end, .)
+
+.bss            0x0080011a      0x168
+                0x0080011a                PROVIDE (__bss_start, .)
+ *(.bss)
+ *(.bss*)
+ .bss.previous.2137
+                0x0080011a       0x20 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .bss.keys.2166
+                0x0080013a        0xb C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .bss.ui.2169   0x00800145      0x139 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .bss.tick      0x0080027e        0x4 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ *(COMMON)
+                0x00800282                PROVIDE (__bss_end, .)
+                0x00002366                __data_load_start = LOADADDR (.data)
+                0x00002380                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x00800282        0x0
+                [!provide]                PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                PROVIDE (__noinit_end, .)
+                0x00800282                _end = .
+                [!provide]                PROVIDE (__heap_start, .)
+
+.eeprom         0x00810000        0x0
+ *(.eeprom*)
+                0x00810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x11
+ *(.comment)
+ .comment       0x00000000       0x11 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+                                 0x12 (size before relaxing)
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+
+.note.gnu.avr.deviceinfo
+                0x00000000       0x40
+ .note.gnu.avr.deviceinfo
+                0x00000000       0x40 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x2a8
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x28 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_aranges
+                0x00000028       0x50 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_aranges
+                0x00000078       0x50 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_aranges
+                0x000000c8       0x18 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .debug_aranges
+                0x000000e0       0x68 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .debug_aranges
+                0x00000148       0x20 C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .debug_aranges
+                0x00000168       0x20 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .debug_aranges
+                0x00000188       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_aranges
+                0x000001a8       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_aranges
+                0x000001c8       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_aranges
+                0x000001e8       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_aranges
+                0x00000208       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_aranges
+                0x00000228       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_aranges
+                0x00000248       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_aranges
+                0x00000268       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_aranges
+                0x00000288       0x20 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x4130
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x5f4 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_info    0x000005f4      0x26c C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_info    0x00000860     0x12cb C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_info    0x00001b2b      0xee4 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_info    0x00002a0f      0x111 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .debug_info    0x00002b20      0xef2 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .debug_info    0x00003a12       0x47 C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .debug_info    0x00003a59       0x44 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .debug_info    0x00003a9d       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_info    0x00003b58       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_info    0x00003c13       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_info    0x00003cce       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_info    0x00003d89       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_info    0x00003e44       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_info    0x00003eff       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_info    0x00003fba       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_info    0x00004075       0xbb c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+
+.debug_abbrev   0x00000000     0x10f9
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x5a2 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_abbrev  0x000005a2      0x101 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_abbrev  0x000006a3      0x2da C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_abbrev  0x0000097d      0x2f0 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_abbrev  0x00000c6d       0x6a C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .debug_abbrev  0x00000cd7      0x346 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .debug_abbrev  0x0000101d       0x14 C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .debug_abbrev  0x00001031       0x14 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .debug_abbrev  0x00001045       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_abbrev  0x00001059       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_abbrev  0x0000106d       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_abbrev  0x00001081       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_abbrev  0x00001095       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_abbrev  0x000010a9       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_abbrev  0x000010bd       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_abbrev  0x000010d1       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_abbrev  0x000010e5       0x14 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+
+.debug_line     0x00000000     0x2015
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000       0x1a c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_line    0x0000001a      0x1d8 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_line    0x000001f2      0x756 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_line    0x00000948      0x5f3 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_line    0x00000f3b       0x77 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+ .debug_line    0x00000fb2      0x4ca C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+ .debug_line    0x0000147c      0x26b C:\Users\Hank47\AppData\Local\Temp\cc5J0pgR.o
+ .debug_line    0x000016e7      0x3d6 C:\Users\Hank47\AppData\Local\Temp\ccMFKI4u.o
+ .debug_line    0x00001abd       0x9e c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_line    0x00001b5b       0xce c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_line    0x00001c29       0xc8 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_line    0x00001cf1       0x62 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_line    0x00001d53       0x98 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_line    0x00001deb       0x86 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_line    0x00001e71       0x7a c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_line    0x00001eeb       0xb0 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_line    0x00001f9b       0x7a c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+
+.debug_frame    0x00000000      0x4a8
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x40 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_frame   0x00000040      0x170 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_frame   0x000001b0      0x18c C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_frame   0x0000033c      0x16c C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+
+.debug_str      0x00000000      0x8cf
+ *(.debug_str)
+ .debug_str     0x00000000      0x208 c:/sem5/embedded/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .debug_str     0x00000208      0x148 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+                                0x19d (size before relaxing)
+ .debug_str     0x00000350      0x2b1 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+                                0x438 (size before relaxing)
+ .debug_str     0x00000601      0x179 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+                                0x39c (size before relaxing)
+ .debug_str     0x0000077a       0x12 C:\Users\Hank47\AppData\Local\Temp\cc7v8qrI.o
+                                0x125 (size before relaxing)
+ .debug_str     0x0000078c      0x143 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+                                0x3e6 (size before relaxing)
+
+.debug_loc      0x00000000     0x2bc2
+ *(.debug_loc)
+ .debug_loc     0x00000000      0x26c C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_loc     0x0000026c     0x1030 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_loc     0x0000129c      0xeb1 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_loc     0x0000214d      0xa75 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000      0x418
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x60 C:\Users\Hank47\AppData\Local\Temp\ccoOFW8w.o
+ .debug_ranges  0x00000060      0x1a0 C:\Users\Hank47\AppData\Local\Temp\ccn9LKdR.o
+ .debug_ranges  0x00000200       0xb8 C:\Users\Hank47\AppData\Local\Temp\cc2vkyWe.o
+ .debug_ranges  0x000002b8      0x160 C:\Users\Hank47\AppData\Local\Temp\ccQ8JwUg.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(release/final.elf elf32-avr)
+LOAD linker stubs

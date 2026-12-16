@@ -1,0 +1,30 @@
+param([string]$Toolchain = "$PSScriptRoot/tools-local/avr/bin", [switch]$Acceptance)
+$ErrorActionPreference = 'Stop'
+Push-Location $PSScriptRoot
+try {
+    function Invoke-Checked($program, $arguments) {
+        & $program @arguments
+        if ($LASTEXITCODE) { throw "$program exited with $LASTEXITCODE" }
+    }
+    $gcc = Join-Path $Toolchain 'avr-gcc.exe'
+    $objcopy = Join-Path $Toolchain 'avr-objcopy.exe'
+    $size = Join-Path $Toolchain 'avr-size.exe'
+    $common = @('-mmcu=atmega328p','-DF_CPU=16000000UL','-Os','-g','-std=gnu11',
+        '-Wall','-Wextra','-Werror','-ffunction-sections','-fdata-sections',
+        '-Icore','-Igenerated','-Wl,--gc-sections')
+    $sources = @('core/bytecode.c','core/compiler.c','core/ui.c','generated/model.c',
+        'avr/board.c','avr/infer.S','avr/vm.S')
+    foreach ($mode in 'final','diagnostic') {
+        $base = "release/$mode"
+        $flags = @()
+        if ($mode -eq 'diagnostic') { $flags += '-DDIAGNOSTIC' }
+        Invoke-Checked $gcc ($common + $flags + $sources + @("-Wl,-Map=$base.map",'-o',"$base.elf"))
+        Invoke-Checked $objcopy @('-O','ihex','-R','.eeprom',"$base.elf","$base.hex")
+        Invoke-Checked $size @('-A',"$base.elf") | Tee-Object "$base.size.txt"
+    }
+    if ($Acceptance) {
+        if (!(Test-Path host/target_cases.h)) { throw "Run python tests/test.py first." }
+        Invoke-Checked $gcc ($common + @("-Ihost","tests/target.c","-o","tools-local/target.elf") +
+            ($sources | Where-Object { $_ -notin "avr/board.c","core/ui.c" }))
+    }
+} finally { Pop-Location }

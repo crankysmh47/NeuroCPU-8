@@ -1,0 +1,19 @@
+[
+ ["add 12 and 5",17],
+ ["add 12 and 5 then multiply by 3",51,"100c00110500130300300000000000"],
+ ["subtract 5 from 12",7],
+ ["subtract 12 from 5",-7],
+ ["set a to 20 then subtract 3 from a then mod 5",2],
+ ["divide -7 by 3",-2],
+ ["-7 mod 3",-1],
+ ["make a program that adds two numbers",12],
+ ["for my homework i need a program that adds two numbers and doubles the result",24,"010000010100200000210100130200300000000000"],
+ ["divide 12 by 0","DIV BY ZERO"],
+ ["add 32767 and 1","OVERFLOW"],
+ ["divide -32768 by -1","OVERFLOW"],
+ ["add a and 1","UNSET VARIABLE"],
+ ["add 12 minus 5","SYNTAX ERROR"],
+ ["divide 12 by","SYNTAX ERROR"],
+ ["subtract from 5","SYNTAX ERROR"],
+ ["multiply multiply 5","SYNTAX ERROR"]
+]

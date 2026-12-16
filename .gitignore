@@ -1,0 +1,11 @@
+tools-local/
+__pycache__/
+host/*.dll
+host/*.exe
+host/target_cases.h
+/Diagnostic/
+/Release/NeuroCPU8.*
+/.vs/
+*.atsuo
+/NeuroCPU8-lab.zip
+/NeuroCPU8-lab.sha256

@@ -1,0 +1,9 @@
+Loaded 5266 .text at address 0x0
+Loaded 2 .data
+diagnostic simulation passed; lowest observed SP = 0x851
+Loaded 9062 .text at address 0x0
+Loaded 26 .data
+final simulation passed; lowest observed SP = 0x831
+Loaded 16726 .text at address 0x0
+Loaded 10 .data
+cases simulation passed; lowest observed SP = 0x717
