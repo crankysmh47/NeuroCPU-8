@@ -241,6 +241,18 @@ def main():
     for width,ff,depth in ARCH:
         cfg=(width,ff,depth)
         m=model(cfg,336);task(m,7);save(m,f"screen-{width}-{depth}",cfg,336)
+    full_pool=sorted({text for group in stages.values() for text in group})
+    rng=__import__("random").Random(336)
+    scale=(16,32,1)
+    for budget in (5000,len(full_pool)):
+        if budget>len(full_pool):continue
+        m=model(scale,336)
+        draw=rng.sample(full_pool,budget)
+        history=mlm(m,draw,3)
+        task(m,7)
+        name=f"scale-{budget}"
+        save(m,name,scale,336)
+        result[name]["mlm"]=history
     teacher_arch=(128,256,4)
     teacher=model(teacher_arch,336);task(teacher,7);save(teacher,"teacher",teacher_arch,336)
     with torch.no_grad():soft=torch.cat([teacher(b) for b in x.split(128)])
