@@ -9,3 +9,4 @@ host/target_cases.h
 *.atsuo
 /NeuroCPU8-lab.zip
 /NeuroCPU8-lab.sha256
+host/target_v31.h

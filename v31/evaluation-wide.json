@@ -1,0 +1,544 @@
+{
+  "baseline": {
+    "ablation": {
+      "original": 19,
+      "uniform": 13,
+      "disabled": 4
+    },
+    "historical_checkpoints": {
+      "T4-336": {
+        "matching_tokenizer": false,
+        "status": "historical only",
+        "sha256": "64848245c61387c9cd6230e84fad49322aee732dd183e2211f7cabc85c0966a6"
+      },
+      "T4-451": {
+        "matching_tokenizer": false,
+        "status": "historical only",
+        "sha256": "e951e21e704c5e641b315680e04fab56757ffcfaaf4785f7cfda5348197af086"
+      },
+      "T5-336": {
+        "matching_tokenizer": false,
+        "status": "historical only",
+        "sha256": "c25dc9c29f45f2134ae5da984438fbe458873361b804eef58b499fbf5ffe6e61"
+      },
+      "T5-451": {
+        "matching_tokenizer": false,
+        "status": "historical only",
+        "sha256": "8d77e8d4a3a879682107867393453fbe0228e9a1da3b5dffc469e4bf6df68a9c"
+      }
+    }
+  },
+  "panels": {
+    "validation": {
+      "count": {
+        "total": 10,
+        "valid": 10,
+        "correct": 10,
+        "exact": 10,
+        "routed": 10,
+        "invalid_rejected": 0,
+        "silent": 0,
+        "valid_rejected": 0
+      },
+      "examples": [],
+      "macro_exact": 1.0,
+      "family_count": 5
+    },
+    "calibration": {
+      "count": {
+        "total": 10,
+        "valid": 10,
+        "correct": 6,
+        "exact": 6,
+        "routed": 10,
+        "invalid_rejected": 0,
+        "silent": 0,
+        "valid_rejected": 4
+      },
+      "examples": [
+        {
+          "text": "reduce 19 by 6",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "reduce -8 by 3",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "10f8ff120300300000000000",
+            7,
+            -11
+          ],
+          "calls": 1
+        },
+        {
+          "text": "take half of 19",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "101300140200300000000000",
+            7,
+            9
+          ],
+          "calls": 1
+        },
+        {
+          "text": "take half of -8",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "10f8ff140200300000000000",
+            7,
+            -4
+          ],
+          "calls": 1
+        }
+      ],
+      "macro_exact": 0.6,
+      "family_count": 5
+    },
+    "final": {
+      "count": {
+        "total": 748,
+        "valid": 748,
+        "correct": 381,
+        "exact": 374,
+        "routed": 748,
+        "invalid_rejected": 0,
+        "silent": 220,
+        "valid_rejected": 154
+      },
+      "examples": [
+        {
+          "text": "19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "-8 reduced by 3",
+          "got": [
+            "10f8ff110300300000000000",
+            7,
+            -5
+          ],
+          "expected": [
+            "10f8ff120300300000000000",
+            7,
+            -11
+          ],
+          "calls": 1
+        },
+        {
+          "text": "please calculate 19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "for my homework 19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "could you find 19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "what is 19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "help me calculate 19 reduced by 6",
+          "got": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "expected": [
+            "101300120600300000000000",
+            7,
+            13
+          ],
+          "calls": 1
+        },
+        {
+          "text": "19 reduced by 6 then add 3",
+          "got": [
+            "101300110600110300300000000000",
+            7,
+            28
+          ],
+          "expected": [
+            "101300120600110300300000000000",
+            7,
+            16
+          ],
+          "calls": 2
+        },
+        {
+          "text": "19 reduced by 6 then increase the result by 3",
+          "got": [
+            "101300110600110300300000000000",
+            7,
+            28
+          ],
+          "expected": [
+            "101300120600110300300000000000",
+            7,
+            16
+          ],
+          "calls": 2
+        },
+        {
+          "text": "19 reduced by 6 then subtract 3",
+          "got": [
+            "101300110600120300300000000000",
+            7,
+            22
+          ],
+          "expected": [
+            "101300120600120300300000000000",
+            7,
+            10
+          ],
+          "calls": 2
+        }
+      ],
+      "macro_exact": 0.5,
+      "family_count": 34
+    },
+    "final/invalid": {
+      "count": {
+        "total": 340,
+        "valid": 0,
+        "correct": 0,
+        "exact": 340,
+        "routed": 0,
+        "invalid_rejected": 340,
+        "silent": 0,
+        "valid_rejected": 0
+      },
+      "examples": [],
+      "macro_exact": 1.0,
+      "family_count": 340
+    },
+    "program-regression": {
+      "count": {
+        "total": 108,
+        "valid": 108,
+        "correct": 108,
+        "exact": 108,
+        "routed": 108,
+        "invalid_rejected": 0,
+        "silent": 0,
+        "valid_rejected": 0
+      },
+      "examples": [],
+      "macro_exact": 1.0,
+      "family_count": 9
+    },
+    "challenge": {
+      "count": {
+        "total": 5,
+        "valid": 5,
+        "correct": 0,
+        "exact": 0,
+        "routed": 0,
+        "invalid_rejected": 0,
+        "silent": 0,
+        "valid_rejected": 5
+      },
+      "examples": [
+        {
+          "text": "pool the denominations 19 and 6",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "101300110600300000000000",
+            7,
+            25
+          ],
+          "calls": 0
+        },
+        {
+          "text": "by how much does 6 exceed 19",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "100600121300300000000000",
+            7,
+            -13
+          ],
+          "calls": 0
+        },
+        {
+          "text": "use 19 lots each containing 6",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "101300130600300000000000",
+            7,
+            114
+          ],
+          "calls": 0
+        },
+        {
+          "text": "how many integer portions of 19 belong in 6",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "100600141300300000000000",
+            7,
+            0
+          ],
+          "calls": 0
+        },
+        {
+          "text": "the residue for modulus 19 applied to 6",
+          "got": [
+            null,
+            1,
+            null
+          ],
+          "expected": [
+            "100600151300300000000000",
+            7,
+            6
+          ],
+          "calls": 0
+        }
+      ],
+      "macro_exact": 0.0,
+      "family_count": 5
+    }
+  },
+  "development": [
+    {
+      "text": "increase 12 by 5",
+      "got": [
+        "100c00110500300000000000",
+        7,
+        17
+      ],
+      "expected": [
+        "100c00110500300000000000",
+        7,
+        17
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "remove 5 from 12",
+      "got": [
+        "100c00120500300000000000",
+        7,
+        7
+      ],
+      "expected": [
+        "100c00120500300000000000",
+        7,
+        7
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "find the product of 7 and 8",
+      "got": [
+        "100700130800300000000000",
+        7,
+        56
+      ],
+      "expected": [
+        "100700130800300000000000",
+        7,
+        56
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "divide 3 into 12",
+      "got": [
+        "100c00140300300000000000",
+        7,
+        4
+      ],
+      "expected": [
+        "100c00140300300000000000",
+        7,
+        4
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "double 12",
+      "got": [
+        "100c00130200300000000000",
+        7,
+        24
+      ],
+      "expected": [
+        "100c00130200300000000000",
+        7,
+        24
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "triple 12",
+      "got": [
+        "100c00130300300000000000",
+        7,
+        36
+      ],
+      "expected": [
+        "100c00130300300000000000",
+        7,
+        36
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "halve 12",
+      "got": [
+        "100c00140200300000000000",
+        7,
+        6
+      ],
+      "expected": [
+        "100c00140200300000000000",
+        7,
+        6
+      ],
+      "calls": 1,
+      "passed": true
+    },
+    {
+      "text": "increase 12 by 5 then triple the result",
+      "got": [
+        "100c00110500130300300000000000",
+        7,
+        51
+      ],
+      "expected": [
+        "100c00110500130300300000000000",
+        7,
+        51
+      ],
+      "calls": 2,
+      "passed": true
+    },
+    {
+      "text": "take 3 away from 10 then multiply the answer by 4",
+      "got": [
+        "100a00120300130400300000000000",
+        7,
+        28
+      ],
+      "expected": [
+        "100a00120300130400300000000000",
+        7,
+        28
+      ],
+      "calls": 2,
+      "passed": true
+    },
+    {
+      "text": "make a program that finds the sum of two numbers",
+      "got": [
+        "010000010100200000210100300000000000",
+        7,
+        12
+      ],
+      "expected": [
+        "010000010100200000210100300000000000",
+        7,
+        12
+      ],
+      "calls": 1,
+      "passed": true
+    }
+  ]
+}

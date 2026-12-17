@@ -3,7 +3,7 @@ import json,time
 import torch
 from torch import nn
 from transformers import AutoModel,AutoTokenizer
-from fit import HERE,grammar,prepare_corpus,label,supervised,correct
+from fit import HERE,grammar,prepare_corpus,label,supervised,correct,sha,ROOT
 
 def main():
     model_id="google/bert_uncased_L-2_H-128_A-2"
@@ -37,6 +37,10 @@ def main():
         with torch.inference_mode():
             result.append(dict(validation=int(correct(head(encoder(**vx).last_hidden_state[:,0]),vy).sum()),
                                calibration=int(correct(head(encoder(**cx).last_hidden_state[:,0]),cy).sum())))
+    with torch.inference_mode():
+        logits=torch.cat([head(encoder(**{k:v[i] for k,v in x.items()}).last_hidden_state[:,0]).cpu()
+                          for i in torch.arange(len(y),device=device).split(128)])
+    torch.save(dict(dataset=sha(data),scores=logits),ROOT/"tools-local/bert-v31-logits.pt")
     row=dict(model=model_id,revision=revision,device=device,epochs=result,
              validation_forms=len(vy),calibration_forms=len(cy),seconds=time.monotonic()-start)
     (HERE/"bert.json").write_text(json.dumps(row,indent=2)+"\n")

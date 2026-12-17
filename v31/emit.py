@@ -73,6 +73,7 @@ def build():
         gram+=c_array(name,data+[0],"uint8_t")
     g=grammar()
     pack("forms",[x for partition in ("development","validation","calibration","final") for x in g[partition]])
+    pack("guarded_forms",g["development"])
     pack("follow",g["continuations"])
     pack("reusable_forms",g["program"])
     lex=[0]

@@ -157,7 +157,13 @@ Status compile_expanded(const char *text,Program *program,bool *reusable,uint32_
     uint8_t count=0;
     for (;;) {
         if (count==3 || !clause(&p,&clauses[count])) return SYNTAX;
-        if (!known(&clauses[count],count ? follow : (request ? reusable_forms : forms))) return SYNTAX;
+        const uint8_t *initial=
+#ifdef NEURO_V31_WIDE
+            forms;
+#else
+            guarded_forms;
+#endif
+        if (!known(&clauses[count],count ? follow : (request ? reusable_forms : initial))) return SYNTAX;
         count++;
         if (!*p) break;
         if (!boundary(&p) && !(implicit_tail(p) && prefix(&p,PREFIX("and")))) return SYNTAX;
@@ -166,7 +172,7 @@ Status compile_expanded(const char *text,Program *program,bool *reusable,uint32_
     if (request) { emit31(program,IN,0);emit31(program,IN,1); }
     for (uint8_t i=0;i<count;i++) {
         Clause31 *c=&clauses[i];
-        bool reverse;
+        bool reverse=false;
         int8_t op=select_op(c,&reverse,calls);
         bool binary=op>=0 && op<=4;
         if (op<0 || (i && reverse) || c->arity!=(i ? (binary ? 1 : 0) :

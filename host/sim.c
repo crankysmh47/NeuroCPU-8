@@ -149,9 +149,11 @@ int main(int argc, char **argv)
     assert(avr && !avr_init(avr));
     avr->frequency = 16000000;
     avr_load_firmware(avr,&image);
-    if (!strcmp(argv[2],"final"))
+    bool language = !strcmp(argv[2],"language");
+    if (!strcmp(argv[2],"final") || language)
         for (uint32_t i=0;i<image.symbolcount;i++)
-            if (!strcmp(image.symbol[i]->symbol,"infer")) infer_pc=image.symbol[i]->addr;
+            if (!strcmp(image.symbol[i]->symbol,language ? "infer_ids" : "infer"))
+                infer_pc=image.symbol[i]->addr;
     uint32_t uart_flags = 0;
     avr_ioctl(avr,AVR_IOCTL_UART_SET_FLAGS('0'),&uart_flags);
     avr_irq_register_notify(avr_io_getirq(avr,AVR_IOCTL_UART_GETIRQ('0'),UART_IRQ_OUTPUT),uart,NULL);

@@ -1,0 +1,321 @@
+{
+  "validation": {
+    "total": {
+      "valid": 10,
+      "invalid": 0,
+      "accepted": 6,
+      "exact": 6,
+      "correct": 6,
+      "silent": 0,
+      "unsafe": 0,
+      "invalid_rejected": 0,
+      "critical": 0,
+      "critical_silent": 0,
+      "neural_correct": 6,
+      "legacy": 0,
+      "valid_reached": 10,
+      "valid_rejected": 4
+    },
+    "groups": {
+      "standalone": {
+        "valid": 10,
+        "invalid": 0,
+        "accepted": 6,
+        "exact": 6,
+        "correct": 6,
+        "silent": 0,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 6,
+        "legacy": 0,
+        "valid_reached": 10,
+        "valid_rejected": 4
+      }
+    },
+    "lexical": {},
+    "blocks": {
+      "valid_margin": 4
+    },
+    "semantic": {
+      "clauses": 10,
+      "semantic_correct": 10,
+      "operation_correct": 10,
+      "noncommutative": 6,
+      "direction_joint_correct": 6,
+      "direction_only_error": 0
+    },
+    "families": 5,
+    "invalid_families": 0,
+    "macro": 0.6,
+    "macro_invalid_rejection": 0
+  },
+  "calibration": {
+    "total": {
+      "valid": 10,
+      "invalid": 0,
+      "accepted": 6,
+      "exact": 6,
+      "correct": 6,
+      "silent": 0,
+      "unsafe": 0,
+      "invalid_rejected": 0,
+      "critical": 0,
+      "critical_silent": 0,
+      "neural_correct": 6,
+      "legacy": 0,
+      "valid_reached": 8,
+      "valid_rejected": 4
+    },
+    "groups": {
+      "standalone": {
+        "valid": 10,
+        "invalid": 0,
+        "accepted": 6,
+        "exact": 6,
+        "correct": 6,
+        "silent": 0,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 6,
+        "legacy": 0,
+        "valid_reached": 8,
+        "valid_rejected": 4
+      }
+    },
+    "lexical": {},
+    "blocks": {
+      "valid_margin": 2,
+      "valid_arity": 2
+    },
+    "semantic": {
+      "clauses": 8,
+      "semantic_correct": 8,
+      "operation_correct": 8,
+      "noncommutative": 4,
+      "direction_joint_correct": 4,
+      "direction_only_error": 0
+    },
+    "families": 5,
+    "invalid_families": 0,
+    "macro": 0.6,
+    "macro_invalid_rejection": 0
+  },
+  "final": {
+    "total": {
+      "valid": 748,
+      "invalid": 340,
+      "accepted": 410,
+      "exact": 337,
+      "correct": 338,
+      "silent": 73,
+      "unsafe": 54,
+      "invalid_rejected": 286,
+      "critical": 0,
+      "critical_silent": 0,
+      "neural_correct": 338,
+      "legacy": 0,
+      "valid_reached": 616,
+      "valid_rejected": 392
+    },
+    "groups": {
+      "standalone": {
+        "valid": 68,
+        "invalid": 0,
+        "accepted": 36,
+        "exact": 34,
+        "correct": 34,
+        "silent": 2,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 34,
+        "legacy": 0,
+        "valid_reached": 56,
+        "valid_rejected": 32
+      },
+      "context": {
+        "valid": 170,
+        "invalid": 0,
+        "accepted": 86,
+        "exact": 82,
+        "correct": 82,
+        "silent": 4,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 82,
+        "legacy": 0,
+        "valid_reached": 140,
+        "valid_rejected": 84
+      },
+      "composition": {
+        "valid": 510,
+        "invalid": 0,
+        "accepted": 234,
+        "exact": 221,
+        "correct": 222,
+        "silent": 13,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 222,
+        "legacy": 0,
+        "valid_reached": 420,
+        "valid_rejected": 276
+      },
+      "invalid": {
+        "valid": 0,
+        "invalid": 340,
+        "accepted": 54,
+        "exact": 0,
+        "correct": 0,
+        "silent": 54,
+        "unsafe": 54,
+        "invalid_rejected": 286,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 0,
+        "legacy": 0,
+        "valid_reached": 0,
+        "valid_rejected": 0
+      }
+    },
+    "lexical": {},
+    "blocks": {
+      "valid_margin": 243,
+      "invalid_unsupported_or_negation": 170,
+      "invalid_arity": 52,
+      "invalid_model_reject": 25,
+      "invalid_margin": 35,
+      "valid_model_reject": 17,
+      "valid_arity": 132,
+      "invalid_adjacent_operands": 3,
+      "invalid_class_or_bytecode_shape": 1
+    },
+    "semantic": {
+      "clauses": 616,
+      "semantic_correct": 513,
+      "operation_correct": 532,
+      "noncommutative": 396,
+      "direction_joint_correct": 355,
+      "direction_only_error": 19
+    },
+    "families": 34,
+    "invalid_families": 340,
+    "macro": 0.45187165775401067,
+    "macro_invalid_rejection": 0.8411764705882353
+  },
+  "program-regression": {
+    "total": {
+      "valid": 108,
+      "invalid": 0,
+      "accepted": 8,
+      "exact": 8,
+      "correct": 8,
+      "silent": 0,
+      "unsafe": 0,
+      "invalid_rejected": 0,
+      "critical": 0,
+      "critical_silent": 0,
+      "neural_correct": 0,
+      "legacy": 8,
+      "valid_reached": 100,
+      "valid_rejected": 100
+    },
+    "groups": {
+      "program": {
+        "valid": 108,
+        "invalid": 0,
+        "accepted": 8,
+        "exact": 8,
+        "correct": 8,
+        "silent": 0,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 0,
+        "legacy": 8,
+        "valid_reached": 100,
+        "valid_rejected": 100
+      }
+    },
+    "lexical": {},
+    "blocks": {
+      "valid_margin": 88,
+      "valid_v1": 8,
+      "valid_model_reject": 12
+    },
+    "semantic": {
+      "clauses": 100,
+      "semantic_correct": 32,
+      "operation_correct": 44,
+      "noncommutative": 48,
+      "direction_joint_correct": 12,
+      "direction_only_error": 12
+    },
+    "families": 9,
+    "invalid_families": 0,
+    "macro": 0.07407407407407407,
+    "macro_invalid_rejection": 0
+  },
+  "challenge": {
+    "total": {
+      "valid": 5,
+      "invalid": 0,
+      "accepted": 1,
+      "exact": 1,
+      "correct": 1,
+      "silent": 0,
+      "unsafe": 0,
+      "invalid_rejected": 0,
+      "critical": 0,
+      "critical_silent": 0,
+      "neural_correct": 1,
+      "legacy": 0,
+      "valid_reached": 5,
+      "valid_rejected": 4
+    },
+    "groups": {
+      "challenge": {
+        "valid": 5,
+        "invalid": 0,
+        "accepted": 1,
+        "exact": 1,
+        "correct": 1,
+        "silent": 0,
+        "unsafe": 0,
+        "invalid_rejected": 0,
+        "critical": 0,
+        "critical_silent": 0,
+        "neural_correct": 1,
+        "legacy": 0,
+        "valid_reached": 5,
+        "valid_rejected": 4
+      }
+    },
+    "lexical": {},
+    "blocks": {
+      "valid_margin": 4
+    },
+    "semantic": {
+      "clauses": 5,
+      "semantic_correct": 2,
+      "operation_correct": 2,
+      "noncommutative": 3,
+      "direction_joint_correct": 1,
+      "direction_only_error": 0
+    },
+    "families": 5,
+    "invalid_families": 0,
+    "macro": 0.2,
+    "macro_invalid_rejection": 0
+  }
+}

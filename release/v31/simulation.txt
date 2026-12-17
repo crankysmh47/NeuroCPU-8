@@ -1,0 +1,42 @@
+Loaded 17594 .text at address 0x0
+Loaded 2 .data
+diagnostic simulation passed; lowest observed SP = 0x735
+Loaded 21430 .text at address 0x0
+Loaded 26 .data
+Inference cycles 463208
+Submit-to-LCD cycles 1637897
+Inference cycles 386647
+Inference cycles 387169
+Submit-to-LCD cycles 2339015
+Inference cycles 463400
+Submit-to-LCD cycles 1634258
+Inference cycles 463043
+Inference cycles 386499
+Inference cycles 310216
+Submit-to-LCD cycles 3368189
+Inference cycles 463620
+Submit-to-LCD cycles 1650973
+Inference cycles 463011
+Submit-to-LCD cycles 1682415
+Inference cycles 692718
+Submit-to-LCD cycles 1910347
+Inference cycles 462946
+Submit-to-LCD cycles 1696122
+Inference cycles 310510
+Submit-to-LCD cycles 1500096
+Inference cycles 310216
+Submit-to-LCD cycles 1538225
+Inference cycles 310617
+Submit-to-LCD cycles 1482063
+Inference cycles 463620
+Inference cycles 386918
+Submit-to-LCD cycles 2279124
+Inference cycles 539905
+Inference cycles 539780
+Submit-to-LCD cycles 2511144
+Inference cycles 616864
+Submit-to-LCD cycles 2024114
+language simulation passed; lowest observed SP = 0x702
+Loaded 30446 .text at address 0x0
+Loaded 10 .data
+cases simulation passed; lowest observed SP = 0x662

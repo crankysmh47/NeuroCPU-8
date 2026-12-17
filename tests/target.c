@@ -1,5 +1,8 @@
 #include "cpu.h"
 #include "target_cases.h"
+#ifdef NEURO_V31
+#include "target_v31.h"
+#endif
 #include <avr/io.h>
 #include <string.h>
 
@@ -21,6 +24,21 @@ static bool test(void)
         if (pgm_read_byte(&c->status) == DONE &&
             vm.output != (int16_t)pgm_read_word(&c->value)) return false;
     }
+#ifdef NEURO_V31
+    for (size_t i=0;i<sizeof expanded_cases/sizeof expanded_cases[0];i++) {
+        const void *expected=expanded_cases[i].code;
+        strcpy_P(line,expanded_cases[i].line);
+        bool reusable;
+        uint32_t before=calls;
+        if (compile(line,&p,&reusable,&calls) || reusable || calls==before) return false;
+        uint8_t n=pgm_read_byte(&expanded_cases[i].n);
+        if (p.length!=n || memcmp_P(p.bytes,expected,n)) return false;
+        VM vm={0};
+        uint8_t status=vm_run(&vm,&p);
+        if (status!=pgm_read_byte(&expanded_cases[i].s) ||
+                (status==DONE && vm.output!=(int16_t)pgm_read_word(&expanded_cases[i].value))) return false;
+    }
+#endif
     return true;
 }
 

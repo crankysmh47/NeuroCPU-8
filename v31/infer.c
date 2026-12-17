@@ -85,6 +85,7 @@ static void project(int8_t *out,const int8_t *x,const int8_t *w,uint8_t in,uint8
         *out++=sat(nearest(dot(x,w,in),32));
         w+=in;
     }
+    ARR(start,count);
 }
 
 int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
@@ -108,6 +109,7 @@ int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
             logits[i]=s;
             if (s>max) max=s;
         }
+        ARR(logits,n);
         for (uint8_t i=0;i<n;i++) {
             uint32_t distance=(uint32_t)(max-logits[i]+ATT_SCALE/2)/ATT_SCALE;
             uint8_t w=READ(w_exp+(distance<128 ? distance : 128));
@@ -125,10 +127,12 @@ int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
     project(q,ctx,w_o[0],DIM,DIM);
     embed(x,ids[0],0);
     for (uint8_t i=0;i<DIM;i++) ctx[i]=x[i]=sat(x[i]+q[i]);
+    ARR(ctx,DIM);
     norm(x,w_g2);
     int8_t hidden[FF];
     project(hidden,x,w_up[0],DIM,FF);
     for (uint8_t i=0;i<FF;i++) if (hidden[i]<0) hidden[i]=0;
+    ARR(hidden,FF);
     project(q,hidden,w_down[0],FF,DIM);
     for (uint8_t i=0;i<DIM;i++) {
         ctx[i]=sat(ctx[i]+q[i]);

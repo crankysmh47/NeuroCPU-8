@@ -1,4 +1,4 @@
-param([string]$Toolchain = "$PSScriptRoot/tools-local/avr/bin", [switch]$Acceptance, [switch]$Transformer, [switch]$Language)
+param([string]$Toolchain = "$PSScriptRoot/tools-local/avr/bin", [switch]$Acceptance, [switch]$Transformer, [switch]$Language, [switch]$Wide)
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -24,6 +24,7 @@ try {
     if ($Language) {
         if ($Transformer) { throw 'Choose -Language or -Transformer, not both' }
         $output = 'release/v31'
+        if ($Wide) { $output = 'release/v31-wide'; $common = @('-DNEURO_V31_WIDE') + $common }
         New-Item -ItemType Directory -Force $output | Out-Null
         $common = @('-Iv31','-DNEURO_V3','-DNEURO_V31') + $common
         $sources = ($sources | Where-Object { $_ -ne 'avr/infer.S' }) +

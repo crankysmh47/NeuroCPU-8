@@ -1,0 +1,184 @@
+{
+  "development": {
+    "counts": {
+      "total": 16,
+      "float_correct": 16,
+      "int_correct": 16,
+      "changes": 0,
+      "new_wrong": 0,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": []
+  },
+  "validation": {
+    "counts": {
+      "total": 5,
+      "float_correct": 5,
+      "int_correct": 5,
+      "changes": 0,
+      "new_wrong": 0,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": []
+  },
+  "calibration": {
+    "counts": {
+      "total": 5,
+      "float_correct": 3,
+      "int_correct": 3,
+      "changes": 2,
+      "new_wrong": 0,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": [
+      {
+        "text": "reduce @a by @b",
+        "float": [
+          0,
+          0
+        ],
+        "integer": null,
+        "expected": [
+          1,
+          0
+        ]
+      },
+      {
+        "text": "take half of @a",
+        "float": [
+          3,
+          0
+        ],
+        "integer": null,
+        "expected": [
+          7,
+          0
+        ]
+      }
+    ]
+  },
+  "final": {
+    "counts": {
+      "total": 34,
+      "float_correct": 16,
+      "int_correct": 17,
+      "changes": 7,
+      "new_wrong": 4,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": [
+      {
+        "text": "lower @a by @b",
+        "float": [
+          0,
+          0
+        ],
+        "integer": null,
+        "expected": [
+          1,
+          0
+        ]
+      },
+      {
+        "text": "multiply @a with @b",
+        "float": null,
+        "integer": [
+          2,
+          0
+        ],
+        "expected": [
+          2,
+          0
+        ]
+      },
+      {
+        "text": "get the quotient when @a is divided by @b",
+        "float": null,
+        "integer": [
+          6,
+          0
+        ],
+        "expected": [
+          3,
+          0
+        ]
+      },
+      {
+        "text": "give the remainder using @a as divisor for @b",
+        "float": [
+          3,
+          0
+        ],
+        "integer": null,
+        "expected": [
+          4,
+          1
+        ]
+      },
+      {
+        "text": "with @a as modulus find the remainder of @b",
+        "float": null,
+        "integer": [
+          1,
+          1
+        ],
+        "expected": [
+          4,
+          1
+        ]
+      },
+      {
+        "text": "take half the value of @a",
+        "float": null,
+        "integer": [
+          2,
+          0
+        ],
+        "expected": [
+          7,
+          0
+        ]
+      },
+      {
+        "text": "cut @a in half",
+        "float": null,
+        "integer": [
+          6,
+          0
+        ],
+        "expected": [
+          7,
+          0
+        ]
+      }
+    ]
+  },
+  "program": {
+    "counts": {
+      "total": 9,
+      "float_correct": 9,
+      "int_correct": 9,
+      "changes": 0,
+      "new_wrong": 0,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": []
+  },
+  "continuations": {
+    "counts": {
+      "total": 15,
+      "float_correct": 15,
+      "int_correct": 15,
+      "changes": 0,
+      "new_wrong": 0,
+      "correct_to_reject": 0,
+      "direction_changes": 0
+    },
+    "changes": []
+  }
+}

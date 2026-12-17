@@ -1,0 +1,12 @@
+{
+  "supervised": 11443,
+  "supervised_skeletons": 7498,
+  "direct_qwen": 5737,
+  "qwen_batches": 128,
+  "collisions": 2,
+  "stages": {
+    "instructions": 11226,
+    "grammar": 2648,
+    "terminology": 3199
+  }
+}

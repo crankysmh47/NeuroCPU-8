@@ -1,0 +1,21 @@
+{
+  "qualified": true,
+  "student": "T4-336",
+  "before": {
+    "validation": 3,
+    "total": 5,
+    "direction": 3,
+    "direction_total": 3,
+    "calibration": 2,
+    "parameters": 6240
+  },
+  "teacher": {
+    "validation": 5,
+    "calibration": 5
+  },
+  "after": {
+    "validation": 4,
+    "calibration": 2
+  },
+  "reliable_examples": 11181
+}

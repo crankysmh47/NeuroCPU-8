@@ -1,0 +1,557 @@
+{
+  "stages": {
+    "screen-16-1": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "screen-24-1": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 4,
+      "parameters": 10896
+    },
+    "screen-16-2": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 8320
+    },
+    "screen-24-2": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 15552
+    },
+    "screen-32-1": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 16576
+    },
+    "scale-5000": {
+      "validation": 2,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 9.054485369750763,
+          "accuracy": 0.0014615134784020786,
+          "targets": 6158
+        },
+        {
+          "epoch": 2,
+          "loss": 5.215879234451459,
+          "accuracy": 0.0413770809762405,
+          "targets": 6187
+        },
+        {
+          "epoch": 3,
+          "loss": 4.891913762813464,
+          "accuracy": 0.11616492146596859,
+          "targets": 6112
+        }
+      ]
+    },
+    "scale-16887": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 6.263523751936328,
+          "accuracy": 0.061997870486884134,
+          "targets": 20662
+        },
+        {
+          "epoch": 2,
+          "loss": 4.450326793217332,
+          "accuracy": 0.17791676689920616,
+          "targets": 20785
+        },
+        {
+          "epoch": 3,
+          "loss": 4.019280697714716,
+          "accuracy": 0.22044851700024115,
+          "targets": 20735
+        }
+      ]
+    },
+    "teacher": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 4,
+      "parameters": 558592
+    },
+    "T1-336": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "grammar-336": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 11.059864502121174,
+          "accuracy": 0.0,
+          "targets": 3178
+        },
+        {
+          "epoch": 2,
+          "loss": 6.134272608354305,
+          "accuracy": 0.0055079559363525096,
+          "targets": 3268
+        },
+        {
+          "epoch": 3,
+          "loss": 5.104923696188888,
+          "accuracy": 0.059457794208256316,
+          "targets": 3246
+        }
+      ]
+    },
+    "terminology-336": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 5.252307683635133,
+          "accuracy": 0.04450261780104712,
+          "targets": 3820
+        },
+        {
+          "epoch": 2,
+          "loss": 5.104955900175132,
+          "accuracy": 0.08372952984680401,
+          "targets": 3786
+        },
+        {
+          "epoch": 3,
+          "loss": 4.966385479665431,
+          "accuracy": 0.09397024275646046,
+          "targets": 3831
+        }
+      ]
+    },
+    "instructions-336": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 4.933305222609255,
+          "accuracy": 0.08637083993660856,
+          "targets": 13882
+        },
+        {
+          "epoch": 2,
+          "loss": 4.227233887619212,
+          "accuracy": 0.1461554906292311,
+          "targets": 14033
+        },
+        {
+          "epoch": 3,
+          "loss": 3.8896188853109948,
+          "accuracy": 0.1724063400576369,
+          "targets": 13880
+        }
+      ]
+    },
+    "T2-336": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 3,
+      "parameters": 6240
+    },
+    "contrast-probe-336": {
+      "retrieval": 4,
+      "total": 6,
+      "equivalence": 9,
+      "pairs": 12
+    },
+    "contrast-336": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "T3-336": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "T4-336": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "T5-336": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "T6-336": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 3,
+      "parameters": 6240
+    },
+    "T1-451": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "grammar-451": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 9.6507692264721,
+          "accuracy": 0.0006190034045187249,
+          "targets": 3231
+        },
+        {
+          "epoch": 2,
+          "loss": 5.494886344907307,
+          "accuracy": 0.017326732673267328,
+          "targets": 3232
+        },
+        {
+          "epoch": 3,
+          "loss": 5.008416764683161,
+          "accuracy": 0.04290635765737551,
+          "targets": 3193
+        }
+      ]
+    },
+    "terminology-451": {
+      "validation": 0,
+      "total": 5,
+      "direction": 1,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 5.177648727200989,
+          "accuracy": 0.01655982905982906,
+          "targets": 3744
+        },
+        {
+          "epoch": 2,
+          "loss": 5.0130080884351695,
+          "accuracy": 0.053358109901778604,
+          "targets": 3767
+        },
+        {
+          "epoch": 3,
+          "loss": 4.87132329507649,
+          "accuracy": 0.08611184037805199,
+          "targets": 3809
+        }
+      ]
+    },
+    "instructions-451": {
+      "validation": 0,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 4.9723381227955095,
+          "accuracy": 0.11067335243553009,
+          "targets": 13960
+        },
+        {
+          "epoch": 2,
+          "loss": 4.2738140010264365,
+          "accuracy": 0.17752841317796,
+          "targets": 13902
+        },
+        {
+          "epoch": 3,
+          "loss": 3.7677723875635656,
+          "accuracy": 0.26196761075836483,
+          "targets": 14017
+        }
+      ]
+    },
+    "T2-451": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 3,
+      "parameters": 6240
+    },
+    "contrast-probe-451": {
+      "retrieval": 4,
+      "total": 6,
+      "equivalence": 9,
+      "pairs": 12
+    },
+    "contrast-451": {
+      "validation": 1,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "T3-451": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "T4-451": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "T5-451": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 4,
+      "parameters": 6240
+    },
+    "T6-451": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "T1-922": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "grammar-922": {
+      "validation": 1,
+      "total": 5,
+      "direction": 2,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 8.012195624845857,
+          "accuracy": 0.005557270762581044,
+          "targets": 3239
+        },
+        {
+          "epoch": 2,
+          "loss": 5.519419020063516,
+          "accuracy": 0.046899590808939254,
+          "targets": 3177
+        },
+        {
+          "epoch": 3,
+          "loss": 5.184477131530255,
+          "accuracy": 0.09896648919511432,
+          "targets": 3193
+        }
+      ]
+    },
+    "terminology-922": {
+      "validation": 1,
+      "total": 5,
+      "direction": 2,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 5.148055819955075,
+          "accuracy": 0.0760643821391485,
+          "targets": 3852
+        },
+        {
+          "epoch": 2,
+          "loss": 4.9482590322963365,
+          "accuracy": 0.08498953974895397,
+          "targets": 3824
+        },
+        {
+          "epoch": 3,
+          "loss": 4.8605331477650076,
+          "accuracy": 0.0926261319534282,
+          "targets": 3865
+        }
+      ]
+    },
+    "instructions-922": {
+      "validation": 1,
+      "total": 5,
+      "direction": 2,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240,
+      "mlm": [
+        {
+          "epoch": 1,
+          "loss": 4.871598772644585,
+          "accuracy": 0.11644131185270426,
+          "targets": 13904
+        },
+        {
+          "epoch": 2,
+          "loss": 4.0239164386628445,
+          "accuracy": 0.2552427463372594,
+          "targets": 13924
+        },
+        {
+          "epoch": 3,
+          "loss": 3.6014701225975707,
+          "accuracy": 0.3295901580716687,
+          "targets": 13981
+        }
+      ]
+    },
+    "T2-922": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 3,
+      "parameters": 6240
+    },
+    "contrast-probe-922": {
+      "retrieval": 6,
+      "total": 6,
+      "equivalence": 8,
+      "pairs": 12
+    },
+    "contrast-922": {
+      "validation": 0,
+      "total": 5,
+      "direction": 0,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240
+    },
+    "T3-922": {
+      "validation": 4,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 0,
+      "parameters": 6240
+    },
+    "T4-922": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "T5-922": {
+      "validation": 3,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 1,
+      "parameters": 6240
+    },
+    "T6-922": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 2,
+      "parameters": 6240
+    },
+    "deploy": {
+      "validation": 5,
+      "total": 5,
+      "direction": 3,
+      "direction_total": 3,
+      "calibration": 3,
+      "parameters": 6240
+    }
+  },
+  "vocab": 224,
+  "seconds": 72.06299999999464,
+  "device": "cuda"
+}
