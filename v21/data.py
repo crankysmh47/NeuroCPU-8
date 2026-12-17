@@ -107,9 +107,11 @@ def attest(text,label):
     words=text.split()
     if label=="REJECT":
         return True
-    if any(w in words for w in ("never","not","or","either","unless","absolute","rounded","square","power")):
+    if any(w in words for w in ("never","not","or","either","unless","absolute","rounded","rounding","floor","ceiling","ratio","fraction","decimal","square","power")):
         return False
-    if "difference between" in text or "how much does" in text and "increase" in text:
+    if (text.endswith((" produces"," makes"," gives"," equals"," by"," from"," into"," of"))
+        or "difference between" in text
+        or "how much does" in text and ("increase" in text or "grow" in text)):
         return False
     # Check explicit arithmetic infixes independently of the language judge.
     for phrase,wanted in (("@a minus @b","SUB"),("@a less than @b","RSUB"),

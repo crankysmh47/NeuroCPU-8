@@ -7,6 +7,16 @@
     "unknown_word": 115,
     "correct_neural": 32
   },
+  "independent_nonlegacy": {
+    "segmentation": 0,
+    "tokenization": 0,
+    "oov": 115,
+    "denylist": 19,
+    "screen_without_oov": 19,
+    "raw_semantic_mismatch": 144,
+    "raw_direction_mismatch": 0,
+    "float_int_argmax_mismatch": 0
+  },
   "detail": {
     "added": 19,
     "than": 19,

@@ -1,0 +1,26 @@
+{
+  "batches": 156,
+  "generated_nonempty_lines": 4984,
+  "format_pass": 3281,
+  "review_pass": 2395,
+  "unique_before_corpus_filters": 2067,
+  "verified_duplicate_rows": 328,
+  "unique_by_label": {
+    "TRIPLE": 318,
+    "RDIV": 51,
+    "HALF": 224,
+    "DOUBLE": 319,
+    "ADD": 159,
+    "REJECT": 118,
+    "SUB": 100,
+    "MOD": 284,
+    "RSUB": 108,
+    "DIV": 188,
+    "MUL": 186,
+    "RMOD": 12
+  },
+  "output_tokens": 47756,
+  "reasoning_tokens": 0,
+  "sum_request_seconds": 802.37,
+  "first_72_verified_unique_per_wall_minute": 376.7
+}

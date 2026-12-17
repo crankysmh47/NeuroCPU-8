@@ -37,16 +37,32 @@ def main():
     rows=[r for r in load_rows() if r["split"]=="test" and r["labels"]]
     reasons=Counter()
     detail=Counter()
+    independent=Counter()
     for row in rows:
         text=row["text"]
         if run(lib,text,row["bindings"])[0] is not None:
             reasons["legacy"]=reasons["legacy"]+1
             continue
         reusable,clauses=parse(text)
+        normalized_clauses=[normalized(t) for t in clauses]
+        independent["segmentation"]+=len(clauses)!=len(row["labels"])
+        independent["tokenization"]+=any(signed_values(t) is None for t in clauses)
+        all_words={w for t in normalized_clauses for w in t.split()}
+        independent["oov"]+=bool(all_words-vocab.keys())
+        independent["denylist"]+=bool(all_words&DENIED)
+        expanded_vocab={**vocab,**dict.fromkeys(all_words,1)}
+        independent["screen_without_oov"]+=Candidate(candidate.infer,expanded_vocab,lib).prepare(text) is None
         if len(clauses)!=len(row["labels"]):
             reasons["segmentation"]+=1
             continue
-        phrases=[normalized(t) for t in clauses]
+        phrases=normalized_clauses
+        raw_int=fx.infer(phrases,vocab)
+        raw_float=infer_float(model,phrases,vocab)
+        raw_guess=[CLASSES[i] for i in raw_int.argmax(1)]
+        independent["raw_semantic_mismatch"]+=raw_guess!=row["labels"]
+        independent["raw_direction_mismatch"]+=any(
+            a in OPS and b in OPS and OPS[a]==OPS[b] and a!=b for a,b in zip(row["labels"],raw_guess))
+        independent["float_int_argmax_mismatch"]+=bool(np.any(raw_int.argmax(1)!=raw_float.argmax(1)))
         if any(signed_values(t) is None for t in clauses):
             reasons["tokenization"]+=1
             continue
@@ -72,7 +88,7 @@ def main():
         else:
             reasons["correct_neural"]+=1
     assert sum(reasons.values())==len(rows)
-    result=dict(valid=len(rows),first_failure=reasons,detail=detail,
+    result=dict(valid=len(rows),first_failure=reasons,independent_nonlegacy=independent,detail=detail,
                 reusable_valid=sum(bool(r["bindings"]) for r in rows),
                 reusable_neural_correct=sum(bool(r["bindings"]) and
                     run(lib,r["text"],r["bindings"])[0] is None and
