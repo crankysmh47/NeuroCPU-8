@@ -32,11 +32,36 @@ def build():
     old=json.loads((ROOT/"generated/vectors.json").read_text())
     alias=[ids.get(w,0) for w in old["vocabulary"]]
     d=cp["config"][0]
+    def margins(raw):
+        op_order=sorted(range(8),key=lambda i:raw[i],reverse=True)
+        return (raw[11]-raw[10],raw[op_order[0]]-raw[op_order[1]],
+                abs(raw[9]-raw[8]) if op_order[0] in (1,3,4) else 9223372036854775807)
+    from train import label as heads
+    def observations(bank):
+        for text,cls in bank:
+            seq=[i for i in encode(text,vocab) if i]
+            raw=inference(seq,p,True)
+            op,rev,reject=classify(seq,p)
+            want,back,_=heads(cls)
+            yield margins(raw),not reject and op==want and (op not in (1,3,4) or rev==back)
+    from itertools import product
+    trained=list(observations(grammar()["development"]+grammar()["program"]+grammar()["continuations"]))
+    cal=list(observations(grammar()["calibration"]))
+    candidates=[]
+    for cut in product((0,128,256,512,1024),repeat=3):
+        accepts=lambda margin:all(a>b for a,b in zip(margin,cut))
+        if any(ok and not accepts(margin) for margin,ok in trained):continue
+        good=sum(ok and accepts(margin) for margin,ok in cal)
+        bad=sum(not ok and accepts(margin) for margin,ok in cal)
+        candidates.append((good-2*bad,good,-sum(cut),cut,bad))
+    _,good,_,threshold,bad=max(candidates)
+    (HERE/"calibration.json").write_text(json.dumps(dict(threshold=threshold,correct=good,
+        wrong_accepted=bad,total=len(cal),evaluated=len(candidates)),indent=2)+chr(10))
     header=f"#pragma once\n#define DIM {d}\n#define HEAD {d//2}\n#define FF {cp['config'][1]}\n#define ATT_SCALE {round(64*math.sqrt(d//2))}\n"
     payload="".join(c_array("w_"+k,arr) for k,arr in p.items())
     payload+=c_array("w_exp",EXP,"uint8_t")+c_array("w_alias",alias,"uint8_t")
     (HERE/"weights.h").write_text(header+payload)
-    gram="#pragma once\n"
+    gram="#pragma once\n"+c_array("language_cut",threshold,"uint16_t")
     def pack(name,rows,arity=None):
         nonlocal gram
         data=[]

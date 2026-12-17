@@ -129,9 +129,15 @@ static int8_t select_op(const Clause31 *c,bool *reverse,uint32_t *calls)
         if (raw[k]>raw[op]) { op=k;tie=false; }
         else if (raw[k]==raw[op]) tie=true;
     }
-    if (tie || raw[10]>=raw[11]) return -1;
+    if (tie || raw[11]-raw[10]<=WORD(language_cut)) return -1;
+    for (uint8_t k=0;k<8;k++)
+        if (k!=op && raw[op]-raw[k]<=WORD(language_cut+1)) return -1;
     bool directed=op==1 || op==3 || op==4;
-    if (directed && raw[8]==raw[9]) return -1;
+    if (directed) {
+        int32_t margin=raw[9]-raw[8];
+        if (margin<0) margin=-margin;
+        if (margin<=WORD(language_cut+2)) return -1;
+    }
     *reverse=directed && raw[9]>raw[8];
     return op;
 }
