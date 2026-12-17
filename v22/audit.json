@@ -1,0 +1,121 @@
+{
+  "total": 1080,
+  "counts": {
+    "128": 90,
+    "192": 138,
+    "256": 194,
+    "384": 202,
+    "512": 257,
+    "906": 443
+  },
+  "reasons": {
+    "128": {
+      "unknown": 990,
+      "passed": 90
+    },
+    "192": {
+      "unknown": 942,
+      "passed": 138
+    },
+    "256": {
+      "unknown": 886,
+      "passed": 194
+    },
+    "384": {
+      "unknown": 878,
+      "passed": 202
+    },
+    "512": {
+      "unknown": 823,
+      "passed": 257
+    },
+    "906": {
+      "unknown": 637,
+      "passed": 443
+    }
+  },
+  "replayed_v21": {
+    "valid": 1080,
+    "invalid": 0,
+    "accepted": 172,
+    "exact": 104,
+    "execution": 104,
+    "unsafe": 0,
+    "invalid_rejected": 0,
+    "valid_rejected": 908,
+    "silent": 68,
+    "critical_silent": 0,
+    "critical": 72,
+    "neural_exact": 104,
+    "neural_execution": 104,
+    "legacy": 0
+  },
+  "inherited_classes": {
+    "MUL": 1232,
+    "RDIV": 301,
+    "REJECT": 3268,
+    "ADD": 1117,
+    "SUB": 712,
+    "DIV": 1161,
+    "RSUB": 739,
+    "MOD": 1728,
+    "RMOD": 123,
+    "HALF": 1376,
+    "TRIPLE": 1820,
+    "DOUBLE": 1894
+  },
+  "inherited_sources": {
+    "qwen": 2024,
+    "contrast": 3127,
+    "trusted": 21,
+    "v2_bank": 71,
+    "continuation": 266,
+    "reusable": 116,
+    "context": 801,
+    "context_qwen": 9045
+  },
+  "missing": [
+    "dividend",
+    "start",
+    "join",
+    "quantities",
+    "factors",
+    "recipients",
+    "splitting",
+    "grouping"
+  ],
+  "clean_counts": {
+    "MUL": 749,
+    "REJECT": 3514,
+    "RDIV": 282,
+    "ADD": 649,
+    "SUB": 439,
+    "DIV": 709,
+    "RMOD": 92,
+    "RSUB": 624,
+    "MOD": 1088,
+    "HALF": 876,
+    "TRIPLE": 1117,
+    "DOUBLE": 1174
+  },
+  "clean_sources": {
+    "qwen": 1962,
+    "v22-qwen": 541,
+    "contrast": 3115,
+    "trusted": 19,
+    "v2_bank": 68,
+    "reusable": 113,
+    "continuation": 262,
+    "context": 443,
+    "context_qwen": 4790
+  },
+  "filters": {
+    "holdout_overlap": 216,
+    "normalize_duplicate": 175,
+    "uncertain_meaning": 1,
+    "context_cap": 4488,
+    "label_collisions": 1
+  },
+  "unique": 11313,
+  "skeletons": 7349
+}
