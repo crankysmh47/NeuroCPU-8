@@ -1,0 +1,20 @@
+Loaded 9330 .text at address 0x0
+Loaded 2 .data
+diagnostic simulation passed; lowest observed SP = 0x77C
+Loaded 13026 .text at address 0x0
+Loaded 26 .data
+Inference cycles 467881
+Submit-to-LCD cycles 1642044
+Inference cycles 390315
+Inference cycles 390534
+Submit-to-LCD cycles 2345150
+Inference cycles 467702
+Submit-to-LCD cycles 1686139
+Inference cycles 468132
+Inference cycles 390113
+Inference cycles 313058
+Submit-to-LCD cycles 3346461
+final simulation passed; lowest observed SP = 0x75C
+Loaded 20690 .text at address 0x0
+Loaded 10 .data
+cases simulation passed; lowest observed SP = 0x707

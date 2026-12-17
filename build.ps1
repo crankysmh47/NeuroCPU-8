@@ -1,4 +1,4 @@
-param([string]$Toolchain = "$PSScriptRoot/tools-local/avr/bin", [switch]$Acceptance)
+param([string]$Toolchain = "$PSScriptRoot/tools-local/avr/bin", [switch]$Acceptance, [switch]$Transformer)
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -14,8 +14,15 @@ try {
         '-Icore','-Igenerated','-Wl,--gc-sections')
     $sources = @('core/bytecode.c','core/compiler.c','core/ui.c','generated/model.c',
         'avr/board.c','avr/infer.S','avr/vm.S')
+    $output = 'release'
+    if ($Transformer) {
+        $output = 'release/v3'
+        New-Item -ItemType Directory -Force $output | Out-Null
+        $common = @('-Iv3','-DNEURO_V3') + $common
+        $sources = ($sources | Where-Object { $_ -ne 'avr/infer.S' }) + @('v3/infer.c','v3/dot.S')
+    }
     foreach ($mode in 'final','diagnostic') {
-        $base = "release/$mode"
+        $base = "$output/$mode"
         $flags = @()
         if ($mode -eq 'diagnostic') { $flags += '-DDIAGNOSTIC' }
         Invoke-Checked $gcc ($common + $flags + $sources + @("-Wl,-Map=$base.map",'-o',"$base.elf"))

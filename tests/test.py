@@ -2,15 +2,18 @@
 import ctypes as c
 import itertools
 import json
+import os
 from pathlib import Path
 import subprocess
 
 root = Path(__file__).resolve().parents[1]
 lib = root / "host" / "neuro.dll"
+transformer = os.environ.get("NEURO_V3") == "1"
+variant = ["-DNEURO_V3", "v3/infer.c"] if transformer else []
 subprocess.run(["gcc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-O2", "-shared",
                 "-Icore", "-Igenerated", "generated/model.c", "core/compiler.c",
                 "core/bytecode.c", "core/ui.c", "reference/runtime.c", "host/shim.c",
-                "-o", str(lib)], cwd=root, check=True)
+                *variant, "-o", str(lib)], cwd=root, check=True)
 cpu = c.CDLL(str(lib))
 u8, u32, i16 = c.c_uint8, c.c_uint32, c.c_int16
 
@@ -99,11 +102,14 @@ for raw in [
     p = Program((u8 * 96).from_buffer_copy(raw.ljust(96,b"\0")),len(raw))
     assert not cpu.verify(c.byref(p)), raw
 
-vectors = json.loads((root/"generated/vectors.json").read_text())["vectors"]
+vectors = json.loads((root/("v3/vectors.json" if transformer else "generated/vectors.json")).read_text())["vectors"]
 for vector in vectors:
     scores = (c.c_int32 * 7)()
     cpu.infer((u8 * 4)(*vector["tokens"]),scores)
     assert list(scores) == vector["scores"], vector["form"]
+    if transformer:
+        cpu.infer_trace.restype = c.c_int32
+        assert cpu.infer_trace((u8 * 4)(*vector["tokens"]), scores) == vector["trace"]
 print(f"Python and host C exact scores: {len(vectors)} forms")
 golden = json.loads((root/"tests/golden.json").read_text())
 for line,outcome,*code in golden:

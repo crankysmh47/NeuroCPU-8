@@ -1,0 +1,34 @@
+release/v3/final.elf  :
+section                     size      addr
+.data                         26   8388864
+.text                      13026         0
+.bss                         360   8388890
+.comment                      17         0
+.note.gnu.avr.deviceinfo      64         0
+.debug_aranges               840         0
+.debug_info                21217         0
+.debug_abbrev               4965         0
+.debug_line                 9697         0
+.debug_frame                1556         0
+.debug_str                  2449         0
+.debug_loc                 15246         0
+.debug_ranges               1736         0
+Total                      71199
+
+
+release/v3/diagnostic.elf  :
+section                     size      addr
+.data                          2   8388864
+.text                       9330         0
+.bss                          47   8388866
+.comment                      17         0
+.note.gnu.avr.deviceinfo      64         0
+.debug_aranges               736         0
+.debug_info                16813         0
+.debug_abbrev               4167         0
+.debug_line                 7954         0
+.debug_frame                1188         0
+.debug_str                  2120         0
+.debug_loc                 11396         0
+.debug_ranges               1344         0
+Total                      55178

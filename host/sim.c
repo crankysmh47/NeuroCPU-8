@@ -14,6 +14,10 @@ static unsigned selected, min_sp = 0x900;
 static char serial[2048], lcd[2][17];
 static size_t length;
 static unsigned last, address, upper, four_bit, low;
+static uint32_t infer_pc = UINT32_MAX;
+static unsigned infer_sp;
+static uint64_t infer_start, submit, display_time;
+static char target[2][17];
 
 static void matrix(void)
 {
@@ -57,6 +61,8 @@ static void lcd_port(avr_irq_t *irq, uint32_t value, void *unused)
             }
         }
     }
+    if (submit && !display_time && !strcmp(lcd[0],target[0]) && !strcmp(lcd[1],target[1]))
+        display_time = avr->cycle - submit;
     last = value;
 }
 
@@ -68,6 +74,13 @@ static void advance(unsigned ms)
         assert(state != cpu_Crashed && state != cpu_Done);
         unsigned sp = avr->data[0x5d] | (unsigned)avr->data[0x5e] << 8;
         if (sp >= 0x100 && sp < min_sp) min_sp = sp;
+        if (!infer_start && avr->pc == infer_pc) {
+            infer_start = avr->cycle;
+            infer_sp = sp;
+        } else if (infer_start && sp == infer_sp+2) {
+            printf("Inference cycles %llu\n",(unsigned long long)(avr->cycle-infer_start));
+            infer_start = 0;
+        }
     }
 }
 
@@ -76,6 +89,10 @@ static void press(char c)
     const char *layout = "123A456B789C*0#D";
     const char *p = strchr(layout,c);
     assert(p);
+    if (c == '#' && target[0][0]) {
+        submit = avr->cycle;
+        display_time = 0;
+    }
     key = p - layout;
     matrix();
     advance(30);
@@ -100,6 +117,12 @@ static void enter(const char *text)
     advance(180);
 }
 
+static void measure(const char *first,const char *second)
+{
+    snprintf(target[0],17,"%-16s",first);
+    snprintf(target[1],17,"%-16s",second);
+}
+
 static void expect(const char *first, const char *second)
 {
     char a[17], b[17];
@@ -108,6 +131,12 @@ static void expect(const char *first, const char *second)
     if (strcmp(lcd[0],a) || strcmp(lcd[1],b))
         fprintf(stderr,"LCD [%s] [%s], expected [%s] [%s]\n",lcd[0],lcd[1],a,b);
     assert(!strcmp(lcd[0],a) && !strcmp(lcd[1],b));
+    if (target[0][0]) {
+        assert(display_time);
+        printf("Submit-to-LCD cycles %llu\n",(unsigned long long)display_time);
+        target[0][0] = 0;
+        submit = 0;
+    }
 }
 
 int main(int argc, char **argv)
@@ -119,6 +148,9 @@ int main(int argc, char **argv)
     assert(avr && !avr_init(avr));
     avr->frequency = 16000000;
     avr_load_firmware(avr,&image);
+    if (!strcmp(argv[2],"final"))
+        for (uint32_t i=0;i<image.symbolcount;i++)
+            if (!strcmp(image.symbol[i]->symbol,"infer")) infer_pc=image.symbol[i]->addr;
     uint32_t uart_flags = 0;
     avr_ioctl(avr,AVR_IOCTL_UART_SET_FLAGS('0'),&uart_flags);
     avr_irq_register_notify(avr_io_getirq(avr,AVR_IOCTL_UART_GETIRQ('0'),UART_IRQ_OUTPUT),uart,NULL);
@@ -129,7 +161,10 @@ int main(int argc, char **argv)
     matrix();
     advance(200);
     if (!strcmp(argv[2],"diagnostic")) {
+        for (unsigned i=0; i<30 && !strstr(serial,"SELF TEST"); ++i) advance(100);
+        if (!strstr(serial,"SELF TEST PASS\n")) fprintf(stderr,"Diagnostic serial: %s\n",serial);
         assert(strstr(serial,"SELF TEST PASS\n"));
+        advance(10);
         expect("NEUROCPU-8 DIAG","PASS KEY:");
         for (const char *p = "123A456B789C*0#D"; *p; ++p) {
             press(*p);
@@ -145,19 +180,37 @@ int main(int argc, char **argv)
     } else if (!strcmp(argv[2],"final")) {
         for (const char *p = "23B3*12222*2663*5555"; *p; ++p) press(*p);
         expect("add 12 and 5","");
+        measure("RESULT","17");
         press('#'); advance(150); expect("RESULT","17");
         assert(strstr(serial,"10 0C 00\n11 05 00\n30 00 00\n00 00 00\nRESULT 17\n"));
+        measure("ENTER A","");
         enter("make a program that adds two numbers and doubles the result");
         expect("ENTER A","");
         enter("7"); expect("ENTER B","");
         enter("5"); expect("RESULT","24");
+        enter("make a program that adds two numbers then bad");
+        expect("ERROR","SYNTAX ERROR");
         press('D'); advance(150); expect("ENTER A","");
         enter("2"); expect("ENTER B","");
         enter("9"); expect("RESULT","22");
+        measure("ERROR","DIV BY ZERO");
         enter("divide 12 by 0"); expect("ERROR","DIV BY ZERO");
+        char long_line[96];
+        memset(long_line,' ',95);
+        long_line[95]=0;
+        const char *chain="set a to 7 then set b to 5 then subtract b from a then multiply by 3 then add 2";
+        memcpy(long_line,chain,strlen(chain));
+        measure("RESULT","8");
+        enter(long_line); expect("RESULT","8");
         assert(strstr(serial,"ERROR 04\n"));
+        four_bit = low = last = 0;
+        avr_reset(avr);
+        advance(200);
+        press('D');
+        expect("","");
     } else {
-        advance(800);
+        for (unsigned i=0; i<120 && !strstr(serial,"AVR CASES PASS\n") && !strstr(serial,"AVR CASES FAIL\n"); ++i) advance(100);
+        if (!strstr(serial,"AVR CASES PASS\n")) fprintf(stderr,"Acceptance serial: %s\n",serial);
         assert(strstr(serial,"AVR CASES PASS\n"));
     }
     printf("%s simulation passed; lowest observed SP = 0x%03X\n",argv[2],min_sp);

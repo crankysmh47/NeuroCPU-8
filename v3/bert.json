@@ -1,0 +1,18 @@
+{
+  "distillation": {
+    "source": "T3-451",
+    "before": 14,
+    "after": 14,
+    "total": 18
+  },
+  "model": "google/bert_uncased_L-2_H-128_A-2",
+  "revision": "30b0a37ccaaa32f332884b96992754e246e48c5f",
+  "parameters": 4387456,
+  "curve": [
+    18,
+    18,
+    18
+  ],
+  "total": 18,
+  "seconds": 4.984000000004016
+}

@@ -5,7 +5,12 @@
 #include <util/delay.h>
 #include <string.h>
 #ifdef DIAGNOSTIC
+#ifdef NEURO_V3
+#include "../v3/vectors.h"
+extern int32_t infer_trace(const uint8_t tokens[4], int32_t scores[CLASSES]);
+#else
 #include "vectors.h"
+#endif
 #endif
 
 static volatile uint32_t tick;
@@ -149,7 +154,11 @@ static bool self_test(void)
         uint8_t tokens[4];
         int32_t scores[CLASSES];
         memcpy_P(tokens,vectors[i].tokens,sizeof tokens);
+#ifdef NEURO_V3
+        if ((uint32_t)infer_trace(tokens,scores) != pgm_read_dword(&vectors[i].trace)) return false;
+#else
         infer(tokens,scores);
+#endif
         for (uint8_t j = 0; j < CLASSES; ++j)
             if ((uint32_t)scores[j] != pgm_read_dword(&vectors[i].scores[j])) return false;
     }

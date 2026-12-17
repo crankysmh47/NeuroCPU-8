@@ -1,5 +1,6 @@
 #include "cpu.h"
 
+#ifndef NEURO_V3
 void infer(const uint8_t tokens[4], int32_t scores[CLASSES])
 {
     int16_t hidden[HIDDEN] = {0};
@@ -14,6 +15,8 @@ void infer(const uint8_t tokens[4], int32_t scores[CLASSES])
             if (hidden[j] > 0) scores[i] += (int32_t)hidden[j] * weights_out[i][j];
     }
 }
+
+#endif
 
 Status arithmetic(uint8_t op, int16_t left, int16_t right, int16_t *result)
 {

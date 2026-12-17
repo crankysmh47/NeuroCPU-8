@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="14.0">
+  <PropertyGroup>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>7.0</ProjectVersion>
+    <ToolchainName>com.Atmel.AVRGCC8.C</ToolchainName>
+    <ProjectGuid>98ed924e-ede9-499a-894b-8f5e394cb68c</ProjectGuid>
+    <avrdevice>ATmega328P</avrdevice>
+    <avrdeviceseries>megaAVR</avrdeviceseries>
+    <Configuration Condition=" '$(Configuration)' == '' ">Release</Configuration>
+    <OutputType>Executable</OutputType>
+    <Language>C</Language>
+    <OutputFileName>NeuroCPU8-V3</OutputFileName>
+    <OutputFileExtension>.elf</OutputFileExtension>
+    <OutputDirectory>$(MSBuildProjectDirectory)\$(Configuration)</OutputDirectory>
+    <AssemblyName>NeuroCPU8-V3</AssemblyName>
+    <Name>NeuroCPU8-V3</Name>
+    <RootNamespace>NeuroCPU8-V3</RootNamespace>
+    <ToolchainFlavour>Native</ToolchainFlavour>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <ToolchainSettings>
+      <AvrGcc>
+        <avrgcc.common.Device>-mmcu=atmega328p</avrgcc.common.Device>
+        <avrgcc.common.outputfiles.hex>True</avrgcc.common.outputfiles.hex>
+        <avrgcc.compiler.symbols.DefSymbols>
+          <ListValues>
+            <Value>F_CPU=16000000UL</Value>
+            <Value>NEURO_V3</Value>
+          </ListValues>
+        </avrgcc.compiler.symbols.DefSymbols>
+        <avrgcc.compiler.directories.IncludePaths>
+          <ListValues><Value>../core</Value><Value>../generated</Value></ListValues>
+        </avrgcc.compiler.directories.IncludePaths>
+        <avrgcc.compiler.optimization.level>Optimize for size (-Os)</avrgcc.compiler.optimization.level>
+        <avrgcc.compiler.warnings.AllWarnings>True</avrgcc.compiler.warnings.AllWarnings>
+        <avrgcc.compiler.miscellaneous.OtherFlags>-std=gnu11 -Wextra -ffunction-sections -fdata-sections</avrgcc.compiler.miscellaneous.OtherFlags>
+        <avrgcc.assembler.general.IncludePaths>
+          <ListValues><Value>../core</Value><Value>../generated</Value></ListValues>
+        </avrgcc.assembler.general.IncludePaths>
+        <avrgcc.linker.miscellaneous.LinkerFlags>-Wl,--gc-sections,-Map=NeuroCPU8.map</avrgcc.linker.miscellaneous.LinkerFlags>
+      </AvrGcc>
+    </ToolchainSettings>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Diagnostic' ">
+    <ToolchainSettings>
+      <AvrGcc>
+        <avrgcc.common.Device>-mmcu=atmega328p</avrgcc.common.Device>
+        <avrgcc.common.outputfiles.hex>True</avrgcc.common.outputfiles.hex>
+        <avrgcc.compiler.symbols.DefSymbols>
+          <ListValues>
+            <Value>F_CPU=16000000UL</Value>
+            <Value>NEURO_V3</Value>
+            <Value>DIAGNOSTIC</Value>
+          </ListValues>
+        </avrgcc.compiler.symbols.DefSymbols>
+        <avrgcc.compiler.directories.IncludePaths>
+          <ListValues><Value>../core</Value><Value>../generated</Value></ListValues>
+        </avrgcc.compiler.directories.IncludePaths>
+        <avrgcc.compiler.optimization.level>Optimize for size (-Os)</avrgcc.compiler.optimization.level>
+        <avrgcc.compiler.warnings.AllWarnings>True</avrgcc.compiler.warnings.AllWarnings>
+        <avrgcc.compiler.miscellaneous.OtherFlags>-std=gnu11 -Wextra -ffunction-sections -fdata-sections</avrgcc.compiler.miscellaneous.OtherFlags>
+        <avrgcc.assembler.general.IncludePaths>
+          <ListValues><Value>../core</Value><Value>../generated</Value></ListValues>
+        </avrgcc.assembler.general.IncludePaths>
+        <avrgcc.linker.miscellaneous.LinkerFlags>-Wl,--gc-sections,-Map=NeuroCPU8.map</avrgcc.linker.miscellaneous.LinkerFlags>
+      </AvrGcc>
+    </ToolchainSettings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="core\bytecode.c"><SubType>compile</SubType></Compile>
+    <Compile Include="core\compiler.c"><SubType>compile</SubType></Compile>
+    <Compile Include="core\ui.c"><SubType>compile</SubType></Compile>
+    <Compile Include="core\cpu.h"><SubType>compile</SubType></Compile>
+    <Compile Include="core\opcodes.h"><SubType>compile</SubType></Compile>
+    <Compile Include="generated\model.c"><SubType>compile</SubType></Compile>
+    <Compile Include="generated\model.h"><SubType>compile</SubType></Compile>
+    <Compile Include="generated\model_dims.h"><SubType>compile</SubType></Compile>
+    <Compile Include="generated\vectors.h"><SubType>compile</SubType></Compile>
+    <Compile Include="avr\board.c"><SubType>compile</SubType></Compile>
+    <Compile Include="v3\infer.c"><SubType>compile</SubType></Compile>
+    <Compile Include="v3\dot.S"><SubType>compile</SubType></Compile>
+    <Compile Include="avr\vm.S"><SubType>compile</SubType></Compile>
+  </ItemGroup>
+  <Import Project="$(AVRSTUDIO_EXE_PATH)\Vs\Compiler.targets" />
+</Project>

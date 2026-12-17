@@ -10,6 +10,7 @@ cc -Wall -Wextra -Werror -O2 -I"$prefix/include/simavr" host/sim.c \
 
 export LD_LIBRARY_PATH="$lib:${LD_LIBRARY_PATH:-}"
 ulimit -c 0
-tools-local/neuro-sim release/diagnostic.elf diagnostic
-tools-local/neuro-sim release/final.elf final
+release_dir=${RELEASE_DIR:-release}
+tools-local/neuro-sim "$release_dir/diagnostic.elf" diagnostic
+tools-local/neuro-sim "$release_dir/final.elf" final
 tools-local/neuro-sim tools-local/target.elf cases

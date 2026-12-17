@@ -16,4 +16,3 @@ with ThreadPoolExecutor(2) as ex,p.open("a",encoding="ascii",buffering=1) as f:
         if r is not None:
             f.write(json.dumps(r)+"\n")
             print(r["index"],len(r["verified"]),round(time.monotonic()-start,1),flush=True)
-

@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Atmel Studio Solution File, Format Version 11.00
+VisualStudioVersion = 14.0.23107.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "NeuroCPU8-V3", "NeuroCPU8-V3.cproj", "{98ED924E-EDE9-499A-894B-8F5E394CB68C}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Diagnostic|AVR = Diagnostic|AVR
+        Release|AVR = Release|AVR
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {98ED924E-EDE9-499A-894B-8F5E394CB68C}.Diagnostic|AVR.ActiveCfg = Diagnostic|AVR
+        {98ED924E-EDE9-499A-894B-8F5E394CB68C}.Diagnostic|AVR.Build.0 = Diagnostic|AVR
+        {98ED924E-EDE9-499A-894B-8F5E394CB68C}.Release|AVR.ActiveCfg = Release|AVR
+        {98ED924E-EDE9-499A-894B-8F5E394CB68C}.Release|AVR.Build.0 = Release|AVR
+    EndGlobalSection
+EndGlobal

@@ -1,0 +1,185 @@
+{
+  "device": "cuda",
+  "corpus": 11422,
+  "skeletons": 7452,
+  "encodable": 11036,
+  "selected": "T1-336",
+  "seconds": 20.0,
+  "stages": {
+    "teacher": {
+      "validation": 14,
+      "validation_total": 18,
+      "legacy": 13,
+      "parameters": 554496,
+      "loss": 0.3897257447242737
+    },
+    "screen24": {
+      "validation": 12,
+      "validation_total": 18,
+      "legacy": 7,
+      "parameters": 14784,
+      "loss": 0.5132538080215454
+    },
+    "screen32": {
+      "validation": 10,
+      "validation_total": 18,
+      "legacy": 8,
+      "parameters": 15552,
+      "loss": 0.9950295686721802
+    },
+    "init-336": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": null
+    },
+    "T1-336": {
+      "validation": 18,
+      "validation_total": 18,
+      "legacy": 7,
+      "parameters": 5728,
+      "loss": 1.1005160808563232
+    },
+    "MLM-336": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": 3.6320226192474365
+    },
+    "T2-336": {
+      "validation": 10,
+      "validation_total": 18,
+      "legacy": 4,
+      "parameters": 5728,
+      "loss": 1.6262685060501099
+    },
+    "contrast-336": {
+      "validation": 0,
+      "validation_total": 18,
+      "legacy": 1,
+      "parameters": 5728,
+      "loss": 0.7841722965240479
+    },
+    "T3-336": {
+      "validation": 16,
+      "validation_total": 18,
+      "legacy": 9,
+      "parameters": 5728,
+      "loss": 1.1759206056594849
+    },
+    "init-451": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": null
+    },
+    "T1-451": {
+      "validation": 12,
+      "validation_total": 18,
+      "legacy": 4,
+      "parameters": 5728,
+      "loss": 0.8820225596427917
+    },
+    "MLM-451": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": 3.8061821460723877
+    },
+    "T2-451": {
+      "validation": 16,
+      "validation_total": 18,
+      "legacy": 7,
+      "parameters": 5728,
+      "loss": 1.3458068370819092
+    },
+    "contrast-451": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": 0.6121916770935059
+    },
+    "T3-451": {
+      "validation": 14,
+      "validation_total": 18,
+      "legacy": 8,
+      "parameters": 5728,
+      "loss": 0.9382230639457703
+    },
+    "init-922": {
+      "validation": 4,
+      "validation_total": 18,
+      "legacy": 1,
+      "parameters": 5728,
+      "loss": null
+    },
+    "T1-922": {
+      "validation": 6,
+      "validation_total": 18,
+      "legacy": 6,
+      "parameters": 5728,
+      "loss": 1.440274715423584
+    },
+    "MLM-922": {
+      "validation": 0,
+      "validation_total": 18,
+      "legacy": 0,
+      "parameters": 5728,
+      "loss": 3.6200673580169678
+    },
+    "T2-922": {
+      "validation": 10,
+      "validation_total": 18,
+      "legacy": 7,
+      "parameters": 5728,
+      "loss": 0.797185480594635
+    },
+    "contrast-922": {
+      "validation": 0,
+      "validation_total": 18,
+      "legacy": 2,
+      "parameters": 5728,
+      "loss": 1.012387990951538
+    },
+    "T3-922": {
+      "validation": 2,
+      "validation_total": 18,
+      "legacy": 5,
+      "parameters": 5728,
+      "loss": 2.2174324989318848
+    },
+    "T4-922": {
+      "validation": 10,
+      "validation_total": 18,
+      "legacy": 7,
+      "parameters": 5728,
+      "loss": 3.073244571685791
+    },
+    "T5-922": {
+      "validation": 14,
+      "validation_total": 18,
+      "legacy": 6,
+      "parameters": 5728,
+      "loss": 2.1919403076171875
+    },
+    "v1-specialized": {
+      "validation": 16,
+      "validation_total": 18,
+      "legacy": 19,
+      "parameters": 5728,
+      "loss": 0.000831396144349128
+    },
+    "qat": {
+      "validation": 16,
+      "validation_total": 18,
+      "legacy": 19,
+      "parameters": 5728,
+      "loss": 0.0018864594167098403
+    }
+  }
+}

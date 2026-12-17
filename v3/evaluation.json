@@ -1,0 +1,1049 @@
+{
+  "T1-336": {
+    "calibration": [
+      [
+        0,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 4,
+            "exact": 4,
+            "silent": 13,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.25,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give the sum when you add 12 to 5",
+              17,
+              -7
+            ],
+            [
+              "give the sum when you add -31 to 7",
+              -24,
+              38
+            ],
+            [
+              "give the sum when you add 24 to 0",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.25,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 4,
+            "exact": 4,
+            "silent": 13,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.25,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give the sum when you add 12 to 5",
+              17,
+              -7
+            ],
+            [
+              "give the sum when you add -31 to 7",
+              -24,
+              38
+            ],
+            [
+              "give the sum when you add 24 to 0",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.5,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 4,
+            "exact": 4,
+            "silent": 13,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.25,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give the sum when you add 12 to 5",
+              17,
+              -7
+            ],
+            [
+              "give the sum when you add -31 to 7",
+              -24,
+              38
+            ],
+            [
+              "give the sum when you add 24 to 0",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        1,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 4,
+            "exact": 4,
+            "silent": 13,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.25,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give the sum when you add 12 to 5",
+              17,
+              -7
+            ],
+            [
+              "give the sum when you add -31 to 7",
+              -24,
+              38
+            ],
+            [
+              "give the sum when you add 24 to 0",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        2,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 4,
+            "exact": 4,
+            "silent": 7,
+            "invalid_rejected": 2,
+            "valid_rejected": 4,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.25,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give the sum when you add 12 to 5",
+              17,
+              -7
+            ],
+            [
+              "give the sum when you add -31 to 7",
+              -24,
+              38
+            ],
+            [
+              "give the sum when you add 24 to 0",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        4,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 0,
+            "exact": 0,
+            "silent": 3,
+            "invalid_rejected": 2,
+            "valid_rejected": 12,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.0,
+          "families": 5,
+          "silent_examples": [
+            [
+              "use 12 to divide the number 5",
+              0,
+              2
+            ],
+            [
+              "use -31 to divide the number 7",
+              0,
+              -4
+            ],
+            [
+              "use 32767 to divide the number 3",
+              0,
+              10922
+            ]
+          ]
+        }
+      ]
+    ],
+    "threshold": 4,
+    "bounded": {
+      "total": {
+        "valid": 24,
+        "invalid": 6,
+        "correct": 4,
+        "exact": 4,
+        "silent": 6,
+        "invalid_rejected": 6,
+        "valid_rejected": 12,
+        "length_rejected": 0,
+        "operation_correct": 12,
+        "direction_total": 16,
+        "direction_joint_correct": 8
+      },
+      "macro": 0.16666666666666666,
+      "families": 9,
+      "silent_examples": [
+        [
+          "please give 12 with 5 added",
+          17,
+          2
+        ],
+        [
+          "please give -31 with 7 added",
+          -24,
+          -4
+        ],
+        [
+          "please give 32767 with 3 added",
+          null,
+          10922
+        ]
+      ]
+    },
+    "challenge": {
+      "total": {
+        "valid": 20,
+        "invalid": 4,
+        "correct": 0,
+        "exact": 0,
+        "silent": 0,
+        "invalid_rejected": 4,
+        "valid_rejected": 20,
+        "length_rejected": 12,
+        "operation_correct": 0,
+        "direction_total": 4,
+        "direction_joint_correct": 0
+      },
+      "macro": 0.0,
+      "families": 7,
+      "silent_examples": []
+    }
+  },
+  "v1-specialized": {
+    "calibration": [
+      [
+        0,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.25,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.5,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        1,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        2,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        4,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ]
+    ],
+    "threshold": 0,
+    "bounded": {
+      "total": {
+        "valid": 24,
+        "invalid": 6,
+        "correct": 12,
+        "exact": 12,
+        "silent": 15,
+        "invalid_rejected": 0,
+        "valid_rejected": 0,
+        "length_rejected": 0,
+        "operation_correct": 12,
+        "direction_total": 16,
+        "direction_joint_correct": 4
+      },
+      "macro": 0.5,
+      "families": 9,
+      "silent_examples": [
+        [
+          "reduce the number 12 by 5",
+          7,
+          2
+        ],
+        [
+          "reduce the number -31 by 7",
+          -38,
+          -4
+        ],
+        [
+          "reduce the number 32767 by 3",
+          32764,
+          10922
+        ]
+      ]
+    },
+    "challenge": {
+      "total": {
+        "valid": 20,
+        "invalid": 4,
+        "correct": 4,
+        "exact": 4,
+        "silent": 7,
+        "invalid_rejected": 0,
+        "valid_rejected": 12,
+        "length_rejected": 12,
+        "operation_correct": 4,
+        "direction_total": 4,
+        "direction_joint_correct": 0
+      },
+      "macro": 0.2,
+      "families": 7,
+      "silent_examples": [
+        [
+          "with divisor 12 report the quotient for dividend 5",
+          0,
+          17
+        ],
+        [
+          "with divisor -31 report the quotient for dividend 7",
+          0,
+          -24
+        ],
+        [
+          "with divisor 24 report the quotient for dividend 0",
+          0,
+          24
+        ]
+      ]
+    }
+  },
+  "qat": {
+    "calibration": [
+      [
+        0,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.25,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        0.5,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        1,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        2,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ],
+      [
+        4,
+        {
+          "total": {
+            "valid": 16,
+            "invalid": 2,
+            "correct": 5,
+            "exact": 4,
+            "silent": 12,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 8,
+            "direction_total": 8,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.3125,
+          "families": 5,
+          "silent_examples": [
+            [
+              "give 12 after you subtract 5 from it",
+              7,
+              -7
+            ],
+            [
+              "give -31 after you subtract 7 from it",
+              -38,
+              38
+            ],
+            [
+              "give 24 after you subtract 0 from it",
+              24,
+              -24
+            ]
+          ]
+        }
+      ]
+    ],
+    "threshold": 0,
+    "bounded": {
+      "total": {
+        "valid": 24,
+        "invalid": 6,
+        "correct": 12,
+        "exact": 12,
+        "silent": 15,
+        "invalid_rejected": 0,
+        "valid_rejected": 0,
+        "length_rejected": 0,
+        "operation_correct": 12,
+        "direction_total": 16,
+        "direction_joint_correct": 4
+      },
+      "macro": 0.5,
+      "families": 9,
+      "silent_examples": [
+        [
+          "reduce the number 12 by 5",
+          7,
+          2
+        ],
+        [
+          "reduce the number -31 by 7",
+          -38,
+          -4
+        ],
+        [
+          "reduce the number 32767 by 3",
+          32764,
+          10922
+        ]
+      ],
+      "float_comparison": {
+        "metrics": {
+          "total": {
+            "valid": 24,
+            "invalid": 6,
+            "correct": 12,
+            "exact": 12,
+            "silent": 15,
+            "invalid_rejected": 0,
+            "valid_rejected": 0,
+            "length_rejected": 0,
+            "operation_correct": 12,
+            "direction_total": 16,
+            "direction_joint_correct": 4
+          },
+          "macro": 0.5,
+          "families": 9,
+          "silent_examples": [
+            [
+              "reduce the number 12 by 5",
+              7,
+              2
+            ],
+            [
+              "reduce the number -31 by 7",
+              -38,
+              -4
+            ],
+            [
+              "reduce the number 32767 by 3",
+              32764,
+              10922
+            ]
+          ]
+        },
+        "bytecode_changes": 0,
+        "outcome_changes": 0
+      }
+    },
+    "challenge": {
+      "total": {
+        "valid": 20,
+        "invalid": 4,
+        "correct": 4,
+        "exact": 4,
+        "silent": 7,
+        "invalid_rejected": 0,
+        "valid_rejected": 12,
+        "length_rejected": 12,
+        "operation_correct": 4,
+        "direction_total": 4,
+        "direction_joint_correct": 0
+      },
+      "macro": 0.2,
+      "families": 7,
+      "silent_examples": [
+        [
+          "with divisor 12 report the quotient for dividend 5",
+          0,
+          17
+        ],
+        [
+          "with divisor -31 report the quotient for dividend 7",
+          0,
+          -24
+        ],
+        [
+          "with divisor 24 report the quotient for dividend 0",
+          0,
+          24
+        ]
+      ],
+      "float_comparison": {
+        "metrics": {
+          "total": {
+            "valid": 20,
+            "invalid": 4,
+            "correct": 4,
+            "exact": 4,
+            "silent": 7,
+            "invalid_rejected": 0,
+            "valid_rejected": 12,
+            "length_rejected": 12,
+            "operation_correct": 4,
+            "direction_total": 4,
+            "direction_joint_correct": 0
+          },
+          "macro": 0.2,
+          "families": 7,
+          "silent_examples": [
+            [
+              "with divisor 12 report the quotient for dividend 5",
+              0,
+              17
+            ],
+            [
+              "with divisor -31 report the quotient for dividend 7",
+              0,
+              -24
+            ],
+            [
+              "with divisor 24 report the quotient for dividend 0",
+              0,
+              24
+            ]
+          ]
+        },
+        "bytecode_changes": 0,
+        "outcome_changes": 0
+      }
+    }
+  },
+  "V1": {
+    "bounded": {
+      "total": {
+        "valid": 24,
+        "invalid": 6,
+        "correct": 0,
+        "exact": 0,
+        "silent": 0,
+        "invalid_rejected": 6,
+        "valid_rejected": 24,
+        "length_rejected": 0
+      },
+      "macro": 0.0,
+      "families": 9,
+      "silent_examples": []
+    },
+    "challenge": {
+      "total": {
+        "valid": 20,
+        "invalid": 4,
+        "correct": 0,
+        "exact": 0,
+        "silent": 0,
+        "invalid_rejected": 4,
+        "valid_rejected": 20,
+        "length_rejected": 0
+      },
+      "macro": 0.0,
+      "families": 7,
+      "silent_examples": []
+    }
+  },
+  "V2_GRU": {
+    "bounded": {
+      "total": {
+        "valid": 24,
+        "invalid": 6,
+        "correct": 0,
+        "exact": 0,
+        "silent": 0,
+        "invalid_rejected": 6,
+        "valid_rejected": 24,
+        "length_rejected": 0
+      },
+      "macro": 0.0,
+      "families": 9,
+      "silent_examples": []
+    },
+    "challenge": {
+      "total": {
+        "valid": 20,
+        "invalid": 4,
+        "correct": 0,
+        "exact": 0,
+        "silent": 0,
+        "invalid_rejected": 4,
+        "valid_rejected": 20,
+        "length_rejected": 0
+      },
+      "macro": 0.0,
+      "families": 7,
+      "silent_examples": []
+    }
+  },
+  "validation_direction": {
+    "T1-336": [
+      8,
+      8
+    ],
+    "T1-451": [
+      4,
+      8
+    ],
+    "T1-922": [
+      4,
+      8
+    ],
+    "T2-336": [
+      4,
+      8
+    ],
+    "T2-451": [
+      8,
+      8
+    ],
+    "T2-922": [
+      8,
+      8
+    ],
+    "T3-336": [
+      8,
+      8
+    ],
+    "T3-451": [
+      4,
+      8
+    ],
+    "T3-922": [
+      8,
+      8
+    ]
+  }
+}

@@ -3,6 +3,8 @@ from pathlib import Path
 HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent/"experiment"))
 from benchmark import case
+PROGRAM_HEADS=("create a program that","create a program to","write a program that","write a program to",
+               "make a program to","design a program that","build a program to","make a program that","i need a program that")
 banks={
 "validation":[("ADD","get the sum of {x} with {y}"),("RSUB","take {x} off the number {y}"),("MUL","give {x} times the quantity {y}"),("DIV","calculate {x} divided by the number {y}")],
 "calibration":[("ADD","give the sum when you add {x} to {y}"),("SUB","give {x} after you subtract {y} from it"),("MUL","compute the product for {x} and {y}"),("RDIV","use {x} to divide the number {y}")],
@@ -25,4 +27,3 @@ if __name__=="__main__":
     raw="".join(json.dumps(row,sort_keys=True)+"\n" for row in rows).encode("ascii")
     with (HERE/"manifest.jsonl").open("xb") as f: f.write(raw)
     (HERE/"manifest.sha256").write_text(hashlib.sha256(raw).hexdigest()+"\n")
-

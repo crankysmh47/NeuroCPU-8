@@ -1,0 +1,4 @@
+Hand-coded instruction trace (bytes, accumulator, output register, status): [('010000', 0, 0, 6), ('010100', 0, 0, 6), ('200000', 7, 0, 7), ('210100', 12, 0, 7), ('130200', 24, 0, 7), ('300000', 24, 24, 7), ('000000', 24, 24, 7)]
+Python and host C exact scores: 19 forms
+All 155 ordered operation sequences, five value sets each: 775 exact bytecode/results
+Timed keypad, display and saved-program lifecycle passed
