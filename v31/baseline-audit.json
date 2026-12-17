@@ -1,0 +1,29 @@
+{
+  "ablation": {
+    "original": 19,
+    "uniform": 13,
+    "disabled": 4
+  },
+  "historical_checkpoints": {
+    "T4-336": {
+      "matching_tokenizer": false,
+      "status": "historical only",
+      "sha256": "64848245c61387c9cd6230e84fad49322aee732dd183e2211f7cabc85c0966a6"
+    },
+    "T4-451": {
+      "matching_tokenizer": false,
+      "status": "historical only",
+      "sha256": "e951e21e704c5e641b315680e04fab56757ffcfaaf4785f7cfda5348197af086"
+    },
+    "T5-336": {
+      "matching_tokenizer": false,
+      "status": "historical only",
+      "sha256": "c25dc9c29f45f2134ae5da984438fbe458873361b804eef58b499fbf5ffe6e61"
+    },
+    "T5-451": {
+      "matching_tokenizer": false,
+      "status": "historical only",
+      "sha256": "8d77e8d4a3a879682107867393453fbe0228e9a1da3b5dffc469e4bf6df68a9c"
+    }
+  }
+}

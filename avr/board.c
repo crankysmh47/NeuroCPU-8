@@ -6,7 +6,11 @@
 #include <string.h>
 #ifdef DIAGNOSTIC
 #ifdef NEURO_V3
+#ifdef NEURO_V31
+#include "../v31/vectors.h"
+#else
 #include "../v3/vectors.h"
+#endif
 extern int32_t infer_trace(const uint8_t tokens[4], int32_t scores[CLASSES]);
 #else
 #include "vectors.h"

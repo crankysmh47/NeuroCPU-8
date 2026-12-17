@@ -191,6 +191,9 @@ static void emit_operand(Program *p, uint8_t opcode, Operand op)
     else emit(p, opcode + SLOT, op.token - VAR_A);
 }
 
+#ifdef NEURO_V31
+#define compile compile_legacy
+#endif
 Status compile(const char *line, Program *program, bool *reusable, uint32_t *calls)
 {
     size_t length = 0;
@@ -252,3 +255,12 @@ Status compile(const char *line, Program *program, bool *reusable, uint32_t *cal
     *reusable = request;
     return verify(program) ? OK : BAD_CODE;
 }
+#ifdef NEURO_V31
+#undef compile
+Status compile_expanded(const char *,Program *,bool *,uint32_t *);
+Status compile(const char *line,Program *program,bool *reusable,uint32_t *calls)
+{
+    Status status=compile_legacy(line,program,reusable,calls);
+    return status==SYNTAX ? compile_expanded(line,program,reusable,calls) : status;
+}
+#endif
