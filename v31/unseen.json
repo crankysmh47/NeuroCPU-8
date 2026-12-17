@@ -1,0 +1,14 @@
+{
+ "ADD":["add the number x to the number y","x increased by the number y","the combined total of x and y"],
+ "SUB":["find x after removing y","x minus the number y","decrease the number x by exactly y"],
+ "RSUB":["take x from the original y","remove x units from y","with x taken away from y"],
+ "MUL":["the product obtained by multiplying x by y","x sets with y in each","compute x multiplied by y"],
+ "DIV":["divide the amount x by the value y","x shared equally between y groups","the integer quotient for x over y"],
+ "RDIV":["if x is the divisor divide y by it","x goes into y how many times","use x to divide y into equal parts"],
+ "MOD":["after dividing x by y return the remainder","the remainder once x is divided by y","x with the full groups of y removed"],
+ "RMOD":["using x as divisor what remains of y","use modulus x on y","after making groups of x from y give the remainder"],
+ "DOUBLE":["twice the quantity x","add x to itself"],
+ "TRIPLE":["the value of x multiplied by three","multiply the quantity x by three"],
+ "HALF":["one half of the value x","split x into two equal shares"]
+}
+
