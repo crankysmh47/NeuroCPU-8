@@ -1,70 +1,70 @@
 Archive member included to satisfy reference by file (symbol)
 
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o (__udivmodqi4)
+                              C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o (__udivmodqi4)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o (__udivmodhi4)
+                              C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o (__udivmodhi4)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o (__divmodhi4)
+                              C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o (__divmodhi4)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o (__udivmodsi4)
+                              C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o (__udivmodsi4)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o (__divmodsi4)
+                              C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o (__divmodsi4)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
                               c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o) (__negsi2)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
                               c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o (exit)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o (__do_copy_data)
+                              C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o (__do_copy_data)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
-                              C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o (__do_clear_bss)
+                              C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o (__do_clear_bss)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o (__mulhisi3)
+                              C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o (__mulhisi3)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
                               c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o) (__umulhisi3)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o (__usmulhisi3)
+                              C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o (__usmulhisi3)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o (memcpy)
+                              C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o (memcpy)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o (memset)
+                              C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o (memset)
 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
-                              C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o (strchr)
+                              C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o (strchr)
 
 Discarded input sections
 
  .data          0x00000000        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
  .bss           0x00000000        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .text.literal  0x00000000        0x8 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .text.literal  0x00000000        0x8 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
  .progmem.data.weights_out
-                0x00000000       0xa8 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
+                0x00000000       0xa8 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
  .progmem.data.weights_in
-                0x00000000      0x720 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
- .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
+                0x00000000      0x720 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .text          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .data          0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
+ .bss           0x00000000        0x0 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
  .text          0x00000000        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
  .data          0x00000000        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
  .bss           0x00000000        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
@@ -265,15 +265,15 @@ Linker script and memory map
 
 Address of section .data set to 0x800100
 LOAD c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
-LOAD C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+LOAD C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
 START GROUP
 LOAD c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a
 LOAD c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libm.a
@@ -379,7 +379,7 @@ END GROUP
 .rela.plt
  *(.rela.plt)
 
-.text           0x00000000     0x53b6
+.text           0x00000000     0x53d4
  *(.vectors)
  .vectors       0x00000000       0x68 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
                 0x00000000                __vector_default
@@ -396,153 +396,154 @@ END GROUP
  *libc.a:*(.progmem.data)
  *(.progmem*)
  .progmem.data.opcodes.2080
-                0x00000068        0x7 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+                0x00000068        0x7 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .progmem.data.plurals
-                0x0000006f       0x3c C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+                0x0000006f       0x3c C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .progmem.data.grammar
-                0x000000ab       0x7e C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+                0x000000ab       0x7e C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .progmem.data.__c.2004
-                0x00000129        0xd C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000129        0xd C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.2001
-                0x00000136        0xd C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000136        0xd C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.1998
-                0x00000143        0xe C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000143        0xe C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.1995
-                0x00000151        0x5 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000151        0x5 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.1992
-                0x00000156        0x9 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000156        0x9 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.1989
-                0x0000015f        0xc C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x0000015f        0xc C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.1986
-                0x0000016b        0xf C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x0000016b        0xf C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.2020
-                0x0000017a        0x8 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x0000017a        0x8 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.2018
-                0x00000182        0x8 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000182        0x8 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.2014
-                0x0000018a        0x7 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x0000018a        0x7 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.__c.2010
-                0x00000191        0x6 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000191        0x6 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.cycles
-                0x00000197       0x3c C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000197       0x3c C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .progmem.data.vocabulary
-                0x000001d3       0xab C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
+                0x000001d3       0xab C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
                 0x000001d3                vocabulary
  .progmem.data.layout.2148
-                0x0000027e       0x11 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0000027e       0x11 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .progmem.data.__c.2170
-                0x0000028f       0x12 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0000028f       0x12 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .progmem.data.__c.2117
-                0x000002a1        0x7 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x000002a1        0x7 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .progmem.data.__c.2111
-                0x000002a8        0x8 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x000002a8        0x8 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .progmem.data.w_alias
-                0x000002b0       0x13 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000002b0       0x13 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_exp
-                0x000002c3       0x81 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000002c3       0x81 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_out
-                0x00000344       0xc0 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00000344       0xc0 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_pos
-                0x00000404      0x180 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00000404      0x180 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_emb
-                0x00000584      0xe00 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00000584      0xe00 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_g2
-                0x00001384       0x10 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00001384       0x10 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_g1
-                0x00001394       0x10 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00001394       0x10 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_down
-                0x000013a4      0x200 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000013a4      0x200 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_up
-                0x000015a4      0x200 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000015a4      0x200 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_o
-                0x000017a4      0x100 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000017a4      0x100 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_v
-                0x000018a4      0x100 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000018a4      0x100 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_k
-                0x000019a4      0x100 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000019a4      0x100 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.w_q
-                0x00001aa4      0x100 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .progmem.data.__c.2026
-                0x00001ba4        0x7 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2024
-                0x00001bab        0x6 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2022
-                0x00001bb1        0x8 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2020
-                0x00001bb9        0x7 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2018
-                0x00001bc0        0x8 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2016
-                0x00001bc8        0x7 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2014
-                0x00001bcf        0x4 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001aa4      0x100 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .progmem.data.__c.2008
-                0x00001bd3        0x9 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001ba4        0x9 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2006
-                0x00001bdc        0x5 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2109
-                0x00001be1        0x4 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001bad        0x5 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2029
+                0x00001bb2        0xa C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2019
+                0x00001bbc        0x4 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2128
+                0x00001bc0        0x4 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2108
+                0x00001bc4        0x4 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2119
+                0x00001bc8        0x5 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2111
+                0x00001bcd        0x3 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2105
+                0x00001bd0       0x16 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2103
-                0x00001be5       0x16 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001be6       0x15 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2101
-                0x00001bfb       0x15 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001bfb       0x16 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2099
-                0x00001c10       0x16 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .progmem.data.__c.2097
-                0x00001c26       0x14 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c11       0x14 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2096
+                0x00001c25       0x12 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2094
-                0x00001c3a       0x12 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c37        0x8 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2092
-                0x00001c4c        0x8 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c3f        0xf C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2090
-                0x00001c54        0xf C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c4e        0xa C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2088
-                0x00001c63       0x10 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c58        0x7 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.__c.2086
-                0x00001c73       0x11 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c5f       0x10 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .progmem.data.__c.2084
+                0x00001c6f        0x7 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.lex_ids
-                0x00001c84       0xda C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001c76       0x68 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.lex_offsets
-                0x00001d5e      0x1b4 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001cde       0xd0 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.lexicon
-                0x00001f12      0x556 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00001dae      0x270 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.reusable_forms
-                0x00002468       0x3d C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x0000201e       0x9f C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.follow
-                0x000024a5       0x42 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x000020bd       0x6b C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.guarded_forms
-                0x000024e7       0x5f C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x00002128      0x1ed C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .progmem.data.language_cut
-                0x00002546        0x6 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
-                0x0000254c                . = ALIGN (0x2)
+                0x00002315        0x6 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+                0x0000231c                . = ALIGN (0x2)
+ *fill*         0x0000231b        0x1 
  *(.jumptables)
  *(.jumptables*)
  *(.lowtext)
  *(.lowtext*)
-                0x0000254c                __ctors_start = .
+                0x0000231c                __ctors_start = .
  *(.ctors)
-                0x0000254c                __ctors_end = .
-                0x0000254c                __dtors_start = .
+                0x0000231c                __ctors_end = .
+                0x0000231c                __dtors_start = .
  *(.dtors)
-                0x0000254c                __dtors_end = .
+                0x0000231c                __dtors_end = .
  SORT(*)(.ctors)
  SORT(*)(.dtors)
  *(.init0)
- .init0         0x0000254c        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
-                0x0000254c                __init
+ .init0         0x0000231c        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x0000231c                __init
  *(.init0)
  *(.init1)
  *(.init1)
  *(.init2)
- .init2         0x0000254c        0xc c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .init2         0x0000231c        0xc c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
  *(.init2)
  *(.init3)
  *(.init3)
  *(.init4)
- .init4         0x00002558       0x16 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
-                0x00002558                __do_copy_data
- .init4         0x0000256e       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
-                0x0000256e                __do_clear_bss
+ .init4         0x00002328       0x16 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+                0x00002328                __do_copy_data
+ .init4         0x0000233e       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+                0x0000233e                __do_clear_bss
  *(.init4)
  *(.init5)
  *(.init5)
@@ -553,158 +554,157 @@ END GROUP
  *(.init8)
  *(.init8)
  *(.init9)
- .init9         0x0000257e        0x8 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+ .init9         0x0000234e        0x8 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
  *(.init9)
  *(.text)
- .text          0x00002586        0x4 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
-                0x00002586                __vector_22
-                0x00002586                __vector_1
-                0x00002586                __vector_24
-                0x00002586                __vector_12
-                0x00002586                __bad_interrupt
-                0x00002586                __vector_6
-                0x00002586                __vector_3
-                0x00002586                __vector_23
-                0x00002586                __vector_25
-                0x00002586                __vector_13
-                0x00002586                __vector_17
-                0x00002586                __vector_19
-                0x00002586                __vector_7
-                0x00002586                __vector_5
-                0x00002586                __vector_4
-                0x00002586                __vector_9
-                0x00002586                __vector_2
-                0x00002586                __vector_21
-                0x00002586                __vector_15
-                0x00002586                __vector_8
-                0x00002586                __vector_14
-                0x00002586                __vector_10
-                0x00002586                __vector_16
-                0x00002586                __vector_18
-                0x00002586                __vector_20
- .text          0x0000258a      0x13e C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
-                0x0000258a                arithmetic
-                0x00002614                vm_run
- .text          0x000026c8       0x2c C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
-                0x000026c8                dot
-                0x000026f4                . = ALIGN (0x2)
+ .text          0x00002356        0x4 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
+                0x00002356                __vector_22
+                0x00002356                __vector_1
+                0x00002356                __vector_24
+                0x00002356                __vector_12
+                0x00002356                __bad_interrupt
+                0x00002356                __vector_6
+                0x00002356                __vector_3
+                0x00002356                __vector_23
+                0x00002356                __vector_25
+                0x00002356                __vector_13
+                0x00002356                __vector_17
+                0x00002356                __vector_19
+                0x00002356                __vector_7
+                0x00002356                __vector_5
+                0x00002356                __vector_4
+                0x00002356                __vector_9
+                0x00002356                __vector_2
+                0x00002356                __vector_21
+                0x00002356                __vector_15
+                0x00002356                __vector_8
+                0x00002356                __vector_14
+                0x00002356                __vector_10
+                0x00002356                __vector_16
+                0x00002356                __vector_18
+                0x00002356                __vector_20
+ .text          0x0000235a      0x13e C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+                0x0000235a                arithmetic
+                0x000023e4                vm_run
+ .text          0x00002498       0x2c C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
+                0x00002498                dot
+                0x000024c4                . = ALIGN (0x2)
  *(.text.*)
- .text.verify   0x000026f4       0xda C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
-                0x000026f4                verify
- .text.match    0x000027ce       0x3a C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .text.emit     0x00002808       0x36 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .text.decimal  0x0000283e       0xbc C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
-                0x0000283e                decimal
- .text.advance  0x000028fa      0x170 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .text.take     0x00002a6a       0x14 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .text.operand  0x00002a7e       0x7e C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+ .text.verify   0x000024c4       0xda C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+                0x000024c4                verify
+ .text.match    0x0000259e       0x3a C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .text.emit     0x000025d8       0x36 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .text.decimal  0x0000260e       0xbc C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+                0x0000260e                decimal
+ .text.advance  0x000026ca      0x170 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .text.take     0x0000283a       0x14 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .text.operand  0x0000284e       0x7e C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .text.compile_legacy
-                0x00002afc      0x5ea C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
-                0x00002afc                compile_legacy
- .text.compile  0x000030e6       0x4e C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
-                0x000030e6                compile
+                0x000028cc      0x5ea C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+                0x000028cc                compile_legacy
+ .text.compile  0x00002eb6       0x4e C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+                0x00002eb6                compile
  .text.write_message
-                0x00003134       0x22 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .text.execute  0x00003156       0x52 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00002f04       0x22 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .text.execute  0x00002f26       0x52 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .text.format_number
-                0x000031a8       0x54 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                0x000031a8                format_number
- .text.ui_tick  0x000031fc       0x92 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                0x000031fc                ui_tick
- .text.ui_key   0x0000328e      0x360 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                0x0000328e                ui_key
+                0x00002f78       0x54 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                0x00002f78                format_number
+ .text.ui_tick  0x00002fcc       0x92 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                0x00002fcc                ui_tick
+ .text.ui_key   0x0000305e      0x360 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                0x0000305e                ui_key
  .text.ui_display
-                0x000035ee      0x1d4 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                0x000035ee                ui_display
+                0x000033be      0x1d4 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                0x000033be                ui_display
  .text.keys_sample
-                0x000037c2       0xae C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                0x000037c2                keys_sample
- .text.uart     0x00003870        0xe C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x00003592       0xae C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                0x00003592                keys_sample
+ .text.uart     0x00003640        0xe C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.uart_flash
-                0x0000387e       0x1c C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0000364e       0x1c C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.uart_hex
-                0x0000389a       0x32 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0000366a       0x32 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.lcd_nibble
-                0x000038cc       0x20 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0000369c       0x20 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.lcd_byte
-                0x000038ec       0x2c C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x000036bc       0x2c C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.lcd_refresh
-                0x00003918       0xca C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x000036e8       0xca C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .text.__vector_11
-                0x000039e2       0x4a C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-                0x000039e2                __vector_11
+                0x000037b2       0x4a C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+                0x000037b2                __vector_11
  .text.log_program
-                0x00003a2c       0x54 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-                0x00003a2c                log_program
+                0x000037fc       0x54 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+                0x000037fc                log_program
  .text.log_result
-                0x00003a80       0x74 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-                0x00003a80                log_result
+                0x00003850       0x74 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+                0x00003850                log_result
  .text.startup.main
-                0x00003af4      0x224 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-                0x00003af4                main
- .text.embed    0x00003d18       0x62 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .text.project  0x00003d7a       0xc2 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .text.norm     0x00003e3c      0x20a C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x000038c4      0x224 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+                0x000038c4                main
+ .text.embed    0x00003ae8       0x62 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .text.project  0x00003b4a       0xc2 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .text.norm     0x00003c0c      0x20a C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .text.infer_ids
-                0x00004046      0x736 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
-                0x00004046                infer_ids
+                0x00003e16      0x736 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+                0x00003e16                infer_ids
  .text.infer_trace
-                0x0000477c      0x1b6 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
-                0x0000477c                infer_trace
- .text.infer    0x00004932        0x4 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
-                0x00004932                infer
- .text.emit31   0x00004936       0x36 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .text.prefix   0x0000496c       0x62 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x0000454c      0x1b6 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+                0x0000454c                infer_trace
+ .text.infer    0x00004702        0x4 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+                0x00004702                infer
+ .text.known    0x00004706       0x52 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .text.emit31   0x00004758       0x36 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .text.prefix   0x0000478e       0x62 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .text.boundary
-                0x000049ce       0x2a C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .text.implicit_tail
-                0x000049f8       0x8c C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x000047f0       0x2a C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .text.compile_expanded
-                0x00004a84      0x7d2 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
-                0x00004a84                compile_expanded
+                0x0000481a      0xa5a C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+                0x0000481a                compile_expanded
  .text.libgcc.div
-                0x00005256       0x18 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
-                0x00005256                __udivmodqi4
+                0x00005274       0x18 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+                0x00005274                __udivmodqi4
  .text.libgcc.div
-                0x0000526e       0x28 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
-                0x0000526e                __udivmodhi4
+                0x0000528c       0x28 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+                0x0000528c                __udivmodhi4
  .text.libgcc.div
-                0x00005296       0x28 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
-                0x00005296                _div
-                0x00005296                __divmodhi4
+                0x000052b4       0x28 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+                0x000052b4                _div
+                0x000052b4                __divmodhi4
  .text.libgcc.div
-                0x000052be       0x44 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
-                0x000052be                __udivmodsi4
+                0x000052dc       0x44 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x000052dc                __udivmodsi4
  .text.libgcc.div
-                0x00005302       0x2e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
-                0x00005302                __divmodsi4
+                0x00005320       0x2e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
+                0x00005320                __divmodsi4
  .text.libgcc.div
-                0x00005330       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
-                0x00005330                __negsi2
+                0x0000534e       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
+                0x0000534e                __negsi2
  .text.libgcc.mul
-                0x00005340       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
-                0x00005340                __mulhisi3
+                0x0000535e       0x10 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+                0x0000535e                __mulhisi3
  .text.libgcc.mul
-                0x00005350       0x1e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
-                0x00005350                __umulhisi3
+                0x0000536e       0x1e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+                0x0000536e                __umulhisi3
  .text.libgcc.mul
-                0x0000536e        0xe c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
-                0x0000536e                __usmulhisi3
-                0x00005372                __usmulhisi3_tail
+                0x0000538c        0xe c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+                0x0000538c                __usmulhisi3
+                0x00005390                __usmulhisi3_tail
  .text.avr-libc
-                0x0000537c       0x12 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
-                0x0000537c                memcpy
+                0x0000539a       0x12 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memcpy.o)
+                0x0000539a                memcpy
  .text.avr-libc
-                0x0000538e        0xe c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
-                0x0000538e                memset
+                0x000053ac        0xe c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(memset.o)
+                0x000053ac                memset
  .text.avr-libc
-                0x0000539c       0x16 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
-                0x0000539c                strchr
-                0x000053b2                . = ALIGN (0x2)
+                0x000053ba       0x16 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a(strchr.o)
+                0x000053ba                strchr
+                0x000053d0                . = ALIGN (0x2)
  *(.fini9)
- .fini9         0x000053b2        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
-                0x000053b2                _exit
-                0x000053b2                exit
+ .fini9         0x000053d0        0x0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+                0x000053d0                _exit
+                0x000053d0                exit
  *(.fini9)
  *(.fini8)
  *(.fini8)
@@ -723,24 +723,24 @@ END GROUP
  *(.fini1)
  *(.fini1)
  *(.fini0)
- .fini0         0x000053b2        0x4 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .fini0         0x000053d0        0x4 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
  *(.fini0)
-                0x000053b6                _etext = .
+                0x000053d4                _etext = .
 
-.data           0x00800100       0x1a load address 0x000053b6
+.data           0x00800100       0x1a load address 0x000053d4
                 0x00800100                PROVIDE (__data_start, .)
  *(.data)
  *(.data*)
  .data.cursor.2138
-                0x00800100        0x1 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x00800100        0x1 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  *(.gnu.linkonce.d*)
  *(.rodata)
- .rodata        0x00800101        0x3 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+ .rodata        0x00800101        0x3 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  *(.rodata*)
  .rodata.advance.str1.1
-                0x00800104        0x6 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+                0x00800104        0x6 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .rodata.CSWTCH.16
-                0x0080010a       0x10 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x0080010a       0x10 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  *(.gnu.linkonce.r*)
                 0x0080011a                . = ALIGN (0x2)
                 0x0080011a                _edata = .
@@ -751,15 +751,15 @@ END GROUP
  *(.bss)
  *(.bss*)
  .bss.previous.2137
-                0x0080011a       0x20 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0080011a       0x20 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .bss.keys.2166
-                0x0080013a        0xb C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .bss.ui.2169   0x00800145      0x139 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .bss.tick      0x0080027e        0x4 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x0080013a        0xb C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .bss.ui.2169   0x00800145      0x139 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .bss.tick      0x0080027e        0x4 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  *(COMMON)
                 0x00800282                PROVIDE (__bss_end, .)
-                0x000053b6                __data_load_start = LOADADDR (.data)
-                0x000053d0                __data_load_end = (__data_load_start + SIZEOF (.data))
+                0x000053d4                __data_load_start = LOADADDR (.data)
+                0x000053ee                __data_load_end = (__data_load_start + SIZEOF (.data))
 
 .noinit         0x00800282        0x0
                 [!provide]                PROVIDE (__noinit_start, .)
@@ -807,14 +807,14 @@ END GROUP
 
 .comment        0x00000000       0x11
  *(.comment)
- .comment       0x00000000       0x11 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
+ .comment       0x00000000       0x11 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
                                  0x12 (size before relaxing)
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .comment       0x00000011       0x12 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
 
 .note.gnu.avr.deviceinfo
                 0x00000000       0x40
@@ -839,23 +839,23 @@ END GROUP
 .debug_aranges  0x00000000      0x398
  *(.debug_aranges)
  .debug_aranges
-                0x00000000       0x28 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
+                0x00000000       0x28 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
  .debug_aranges
-                0x00000028       0x58 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
+                0x00000028       0x58 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
  .debug_aranges
-                0x00000080       0x50 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
+                0x00000080       0x50 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
  .debug_aranges
-                0x000000d0       0x18 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
+                0x000000d0       0x18 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
  .debug_aranges
-                0x000000e8       0x68 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
+                0x000000e8       0x68 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
  .debug_aranges
-                0x00000150       0x20 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
+                0x00000150       0x20 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
  .debug_aranges
-                0x00000170       0x48 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
+                0x00000170       0x48 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
  .debug_aranges
-                0x000001b8       0x40 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+                0x000001b8       0x40 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
  .debug_aranges
-                0x000001f8       0x20 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
+                0x000001f8       0x20 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
  .debug_aranges
                 0x00000218       0x20 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
  .debug_aranges
@@ -884,43 +884,43 @@ END GROUP
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000     0x68e5
+.debug_info     0x00000000     0x6956
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x00000000      0x5f4 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
- .debug_info    0x000005f4      0x26c C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_info    0x00000860     0x14a3 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_info    0x00001d03      0xee4 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_info    0x00002be7      0x111 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .debug_info    0x00002cf8      0xef2 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_info    0x00003bea       0x61 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
- .debug_info    0x00003c4b      0xe96 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_info    0x00004ae1     0x14df C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .debug_info    0x00005fc0       0x61 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
- .debug_info    0x00006021       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
- .debug_info    0x000060dc       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
- .debug_info    0x00006197       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
- .debug_info    0x00006252       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
- .debug_info    0x0000630d       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
- .debug_info    0x000063c8       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
- .debug_info    0x00006483       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
- .debug_info    0x0000653e       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
- .debug_info    0x000065f9       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
- .debug_info    0x000066b4       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
- .debug_info    0x0000676f       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
- .debug_info    0x0000682a       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .debug_info    0x000005f4      0x26c C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_info    0x00000860     0x14a3 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_info    0x00001d03      0xee4 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_info    0x00002be7      0x111 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .debug_info    0x00002cf8      0xef2 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_info    0x00003bea       0x62 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+ .debug_info    0x00003c4c      0xe96 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_info    0x00004ae2     0x154e C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .debug_info    0x00006030       0x62 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
+ .debug_info    0x00006092       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_info    0x0000614d       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_info    0x00006208       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_info    0x000062c3       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_info    0x0000637e       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
+ .debug_info    0x00006439       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
+ .debug_info    0x000064f4       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_info    0x000065af       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_info    0x0000666a       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_info    0x00006725       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_info    0x000067e0       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_info    0x0000689b       0xbb c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
 
 .debug_abbrev   0x00000000     0x1669
  *(.debug_abbrev)
  .debug_abbrev  0x00000000      0x5a2 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
- .debug_abbrev  0x000005a2      0x101 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_abbrev  0x000006a3      0x31a C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_abbrev  0x000009bd      0x2f0 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_abbrev  0x00000cad       0x6a C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .debug_abbrev  0x00000d17      0x346 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_abbrev  0x0000105d       0x14 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
- .debug_abbrev  0x00001071      0x230 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_abbrev  0x000012a1      0x2c4 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .debug_abbrev  0x00001565       0x14 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
+ .debug_abbrev  0x000005a2      0x101 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_abbrev  0x000006a3      0x31a C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_abbrev  0x000009bd      0x2f0 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_abbrev  0x00000cad       0x6a C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .debug_abbrev  0x00000d17      0x346 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_abbrev  0x0000105d       0x14 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+ .debug_abbrev  0x00001071      0x230 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_abbrev  0x000012a1      0x2c4 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .debug_abbrev  0x00001565       0x14 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
  .debug_abbrev  0x00001579       0x14 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
  .debug_abbrev  0x0000158d       0x14 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
  .debug_abbrev  0x000015a1       0x14 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
@@ -934,66 +934,66 @@ END GROUP
  .debug_abbrev  0x00001641       0x14 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
  .debug_abbrev  0x00001655       0x14 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
 
-.debug_line     0x00000000     0x2b98
+.debug_line     0x00000000     0x2c96
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x00000000       0x1a c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
- .debug_line    0x0000001a      0x1f5 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_line    0x0000020f      0x726 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_line    0x00000935      0x610 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_line    0x00000f45       0x94 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
- .debug_line    0x00000fd9      0x505 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_line    0x000014de      0x3d6 C:\Users\Hank47\AppData\Local\Temp\ccXgyv2k.o
- .debug_line    0x000018b4      0x4a1 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_line    0x00001d55      0x5e7 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
- .debug_line    0x0000233c       0xb2 C:\Users\Hank47\AppData\Local\Temp\ccQlh2kw.o
- .debug_line    0x000023ee       0x9e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
- .debug_line    0x0000248c       0xce c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
- .debug_line    0x0000255a       0xc8 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
- .debug_line    0x00002622      0x122 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
- .debug_line    0x00002744       0xce c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
- .debug_line    0x00002812       0x62 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
- .debug_line    0x00002874       0x62 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
- .debug_line    0x000028d6       0x98 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
- .debug_line    0x0000296e       0x86 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
- .debug_line    0x000029f4       0x7a c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
- .debug_line    0x00002a6e       0xb0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
- .debug_line    0x00002b1e       0x7a c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
+ .debug_line    0x0000001a      0x1f5 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_line    0x0000020f      0x726 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_line    0x00000935      0x610 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_line    0x00000f45       0x94 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+ .debug_line    0x00000fd9      0x505 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_line    0x000014de      0x3d6 C:\Users\Hank47\AppData\Local\Temp\cciqxyB4.o
+ .debug_line    0x000018b4      0x4a1 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_line    0x00001d55      0x6e5 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+ .debug_line    0x0000243a       0xb2 C:\Users\Hank47\AppData\Local\Temp\ccID0sN5.o
+ .debug_line    0x000024ec       0x9e c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodqi4.o)
+ .debug_line    0x0000258a       0xce c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodhi4.o)
+ .debug_line    0x00002658       0xc8 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodhi4.o)
+ .debug_line    0x00002720      0x122 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .debug_line    0x00002842       0xce c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_divmodsi4.o)
+ .debug_line    0x00002910       0x62 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_negsi2.o)
+ .debug_line    0x00002972       0x62 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .debug_line    0x000029d4       0x98 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .debug_line    0x00002a6c       0x86 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .debug_line    0x00002af2       0x7a c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_mulhisi3.o)
+ .debug_line    0x00002b6c       0xb0 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .debug_line    0x00002c1c       0x7a c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_usmulhisi3.o)
 
-.debug_frame    0x00000000      0x7b0
+.debug_frame    0x00000000      0x7ac
  *(.debug_frame)
- .debug_frame   0x00000000       0x40 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_frame   0x00000040      0x1a8 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_frame   0x000001e8      0x18c C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_frame   0x00000374      0x16c C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_frame   0x000004e0      0x1d4 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_frame   0x000006b4       0xfc C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+ .debug_frame   0x00000000       0x40 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_frame   0x00000040      0x1a8 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_frame   0x000001e8      0x18c C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_frame   0x00000374      0x16c C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_frame   0x000004e0      0x1d4 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_frame   0x000006b4       0xf8 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
 
-.debug_str      0x00000000      0xab9
+.debug_str      0x00000000      0xabc
  *(.debug_str)
  .debug_str     0x00000000      0x208 c:/users/hank47/.codex/worktrees/neurocpu-v31/esp/tools-local/avr/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5/crtatmega328p.o
- .debug_str     0x00000208      0x165 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
-                                0x1ba (size before relaxing)
- .debug_str     0x0000036d      0x2d1 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
-                                0x475 (size before relaxing)
- .debug_str     0x0000063e      0x179 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
-                                0x3b9 (size before relaxing)
- .debug_str     0x000007b7       0x12 C:\Users\Hank47\AppData\Local\Temp\cchSeHTw.o
-                                0x142 (size before relaxing)
- .debug_str     0x000007c9      0x143 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
-                                0x403 (size before relaxing)
- .debug_str     0x0000090c       0xb1 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
-                                0x307 (size before relaxing)
- .debug_str     0x000009bd       0xfc C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
-                                0x337 (size before relaxing)
+ .debug_str     0x00000208      0x166 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+                                0x1bb (size before relaxing)
+ .debug_str     0x0000036e      0x2d1 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+                                0x476 (size before relaxing)
+ .debug_str     0x0000063f      0x179 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+                                0x3ba (size before relaxing)
+ .debug_str     0x000007b8       0x12 C:\Users\Hank47\AppData\Local\Temp\ccqCbmws.o
+                                0x143 (size before relaxing)
+ .debug_str     0x000007ca      0x143 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+                                0x404 (size before relaxing)
+ .debug_str     0x0000090d       0xb1 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+                                0x308 (size before relaxing)
+ .debug_str     0x000009be       0xfe C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
+                                0x358 (size before relaxing)
 
-.debug_loc      0x00000000     0x4da5
+.debug_loc      0x00000000     0x503f
  *(.debug_loc)
- .debug_loc     0x00000000      0x26c C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_loc     0x0000026c     0x13fe C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_loc     0x0000166a      0xeb1 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_loc     0x0000251b      0xa75 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_loc     0x00002f90     0x1190 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_loc     0x00004120      0xc85 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+ .debug_loc     0x00000000      0x26c C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_loc     0x0000026c     0x13fe C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_loc     0x0000166a      0xeb1 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_loc     0x0000251b      0xa75 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_loc     0x00002f90     0x1190 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_loc     0x00004120      0xf1f C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -1013,14 +1013,14 @@ END GROUP
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x00000000      0x868
+.debug_ranges   0x00000000      0x820
  *(.debug_ranges)
- .debug_ranges  0x00000000       0x60 C:\Users\Hank47\AppData\Local\Temp\ccQu5Esj.o
- .debug_ranges  0x00000060      0x1c0 C:\Users\Hank47\AppData\Local\Temp\ccrUheqX.o
- .debug_ranges  0x00000220       0xb8 C:\Users\Hank47\AppData\Local\Temp\ccicCDuJ.o
- .debug_ranges  0x000002d8      0x160 C:\Users\Hank47\AppData\Local\Temp\cc4NaRJp.o
- .debug_ranges  0x00000438      0x2a8 C:\Users\Hank47\AppData\Local\Temp\ccM9RSIq.o
- .debug_ranges  0x000006e0      0x188 C:\Users\Hank47\AppData\Local\Temp\cceAxGfs.o
+ .debug_ranges  0x00000000       0x60 C:\Users\Hank47\AppData\Local\Temp\cck3vtGI.o
+ .debug_ranges  0x00000060      0x1c0 C:\Users\Hank47\AppData\Local\Temp\ccyYkdYd.o
+ .debug_ranges  0x00000220       0xb8 C:\Users\Hank47\AppData\Local\Temp\cco3sXtN.o
+ .debug_ranges  0x000002d8      0x160 C:\Users\Hank47\AppData\Local\Temp\ccIj8tmf.o
+ .debug_ranges  0x00000438      0x2a8 C:\Users\Hank47\AppData\Local\Temp\cccjAXRZ.o
+ .debug_ranges  0x000006e0      0x140 C:\Users\Hank47\AppData\Local\Temp\ccuy6oD1.o
 
 .debug_macro
  *(.debug_macro)

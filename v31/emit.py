@@ -2,7 +2,8 @@
 import json,math,sys
 import numpy as np
 import torch
-from fit import HERE,ROOT,OUT,LANG,grammar,encode,legacy
+from fit import HERE,ROOT,encode,legacy
+from release_train import OUT, INITIAL, PROGRAM, TAIL, TRUSTED
 from export import arrays,inference,EXP
 
 def classify(ids,p):
@@ -44,19 +45,12 @@ def build():
             op,rev,reject=classify(seq,p)
             want,back,_=heads(cls)
             yield margins(raw),not reject and op==want and (op not in (1,3,4) or rev==back)
-    from itertools import product
-    trained=list(observations(grammar()["development"]+grammar()["program"]+grammar()["continuations"]))
-    cal=list(observations(grammar()["calibration"]))
-    candidates=[]
-    for cut in product((0,128,256,512,1024),repeat=3):
-        accepts=lambda margin:all(a>b for a,b in zip(margin,cut))
-        if any(ok and not accepts(margin) for margin,ok in trained):continue
-        good=sum(ok and accepts(margin) for margin,ok in cal)
-        bad=sum(not ok and accepts(margin) for margin,ok in cal)
-        candidates.append((good-2*bad,good,-sum(cut),cut,bad))
-    _,good,_,threshold,bad=max(candidates)
-    (HERE/"calibration.json").write_text(json.dumps(dict(threshold=threshold,correct=good,
-        wrong_accepted=bad,total=len(cal),evaluated=len(candidates)),indent=2)+chr(10))
+    # Fixed separation floor. Exact decision and non-tied head required for
+    # every admitted form. No final-test labels or opcode table in firmware.
+    observed=list(observations(TRUSTED.items()))
+    assert all(ok for _,ok in observed)
+    threshold=[min(128,min(ms[j] for ms,_ in observed)//2) for j in range(3)]
+    assert all(v>=0 for v in threshold)
     header=f"#pragma once\n#define DIM {d}\n#define HEAD {d//2}\n#define FF {cp['config'][1]}\n#define ATT_SCALE {round(64*math.sqrt(d//2))}\n"
     payload="".join(c_array("w_"+k,arr) for k,arr in p.items())
     payload+=c_array("w_exp",EXP,"uint8_t")+c_array("w_alias",alias,"uint8_t")
@@ -71,14 +65,12 @@ def build():
             assert len(cell)<=23,row
             data.extend([len(cell),*cell])
         gram+=c_array(name,data+[0],"uint8_t")
-    g=grammar()
-    pack("forms",[x for partition in ("development","validation","calibration","final") for x in g[partition]])
-    pack("guarded_forms",g["development"])
-    pack("follow",g["continuations"])
-    pack("reusable_forms",g["program"])
-    lex=[0]
+    pack("guarded_forms",INITIAL)
+    pack("follow",TAIL)
+    pack("reusable_forms",PROGRAM)
     gram+="static const char lexicon[] FLASH =\n"
-    kept=[w for w in vocab if w.islower() and w.isalpha()]
+    used=set(" ".join(TRUSTED).split())
+    kept=[w for w in vocab if w in used and w.isalpha()]
     offsets=[]
     offset=0
     for w in kept:

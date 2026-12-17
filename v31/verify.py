@@ -74,6 +74,11 @@ def main():
         print(panel,row["count"],row["family_count"])
     dev=[]
     cases=[
+      ("add 12 and 5 then triple the result","ADD",12,5,(("TRIPLE",0),),[]),
+      ("please increase 12 by 5","ADD",12,5,(),[]),
+      ("subtract 7 from 9 then halve the result","RSUB",7,9,(("HALF",0),),[]),
+      ("5 plus 7 then triple the result","ADD",5,7,(("TRIPLE",0),),[]),
+      ("19 reduced by 6","SUB",19,6,(),[]),
       ("increase 12 by 5","ADD",12,5,(),[]),("remove 5 from 12","RSUB",5,12,(),[]),
       ("find the product of 7 and 8","MUL",7,8,(),[]),("divide 3 into 12","RDIV",3,12,(),[]),
       ("double 12","DOUBLE",12,0,(),[]),("triple 12","TRIPLE",12,0,(),[]),("halve 12","HALF",12,0,(),[]),

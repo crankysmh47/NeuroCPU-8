@@ -13,7 +13,7 @@ transformer = language or os.environ.get("NEURO_V3") == "1"
 variant = (["-DNEURO_V3", "-DNEURO_V31", "-DV31_TRACE", "v31/infer.c", "v31/expanded.c"] if language else
            ["-DNEURO_V3", "v3/infer.c"] if transformer else [])
 if language and os.environ.get("NEURO_V31_WIDE")=="1":
-    variant.append("-DNEURO_V31_WIDE")
+    raise ValueError("Use b3c04d5 for the previous wide experiment")
 subprocess.run(["gcc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-O2", "-shared",
                 "-Icore", "-Igenerated", "generated/model.c", "core/compiler.c",
                 "core/bytecode.c", "core/ui.c", "reference/runtime.c", "host/shim.c",

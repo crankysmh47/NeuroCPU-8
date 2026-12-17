@@ -1,7 +1,7 @@
 """Independent integer tensor trace for the streamed two-head AVR schedule."""
 import math
 import numpy as np
-from fit import OUT,encode
+from release_train import OUT, TRUSTED, encode
 from export import arrays,EXP
 import torch
 
@@ -48,9 +48,19 @@ def main():
     from fit import HERE
     cp=torch.load(OUT/"deploy.pt",map_location="cpu",weights_only=True)
     p=arrays(cp)
-    ids=[i for i in encode("increase @a by @b",cp["vocab"]) if i]
-    trace=witness(ids,p)
-    def arr(ctype,var,items):return f"static const {ctype} {var}[] FLASH = {{"+",".join(map(str,items))+"};\n"
-    (HERE/"trace.h").write_text("#pragma once\n"+arr("uint8_t","trace_ids",ids)+arr("int32_t","trace_expected",trace))
-    print("Exact intermediate witness values",len(trace))
+    cases=[]
+    count=0
+    for text in TRUSTED:
+        ids=[i for i in encode(text,cp["vocab"]) if i]
+        trace=witness(ids,p)
+        digest=2166136261
+        for value in trace:
+            digest=((digest ^ (int(value) & 0xffffffff))*16777619) & 0xffffffff
+        count+=len(trace)
+        inputs=",".join(map(str,ids))
+        scores=",".join(map(str,trace[-12:]))
+        cases.append(f"{{{len(ids)},{{{inputs}}},{len(trace)},{digest}UL,{{{scores}}}}},")
+    header="#pragma once\nstatic const struct {uint8_t n,ids[24]; uint32_t count,digest; int32_t scores[12];} trace_cases[] FLASH = {\n"
+    (HERE/"trace.h").write_text(header+"\n".join(cases)+"\n};\n")
+    print("Trace cases", len(cases), "intermediate values fingerprinted", count)
 if __name__=="__main__":main()

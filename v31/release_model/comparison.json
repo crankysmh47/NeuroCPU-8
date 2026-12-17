@@ -1,0 +1,79 @@
+{
+  "masked-451": {
+    "seed": 451,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 88,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 20,
+    "reserved_raw_direction": 14,
+    "reserved_raw_exact": 17,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "supervised-16k": {
+    "seed": 451,
+    "supervised_records": 16131,
+    "trusted_before_specialization": 97,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 19,
+    "reserved_raw_direction": 15,
+    "reserved_raw_exact": 18,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "supervised-451": {
+    "seed": 451,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 97,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 19,
+    "reserved_raw_direction": 15,
+    "reserved_raw_exact": 18,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "supervised-336": {
+    "seed": 336,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 98,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 18,
+    "reserved_raw_direction": 14,
+    "reserved_raw_exact": 15,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "masked-336": {
+    "seed": 336,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 100,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 18,
+    "reserved_raw_direction": 15,
+    "reserved_raw_exact": 17,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "supervised-922": {
+    "seed": 922,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 102,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 16,
+    "reserved_raw_direction": 10,
+    "reserved_raw_exact": 11,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  },
+  "masked-922": {
+    "seed": 922,
+    "supervised_records": 35410,
+    "trusted_before_specialization": 85,
+    "trusted_integer": 131,
+    "reserved_raw_operation": 21,
+    "reserved_raw_direction": 16,
+    "reserved_raw_exact": 19,
+    "reserved_cases": 30,
+    "directional_cases": 18
+  }
+}

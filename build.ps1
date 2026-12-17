@@ -24,7 +24,7 @@ try {
     if ($Language) {
         if ($Transformer) { throw 'Choose -Language or -Transformer, not both' }
         $output = 'release/v31'
-        if ($Wide) { $output = 'release/v31-wide'; $common = @('-DNEURO_V31_WIDE') + $common }
+        if ($Wide) { throw 'Research -Wide belongs to b3c04d5. Use the guarded -Language release.' }
         New-Item -ItemType Directory -Force $output | Out-Null
         $common = @('-Iv31','-DNEURO_V3','-DNEURO_V31') + $common
         $sources = ($sources | Where-Object { $_ -ne 'avr/infer.S' }) +

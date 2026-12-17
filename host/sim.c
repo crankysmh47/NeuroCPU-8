@@ -12,7 +12,7 @@ static avr_t *avr;
 static avr_irq_t *columns[4];
 static int key = -1;
 static unsigned selected, min_sp = 0x900;
-static char serial[2048], lcd[2][17];
+static char serial[4096], lcd[2][17];
 static size_t length;
 static unsigned last, address, upper, four_bit, low;
 static uint32_t infer_pc = UINT32_MAX;
@@ -37,6 +37,7 @@ static void rows(avr_irq_t *irq, uint32_t value, void *unused)
 static void uart(avr_irq_t *irq, uint32_t value, void *unused)
 {
     (void)irq; (void)unused;
+    if (value == '\r') return;
     assert(length + 1 < sizeof serial);
     serial[length++] = (char)value;
 }
@@ -115,7 +116,7 @@ static void enter(const char *text)
         press('B');
     }
     press('#');
-    advance(180);
+    advance(400);
 }
 
 static void measure(const char *first,const char *second)
@@ -164,7 +165,7 @@ int main(int argc, char **argv)
     matrix();
     advance(200);
     if (!strcmp(argv[2],"diagnostic")) {
-        for (unsigned i=0; i<30 && !strstr(serial,"SELF TEST"); ++i) advance(100);
+        for (unsigned i=0; i<250 && !strstr(serial,"SELF TEST PASS\n") && !strstr(serial,"SELF TEST FAIL\n"); ++i) advance(100);
         if (!strstr(serial,"SELF TEST PASS\n")) fprintf(stderr,"Diagnostic serial: %s\n",serial);
         assert(strstr(serial,"SELF TEST PASS\n"));
         advance(10);
@@ -211,9 +212,16 @@ int main(int argc, char **argv)
                 "increase 12 by 5","remove 5 from 12","find the product of 7 and 8",
                 "divide 3 into 12","double 12","triple 12","halve 12",
                 "increase 12 by 5 then triple the result",
-                "take 3 away from 10 then multiply the answer by 4"
+                "take 3 away from 10 then multiply the answer by 4",
+                "add 12 and 5 then triple the result",
+                "please increase 12 by 5",
+                "subtract 7 from 9 then halve the result",
+                "5 plus 7 then triple the result",
+                "19 reduced by 6",
+                "set a to 4 then increase a by 3 then triple it",
+                "halve 18 and add 1 then triple the answer"
             };
-            const char *const answers[]={"17","7","56","4","24","36","6","51","28"};
+            const char *const answers[]={"17","7","56","4","24","36","6","51","28","51","17","1","36","13","21","30"};
             for (unsigned i=0;i<sizeof commands/sizeof commands[0];i++) {
                 measure("RESULT",answers[i]);
                 enter(commands[i]);
@@ -227,6 +235,12 @@ int main(int argc, char **argv)
             press('D');advance(200);expect("ENTER A","");
             enter("2");expect("ENTER B","");
             enter("9");expect("RESULT","11");
+            enter("create a program that divides the second number by the first then triple it");
+            expect("ENTER A","");
+            enter("3");expect("ENTER B","");
+            enter("12");expect("RESULT","12");
+            press('D');advance(200);expect("ENTER A","");
+            enter("4");enter("20");expect("RESULT","15");
         }
         four_bit = low = last = 0;
         avr_reset(avr);

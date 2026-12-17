@@ -1,6 +1,6 @@
-# V3.1 experimental language firmware
+# V3.1.1 experimental release firmware
 
-The Uno R3 wiring and keypad controls are the same as V1. Follow the original [hardware pin map](../HANDOFF.md). Keep the V1 and V3.0 packages for rollback. The V3.1 package is a simulator-tested research build.
+The Uno R3 wiring and keypad controls are the same as V1. Follow the original [hardware pin map](../HANDOFF.md). Keep the V1 and V3.0 packages for rollback. The V3.1.1 package is a simulator-tested research build.
 
 ## Upload
 
@@ -26,7 +26,7 @@ The Uno R3 wiring and keypad controls are the same as V1. Follow the original [h
 | take 3 away from 10 then multiply the answer by 4 | 28 |
 | make a program that finds the sum of two numbers | Enter 7 and 5 for 12, then D, 2 and 9 for 11 |
 
-The grammar is bounded. The [language specification](language.json) lists syntactic forms considered by the experimental compiler. The results report distinguishes the tested fixtures from independently observed failures and rejections.
+The grammar is bounded. The [supported-command reference](../SUPPORTED_COMMANDS.md) lists the admitted forms. The results report distinguishes the tested fixtures from independently observed failures and rejections.
 
 ## Rebuild offline
 

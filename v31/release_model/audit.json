@@ -1,0 +1,251 @@
+{
+  "parity": 131,
+  "ablation": {
+    "normal": 131,
+    "uniform": 50,
+    "disabled": 17,
+    "no_position": 123
+  },
+  "unseen": [
+    {
+      "text": "add the number 19 to the number 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "19 increased by the number 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "the combined total of 19 and 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "find 19 after removing 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "19 minus the number 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "decrease the number 19 by exactly 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "take 19 from the original 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "remove 19 units from 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "with 19 taken away from 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "the product obtained by multiplying 19 by 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "19 sets with 6 in each",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "compute 19 multiplied by 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "divide the amount 19 by the value 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "19 shared equally between 6 groups",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "the integer quotient for 19 over 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "if 19 is the divisor divide 6 by it",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "19 goes into 6 how many times",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "use 19 to divide 6 into equal parts",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "after dividing 19 by 6 return the remainder",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "the remainder once 19 is divided by 6",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "19 with the full groups of 6 removed",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "using 19 as divisor what remains of 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "use modulus 19 on 6",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "after making groups of 19 from 6 give the remainder",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "twice the quantity 19",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "add 19 to itself",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "the value of 19 multiplied by three",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "multiply the quantity 19 by three",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": false
+    },
+    {
+      "text": "one half of the value 19",
+      "exact": false,
+      "executed": false,
+      "known_words": true,
+      "calls": 0,
+      "raw_semantic": true
+    },
+    {
+      "text": "split 19 into two equal shares",
+      "exact": false,
+      "executed": false,
+      "known_words": false,
+      "calls": 0,
+      "raw_semantic": false
+    }
+  ]
+}

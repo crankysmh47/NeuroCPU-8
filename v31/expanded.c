@@ -15,7 +15,7 @@
 extern int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12]);
 
 typedef struct {
-    uint8_t ids[24], n, arity;
+    uint8_t ids[24], n, arity, slots;
     int16_t values[2];
 } Clause31;
 
@@ -75,29 +75,33 @@ static bool boundary(const char **p)
     return prefix(p,PREFIX("then")) || prefix(p,PREFIX("and then"));
 }
 
-static bool implicit_tail(const char *p)
-{
-    const char *a=p;
-    if (!prefix(&a,PREFIX("and"))) return false;
-    return prefix(&a,PREFIX("double")) || prefix(&a,PREFIX("doubles")) ||
-           prefix(&a,PREFIX("triple")) || prefix(&a,PREFIX("triples")) ||
-           prefix(&a,PREFIX("halve")) || prefix(&a,PREFIX("halves"));
-}
-
-static bool clause(const char **input,Clause31 *c)
+/* "and" separates clauses only after the left side is complete.
+   This keeps the conjunction inside "add x and y" intact. */
+static bool clause(const char **input, Clause31 *c, const uint8_t *patterns, uint8_t bound)
 {
     const char *p=*input;
     c->n=1;
     c->ids[0]=1;
     c->arity=0;
+    c->slots=0;
     while (*p) {
         const char *boundary_copy=p;
-        if (boundary(&boundary_copy) || implicit_tail(p)) break;
+        if (boundary(&boundary_copy)) break;
+        if (prefix(&boundary_copy,PREFIX("and")) && known(c,patterns)) break;
         const char *end=p;
         while (*end && *end!=' ') end++;
         uint8_t len=(uint8_t)(end-p);
         if (c->n==sizeof c->ids) return false;
-        if (*p=='-' || (*p>='0' && *p<='9')) {
+        uint8_t slot=(uint8_t)(lower31(*p)-'a');
+        // Preserve the article in "scale x by a factor of y".
+        const char *next=skip(end);
+        bool article=slot==0 && prefix(&next,PREFIX("factor of"));
+        if (bound && len==1 && slot<2 && !article) {
+            if (!(bound & (1u<<slot)) || c->arity==2) return false;
+            c->values[c->arity]=slot;
+            c->slots|=1u<<c->arity;
+            c->ids[c->n++]=4+c->arity++;
+        } else if (*p=='-' || (*p>='0' && *p<='9')) {
             if (c->arity==2 || decimal(p,len,&c->values[c->arity])!=OK) return false;
             c->ids[c->n++]=4+c->arity++;
         } else {
@@ -108,7 +112,7 @@ static bool clause(const char **input,Clause31 *c)
         p=skip(end);
     }
     *input=p;
-    return c->n>1;
+    return c->n>1 && known(c,patterns);
 }
 
 static void emit31(Program *p,uint8_t op,int16_t value)
@@ -116,6 +120,11 @@ static void emit31(Program *p,uint8_t op,int16_t value)
     p->bytes[p->length++]=op;
     p->bytes[p->length++]=(uint8_t)value;
     p->bytes[p->length++]=(uint8_t)((uint16_t)value>>8);
+}
+
+static void operand31(Program *p, const Clause31 *c, uint8_t op, uint8_t i)
+{
+    emit31(p,op+((c->slots & (1u<<i)) ? SLOT : 0),c->values[i]);
 }
 
 static int8_t select_op(const Clause31 *c,bool *reverse,uint32_t *calls)
@@ -148,27 +157,40 @@ Status compile_expanded(const char *text,Program *program,bool *reusable,uint32_
     while (size<96 && text[size]) size++;
     if (size==96) return FULL;
     const char *p=skip(text);
-    (void)(prefix(&p,PREFIX("please calculate")) || prefix(&p,PREFIX("for my homework")) ||
-           prefix(&p,PREFIX("could you find")) || prefix(&p,PREFIX("what is")) ||
-           prefix(&p,PREFIX("help me calculate")));
+    bool polite=prefix(&p,PREFIX("please"));
+    if (prefix(&p,PREFIX("for my homework")) && !polite) (void)prefix(&p,PREFIX("please"));
+    (void)(prefix(&p,PREFIX("calculate")) || prefix(&p,PREFIX("could you find")) ||
+           prefix(&p,PREFIX("what is")) || prefix(&p,PREFIX("help me calculate")));
     bool request=prefix(&p,PREFIX("make a program that")) || prefix(&p,PREFIX("create a program that")) ||
                  prefix(&p,PREFIX("write a program that")) || prefix(&p,PREFIX("i need a program that"));
+    program->length=0;
+    uint8_t bound=0;
+    while (!request && prefix(&p,PREFIX("set"))) {
+        uint8_t slot=(uint8_t)(lower31(*p)-'a');
+        if (slot>1 || p[1]!=' ' || (bound & (1u<<slot))) return SYNTAX;
+        p=skip(p+1);
+        if (!prefix(&p,PREFIX("to"))) return SYNTAX;
+        const char *start=p;
+        while (*p && *p!=' ') ++p;
+        int16_t value;
+        Status status=decimal(start,p-start,&value);
+        if (status!=OK) return status==OVERFLOW ? OVERFLOW : SYNTAX;
+        p=skip(p);
+        if (!prefix(&p,PREFIX("then"))) return SYNTAX;
+        emit31(program,LOAD,value);
+        emit31(program,STORE,slot);
+        bound|=1u<<slot;
+    }
     Clause31 clauses[3];
     uint8_t count=0;
+    const uint8_t *patterns=request ? reusable_forms : guarded_forms;
     for (;;) {
-        if (count==3 || !clause(&p,&clauses[count])) return SYNTAX;
-        const uint8_t *initial=
-#ifdef NEURO_V31_WIDE
-            forms;
-#else
-            guarded_forms;
-#endif
-        if (!known(&clauses[count],count ? follow : (request ? reusable_forms : initial))) return SYNTAX;
+        if (count==3 || !clause(&p,&clauses[count],patterns,bound)) return SYNTAX;
         count++;
         if (!*p) break;
-        if (!boundary(&p) && !(implicit_tail(p) && prefix(&p,PREFIX("and")))) return SYNTAX;
+        if (!boundary(&p) && !prefix(&p,PREFIX("and"))) return SYNTAX;
+        patterns=follow;
     }
-    program->length=0;
     if (request) { emit31(program,IN,0);emit31(program,IN,1); }
     for (uint8_t i=0;i<count;i++) {
         Clause31 *c=&clauses[i];
@@ -179,11 +201,11 @@ Status compile_expanded(const char *text,Program *program,bool *reusable,uint32_
                 (request ? 0 : (binary ? 2 : 1))) || (!i && request && !binary)) return SYNTAX;
         if (!i) {
             if (request) emit31(program,LOAD+SLOT,reverse);
-            else emit31(program,LOAD,c->values[reverse]);
+            else operand31(program,c,LOAD,reverse);
         }
         if (binary) {
             if (!i && request) emit31(program,ADD+SLOT+op,!reverse);
-            else emit31(program,ADD+op,c->values[i ? 0 : !reverse]);
+            else operand31(program,c,ADD+op,i ? 0 : !reverse);
         } else emit31(program,op==7 ? DIV : MUL,op==6 ? 3 : 2);
     }
     emit31(program,OUT,0);

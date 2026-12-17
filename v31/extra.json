@@ -4,7 +4,7 @@
  "SUB":["x minus y","reduce x by y"],
  "RSUB":["subtract x from y","deduct x from y"],
  "MUL":["multiply x by y","x times y","the product of x and y","product of x and y","get the product of x and y"],
- "DIV":["divide x by y","x over y","the quotient of x and y","split x into y equal parts"],
+ "DIV":["divide x by y","x over y","the quotient of x over y","the quotient of x and y","split x into y equal parts"],
  "RDIV":["how many times does x go into y"],
  "MOD":["x mod y","x modulo y","remainder when x is divided by y","the remainder of x divided by y"],
  "DOUBLE":["double the number x","twice x"],
@@ -12,11 +12,11 @@
  "HALF":["half of x","take half of x"]
  },
  "program":{
- "ADD":["adds two inputs","adds the first number to the second","returns the sum of its inputs"],
- "SUB":["subtracts two numbers","subtracts the second number from the first"],
+ "ADD":["add two numbers","adds two inputs","adds the first number to the second","returns the sum of its inputs"],
+ "SUB":["subtract two numbers","subtracts two numbers","subtracts the second number from the first"],
  "RSUB":["subtracts the first number from the second"],
- "MUL":["multiplies two inputs","finds the product of two numbers"],
- "DIV":["divides two numbers","divides the first input by the second"],
+ "MUL":["multiply two numbers","multiplies two inputs","finds the product of two numbers"],
+ "DIV":["divide two numbers","divides two numbers","divides the first input by the second"],
  "RDIV":["divides the second number by the first"],
  "MOD":["finds the remainder of the first number divided by the second"]
  },

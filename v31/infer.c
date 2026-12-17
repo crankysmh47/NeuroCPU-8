@@ -3,7 +3,8 @@
 #include <stdbool.h>
 #if defined(DIAGNOSTIC) || defined(V31_TRACE)
 #include "trace.h"
-static bool check_ok, check_on;
+static bool check_on;
+static uint32_t check_digest;
 static uint16_t check_index;
 #ifdef __AVR__
 #define READ32(p) pgm_read_dword(p)
@@ -13,9 +14,7 @@ static uint16_t check_index;
 static void observed(int32_t n)
 {
     if (!check_on) return;
-    if (check_index >= sizeof trace_expected/sizeof trace_expected[0] ||
-            (uint32_t)n != (uint32_t)READ32(trace_expected+check_index))
-        check_ok=false;
+    check_digest = (check_digest ^ (uint32_t)n) * UINT32_C(16777619);
     check_index++;
 }
 #define OBS(n) observed(n)
@@ -175,12 +174,19 @@ void infer(const uint8_t tokens[4],int32_t scores[CLASSES])
 #if defined(DIAGNOSTIC) || defined(V31_TRACE)
 bool v31_check_trace(void)
 {
-    uint8_t ids[sizeof trace_ids];
+    uint8_t ids[24];
     int32_t raw[12];
-    for (uint8_t i=0;i<sizeof ids;i++) ids[i]=READ(trace_ids+i);
-    check_index=0; check_ok=true; check_on=true;
-    infer_ids(ids,sizeof ids,raw);
-    check_on=false;
-    return check_ok && check_index==sizeof trace_expected/sizeof trace_expected[0];
+    for (uint8_t t=0;t<sizeof trace_cases/sizeof trace_cases[0];t++) {
+        uint8_t n=READ(&trace_cases[t].n);
+        for (uint8_t i=0;i<n;i++) ids[i]=READ(&trace_cases[t].ids[i]);
+        check_index=0; check_digest=UINT32_C(2166136261); check_on=true;
+        infer_ids(ids,n,raw);
+        check_on=false;
+        if (check_index != READ32(&trace_cases[t].count) ||
+                check_digest != READ32(&trace_cases[t].digest)) return false;
+        for (uint8_t i=0;i<12;i++)
+            if ((uint32_t)raw[i] != (uint32_t)READ32(&trace_cases[t].scores[i])) return false;
+    }
+    return true;
 }
 #endif

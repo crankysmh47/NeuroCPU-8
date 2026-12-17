@@ -1,42 +1,64 @@
-Loaded 17594 .text at address 0x0
+Loaded 13402 .text at address 0x0
 Loaded 2 .data
 diagnostic simulation passed; lowest observed SP = 0x735
-Loaded 21430 .text at address 0x0
+Loaded 21460 .text at address 0x0
 Loaded 26 .data
-Inference cycles 463208
-Submit-to-LCD cycles 1637897
-Inference cycles 386647
-Inference cycles 387169
-Submit-to-LCD cycles 2339015
-Inference cycles 463400
-Submit-to-LCD cycles 1634258
-Inference cycles 463043
-Inference cycles 386499
-Inference cycles 310216
-Submit-to-LCD cycles 3368189
-Inference cycles 463620
-Submit-to-LCD cycles 1650973
-Inference cycles 463011
-Submit-to-LCD cycles 1682415
-Inference cycles 692718
-Submit-to-LCD cycles 1910347
-Inference cycles 462946
-Submit-to-LCD cycles 1696122
-Inference cycles 310510
-Submit-to-LCD cycles 1500096
-Inference cycles 310216
-Submit-to-LCD cycles 1538225
-Inference cycles 310617
-Submit-to-LCD cycles 1482063
-Inference cycles 463620
-Inference cycles 386918
-Submit-to-LCD cycles 2279124
-Inference cycles 539905
-Inference cycles 539780
-Submit-to-LCD cycles 2511144
-Inference cycles 616864
-Submit-to-LCD cycles 2024114
-language simulation passed; lowest observed SP = 0x702
-Loaded 30446 .text at address 0x0
+Inference cycles 463550
+Submit-to-LCD cycles 1638239
+Inference cycles 387002
+Inference cycles 387294
+Submit-to-LCD cycles 2339514
+Inference cycles 463725
+Submit-to-LCD cycles 1698630
+Inference cycles 463670
+Inference cycles 387319
+Inference cycles 310350
+Submit-to-LCD cycles 3353723
+Inference cycles 463560
+Submit-to-LCD cycles 1714626
+Inference cycles 463345
+Submit-to-LCD cycles 1665899
+Inference cycles 693014
+Submit-to-LCD cycles 1975175
+Inference cycles 463763
+Submit-to-LCD cycles 1680786
+Inference cycles 310586
+Submit-to-LCD cycles 1484257
+Inference cycles 310708
+Submit-to-LCD cycles 1522280
+Inference cycles 310683
+Submit-to-LCD cycles 1466180
+Inference cycles 463560
+Inference cycles 387385
+Submit-to-LCD cycles 2261110
+Inference cycles 540135
+Inference cycles 540594
+Submit-to-LCD cycles 2494065
+Inference cycles 463550
+Inference cycles 387327
+Submit-to-LCD cycles 2252171
+Inference cycles 463560
+Submit-to-LCD cycles 1658240
+Inference cycles 463670
+Inference cycles 387333
+Submit-to-LCD cycles 2283430
+Inference cycles 386703
+Inference cycles 387327
+Submit-to-LCD cycles 2204903
+Inference cycles 463714
+Submit-to-LCD cycles 1685957
+Inference cycles 463560
+Inference cycles 310855
+Submit-to-LCD cycles 2497578
+Inference cycles 310683
+Inference cycles 310350
+Inference cycles 387424
+Submit-to-LCD cycles 2581389
+Inference cycles 616430
+Submit-to-LCD cycles 2020175
+Inference cycles 693215
+Inference cycles 310797
+language simulation passed; lowest observed SP = 0x703
+Loaded 31096 .text at address 0x0
 Loaded 10 .data
-cases simulation passed; lowest observed SP = 0x662
+cases simulation passed; lowest observed SP = 0x65B

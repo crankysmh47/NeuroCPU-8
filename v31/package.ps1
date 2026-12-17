@@ -16,13 +16,15 @@ foreach ($folder in 'avr','core','generated','reference','host','tests') {
     git -C $root ls-files "$folder/*" | ForEach-Object { Copy-Item "$root/$_" "$lab/$folder/" }
 }
 Copy-Item "$root/release/v31" "$lab/release/" -Recurse
-foreach ($file in 'build.ps1','HANDOFF.md','V31_LANGUAGE_AND_TRANSFORMER_RESULTS.md','NeuroCPU8-V31.atsln','NeuroCPU8-V31.cproj') {
+foreach ($file in 'build.ps1','HANDOFF.md','V311_RELEASE_RESULTS.md','SUPPORTED_COMMANDS.md','NeuroCPU8-V31.atsln','NeuroCPU8-V31.cproj') {
     Copy-Item "$root/$file" $lab
 }
 Copy-Item "$root/v3/dot.S" "$lab/v3/"
-foreach ($file in 'infer.c','expanded.c','trace.h','grammar.h','vectors.h','vectors.json','weights.h','UPLOAD.md','language.json') {
+foreach ($file in 'infer.c','expanded.c','trace.h','grammar.h','vectors.h','vectors.json','weights.h','UPLOAD.md','language.json','extra.json') {
     Copy-Item "$PSScriptRoot/$file" "$lab/v31/"
 }
+New-Item -ItemType Directory "$lab/v31/release_model" | Out-Null
+Copy-Item "$PSScriptRoot/release_model/comparison.json" "$lab/v31/release_model/"
 tar -xf $source -C $lab tools-local
 if ($LASTEXITCODE) { throw 'Extracting the V1 tool bundle failed' }
 Push-Location $lab

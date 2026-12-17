@@ -1,0 +1,99 @@
+{
+  "distinct_text": 160000,
+  "stage_counts": {
+    "instructions": 29701,
+    "grammar": 2648,
+    "terminology": 5288,
+    "chains": 122702
+  },
+  "supervised": 35410,
+  "trusted": 131,
+  "supplement_prose": 2318,
+  "supplement_commands": 108,
+  "vocabulary": 224,
+  "grammar_distinct_ids": 2472,
+  "grammar_masked_accuracy": 0.0,
+  "terminology_distinct_ids": 4894,
+  "terminology_masked_accuracy": 0.010554089709762533,
+  "chains_distinct_ids": 122702,
+  "chains_masked_accuracy": 0.2150605256887507,
+  "instructions_distinct_ids": 27377,
+  "instructions_masked_accuracy": 0.2921519915288751,
+  "stages": [
+    [
+      "grammar",
+      16
+    ],
+    [
+      "terminology",
+      15
+    ],
+    [
+      "chains",
+      2
+    ],
+    [
+      "instructions",
+      2
+    ],
+    [
+      "supervised-0",
+      66
+    ],
+    [
+      "supervised-1",
+      81
+    ],
+    [
+      "supervised-2",
+      84
+    ],
+    [
+      "supervised-3",
+      81
+    ],
+    [
+      "supervised-4",
+      90
+    ],
+    [
+      "supervised-5",
+      93
+    ],
+    [
+      "supervised-6",
+      94
+    ],
+    [
+      "supervised-7",
+      88
+    ],
+    [
+      "specialize-99",
+      127
+    ],
+    [
+      "specialize-199",
+      130
+    ],
+    [
+      "specialize-299",
+      131
+    ],
+    [
+      "specialize-399",
+      128
+    ],
+    [
+      "specialize-499",
+      130
+    ],
+    [
+      "specialize-599",
+      129
+    ]
+  ],
+  "device": "cuda",
+  "seconds": 18.56199999999808,
+  "exact_steps": 5
+}
