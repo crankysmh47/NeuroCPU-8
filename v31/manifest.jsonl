@@ -1217,5 +1217,5 @@
 {"bindings": [], "category": "challenge", "expected": ["101300110600300000000000", 7, 25], "family": "pool the denominations x and y", "label": "ADD", "split": "challenge", "text": "pool the denominations 19 and 6"}
 {"bindings": [], "category": "challenge", "expected": ["100600121300300000000000", 7, -13], "family": "by how much does y exceed x", "label": "SUB", "split": "challenge", "text": "by how much does 6 exceed 19"}
 {"bindings": [], "category": "challenge", "expected": ["101300130600300000000000", 7, 114], "family": "use x lots each containing y", "label": "MUL", "split": "challenge", "text": "use 19 lots each containing 6"}
-{"bindings": [], "category": "challenge", "expected": ["101300140600300000000000", 7, 3], "family": "how many integer portions of x belong in y", "label": "RDIV", "split": "challenge", "text": "how many integer portions of 19 belong in 6"}
+{"bindings": [], "category": "challenge", "expected": ["100600141300300000000000", 7, 0], "family": "how many integer portions of x belong in y", "label": "RDIV", "split": "challenge", "text": "how many integer portions of 19 belong in 6"}
 {"bindings": [], "category": "challenge", "expected": ["100600151300300000000000", 7, 6], "family": "the residue for modulus x applied to y", "label": "RMOD", "split": "challenge", "text": "the residue for modulus 19 applied to 6"}

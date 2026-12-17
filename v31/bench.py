@@ -60,7 +60,7 @@ def build():
                             yield dict(split="program-regression",family=form,text=text,label=op,category="program",bindings=[19,6],expected=oracle(op,19,6,after,True))
     for op,form in [("ADD","pool the denominations x and y"),("RSUB","by how much does y exceed x"),("MUL","use x lots each containing y"),("RDIV","how many integer portions of x belong in y"),("RMOD","the residue for modulus x applied to y")]:
         # These challenge forms do not enter the bounded firmware grammar.
-        a,b=(6,19) if form.index("y")<form.index("x") else (19,6)
+        a,b=(6,19) if form.split().index("y")<form.split().index("x") else (19,6)
         effective="SUB" if form.startswith("by how") else op
         yield dict(split="challenge",family=form,text=render(form,19,6),label=effective,category="challenge",bindings=[],expected=oracle(effective,a,b))
 def load():
@@ -73,4 +73,3 @@ if __name__=="__main__":
     with (HERE/"manifest.jsonl").open("xb") as f:f.write(raw)
     (HERE/"manifest.sha256").write_text(hashlib.sha256(raw).hexdigest()+"\n")
     print(Counter(r["split"] for r in rows))
-
