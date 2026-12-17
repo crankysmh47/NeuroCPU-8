@@ -1,0 +1,41 @@
+{
+ "contexts":["please calculate","for my homework","could you find","what is","help me calculate"],
+ "requests":["make a program that","create a program that","write a program that","i need a program that"],
+ "development":{
+  "ADD":["increase x by y","find the sum of x and y","combine x with y","the total of x and y"],
+  "SUB":["decrease x by y"],"RSUB":["remove x from y","take x away from y","x less than y"],
+  "MUL":["find the product of x and y"],"DIV":["find the quotient of x and y"],
+  "RDIV":["divide x into y"],"MOD":["find the remainder of x divided by y","what remains when x is divided by y"],
+  "DOUBLE":["double x"],"TRIPLE":["triple x"],"HALF":["halve x"]
+ },
+ "validation":{"ADD":["raise x by y"],"RSUB":["deduct x from y"],"DIV":["split x into y equal parts"],"MUL":["get the product of x and y"],"MOD":["remainder when x is divided by y"]},
+ "calibration":{"ADD":["add x to y"],"SUB":["reduce x by y"],"RDIV":["how many times does x go into y"],"MUL":["product of x and y"],"HALF":["take half of x"]},
+ "final":{
+  "ADD":["sum x and y","give the sum of x and y","add x and y together","total x and y","increase x by an amount of y","put x and y together"],
+  "SUB":["x reduced by y","lower x by y","x with y removed"],
+  "RSUB":["take x off y","subtract x away from y","x fewer than y","what remains after taking x from y"],
+  "MUL":["multiply x with y","give the product of x and y","take x groups of y","scale x by a factor of y"],
+  "DIV":["calculate the quotient of x over y","divide x into y equal groups","get the quotient when x is divided by y"],
+  "RDIV":["how many groups of x fit in y","use x as divisor for y","with x as divisor divide y"],
+  "MOD":["remainder of x modulo y","give the remainder after dividing x by y","take x modulo y"],
+  "RMOD":["give the remainder using x as divisor for y","with x as modulus find the remainder of y"],
+  "DOUBLE":["take twice x","make x twice as large"],
+  "TRIPLE":["take three times x","make x three times as large"],
+  "HALF":["take half the value of x","cut x in half"]
+ },
+ "program":{
+  "ADD":["finds the sum of two inputs","finds the sum of two numbers","adds two numbers"],
+  "MUL":["multiplies two numbers","returns the product of its inputs"],
+  "DIV":["divides the first number by the second","returns the quotient of its inputs"],
+  "SUB":["subtracts the second value from the first"],"RSUB":["subtracts the first value from the second"]
+ },
+ "continuations":{
+  "ADD":["add x","increase the result by x"],"SUB":["subtract x","decrease the result by x"],
+  "MUL":["multiply by x","multiply the answer by x"],"DIV":["divide by x","divide the answer by x"],
+  "MOD":["mod x"],"DOUBLE":["double the result","doubles the result"],
+  "TRIPLE":["triple the result","triples the result"],"HALF":["halve the result","halves the result"]
+ },
+ "unsupported":["negation","conditional statements","ambiguous unordered differences","unsupported arithmetic","unmatched trailing instructions","unknown words"],
+ "bounds":{"input_chars":95,"positions_with_cls":24,"clauses":3}
+}
+
