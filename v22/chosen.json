@@ -1,0 +1,8 @@
+{
+  "finalists": {
+    "word": "word-256-12-32-False-922",
+    "char": "char-31-12-48-False-922",
+    "subword": "subword-128-12-32-True-922"
+  },
+  "winner": "subword-128-12-32-True-922"
+}

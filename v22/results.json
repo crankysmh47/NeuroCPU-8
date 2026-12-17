@@ -1,0 +1,4995 @@
+{
+  "chosen": {
+    "finalists": {
+      "word": "word-256-12-32-False-922",
+      "char": "char-31-12-48-False-922",
+      "subword": "subword-128-12-32-True-922"
+    },
+    "winner": "subword-128-12-32-True-922"
+  },
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "v1": {
+    "groups": {
+      "known_construction": {
+        "total": 6,
+        "valid": 6,
+        "rejected": 6,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "context": {
+        "total": 240,
+        "valid": 240,
+        "rejected": 240,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "composition": {
+        "total": 326,
+        "valid": 326,
+        "rejected": 326,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "invalid": {
+        "total": 368,
+        "valid": 0,
+        "rejected": 368,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "boundary": {
+        "total": 40,
+        "valid": 40,
+        "rejected": 40,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "morphology": {
+        "total": 8,
+        "valid": 8,
+        "rejected": 8,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "unfamiliar_synonym": {
+        "total": 8,
+        "valid": 8,
+        "rejected": 8,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "natural": {
+        "total": 8,
+        "valid": 8,
+        "rejected": 8,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "direction": {
+        "total": 19,
+        "valid": 19,
+        "rejected": 19,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "reusable": {
+        "total": 26,
+        "valid": 26,
+        "rejected": 26,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      },
+      "bounded": {
+        "total": 33,
+        "valid": 33,
+        "rejected": 33,
+        "exact": 0,
+        "execution": 0,
+        "silent_wrong": 0,
+        "wrong_result": 0,
+        "unsafe_accept": 0
+      }
+    },
+    "examples": [
+      {
+        "text": "find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my worksheet today find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "could you help with this example find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for a practice problem find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "before i check my own work find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "just for this homework exercise find 7 with 4 added to it",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then put 47 more onto what you got",
+        "expected": 58,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then lower the result you got by 47",
+        "expected": -36,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then multiply the result you just calculated by 47",
+        "expected": 517,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+        "expected": 0,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then give the remainder of that result modulo 47",
+        "expected": 11,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then make that number twice as big",
+        "expected": 22,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then give three times the new subtotal",
+        "expected": 33,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 7 with 4 added to it then halve what you just computed",
+        "expected": 5,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find -32768 with -1 added to it",
+        "expected": null,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 32767 with 0 added to it",
+        "expected": 32767,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find 1 with 0 added to it",
+        "expected": 1,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "find -7 with 3 added to it",
+        "expected": -4,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for my worksheet today add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "could you help with this example add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "for a practice problem add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "before i check my own work add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "just for this homework exercise add up the amounts 19 and 26",
+        "expected": 45,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then put 5 more onto what you got",
+        "expected": 50,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then lower the result you got by 5",
+        "expected": 40,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+        "expected": 225,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then divide the whole result evenly into 5 parts",
+        "expected": 9,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then give the remainder of that result modulo 5",
+        "expected": 0,
+        "status": 1,
+        "output": null
+      },
+      {
+        "text": "add up the amounts 19 and 26 then make that number twice as big",
+        "expected": 90,
+        "status": 1,
+        "output": null
+      }
+    ]
+  },
+  "v2": {
+    "0": {
+      "groups": {
+        "known_construction": {
+          "total": 6,
+          "valid": 6,
+          "rejected": 6,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "context": {
+          "total": 240,
+          "valid": 240,
+          "rejected": 240,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "composition": {
+          "total": 326,
+          "valid": 326,
+          "rejected": 326,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "invalid": {
+          "total": 368,
+          "valid": 0,
+          "rejected": 368,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "boundary": {
+          "total": 40,
+          "valid": 40,
+          "rejected": 40,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "morphology": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "unfamiliar_synonym": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "natural": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 7,
+          "exact": 1,
+          "execution": 1,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "direction": {
+          "total": 19,
+          "valid": 19,
+          "rejected": 19,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "reusable": {
+          "total": 26,
+          "valid": 26,
+          "rejected": 26,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "bounded": {
+          "total": 33,
+          "valid": 33,
+          "rejected": 30,
+          "exact": 3,
+          "execution": 3,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        }
+      },
+      "examples": [
+        {
+          "text": "find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then put 47 more onto what you got",
+          "expected": 58,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then lower the result you got by 47",
+          "expected": -36,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then multiply the result you just calculated by 47",
+          "expected": 517,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give the remainder of that result modulo 47",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then make that number twice as big",
+          "expected": 22,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give three times the new subtotal",
+          "expected": 33,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then halve what you just computed",
+          "expected": 5,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -32768 with -1 added to it",
+          "expected": null,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 32767 with 0 added to it",
+          "expected": 32767,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 1 with 0 added to it",
+          "expected": 1,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -7 with 3 added to it",
+          "expected": -4,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then put 5 more onto what you got",
+          "expected": 50,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then lower the result you got by 5",
+          "expected": 40,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+          "expected": 225,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then divide the whole result evenly into 5 parts",
+          "expected": 9,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then give the remainder of that result modulo 5",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then make that number twice as big",
+          "expected": 90,
+          "status": 1,
+          "output": null
+        }
+      ]
+    },
+    "16384": {
+      "groups": {
+        "known_construction": {
+          "total": 6,
+          "valid": 6,
+          "rejected": 6,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "context": {
+          "total": 240,
+          "valid": 240,
+          "rejected": 240,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "composition": {
+          "total": 326,
+          "valid": 326,
+          "rejected": 326,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "invalid": {
+          "total": 368,
+          "valid": 0,
+          "rejected": 368,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "boundary": {
+          "total": 40,
+          "valid": 40,
+          "rejected": 40,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "morphology": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "unfamiliar_synonym": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "natural": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "direction": {
+          "total": 19,
+          "valid": 19,
+          "rejected": 19,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "reusable": {
+          "total": 26,
+          "valid": 26,
+          "rejected": 26,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "bounded": {
+          "total": 33,
+          "valid": 33,
+          "rejected": 30,
+          "exact": 3,
+          "execution": 3,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        }
+      },
+      "examples": [
+        {
+          "text": "find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then put 47 more onto what you got",
+          "expected": 58,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then lower the result you got by 47",
+          "expected": -36,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then multiply the result you just calculated by 47",
+          "expected": 517,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give the remainder of that result modulo 47",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then make that number twice as big",
+          "expected": 22,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give three times the new subtotal",
+          "expected": 33,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then halve what you just computed",
+          "expected": 5,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -32768 with -1 added to it",
+          "expected": null,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 32767 with 0 added to it",
+          "expected": 32767,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 1 with 0 added to it",
+          "expected": 1,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -7 with 3 added to it",
+          "expected": -4,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then put 5 more onto what you got",
+          "expected": 50,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then lower the result you got by 5",
+          "expected": 40,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+          "expected": 225,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then divide the whole result evenly into 5 parts",
+          "expected": 9,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then give the remainder of that result modulo 5",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then make that number twice as big",
+          "expected": 90,
+          "status": 1,
+          "output": null
+        }
+      ]
+    }
+  },
+  "v21": {
+    "metrics": {
+      "groups": {
+        "known_construction": {
+          "total": 6,
+          "valid": 6,
+          "rejected": 5,
+          "exact": 1,
+          "execution": 1,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "context": {
+          "total": 240,
+          "valid": 240,
+          "rejected": 231,
+          "exact": 8,
+          "execution": 8,
+          "silent_wrong": 1,
+          "wrong_result": 1,
+          "unsafe_accept": 0
+        },
+        "composition": {
+          "total": 326,
+          "valid": 326,
+          "rejected": 282,
+          "exact": 39,
+          "execution": 39,
+          "silent_wrong": 5,
+          "wrong_result": 5,
+          "unsafe_accept": 0
+        },
+        "invalid": {
+          "total": 368,
+          "valid": 0,
+          "rejected": 368,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "boundary": {
+          "total": 40,
+          "valid": 40,
+          "rejected": 32,
+          "exact": 8,
+          "execution": 8,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "morphology": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 8,
+          "exact": 0,
+          "execution": 0,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "unfamiliar_synonym": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 6,
+          "exact": 2,
+          "execution": 2,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "natural": {
+          "total": 8,
+          "valid": 8,
+          "rejected": 6,
+          "exact": 2,
+          "execution": 2,
+          "silent_wrong": 0,
+          "wrong_result": 0,
+          "unsafe_accept": 0
+        },
+        "direction": {
+          "total": 19,
+          "valid": 19,
+          "rejected": 15,
+          "exact": 3,
+          "execution": 3,
+          "silent_wrong": 1,
+          "wrong_result": 1,
+          "unsafe_accept": 0
+        },
+        "reusable": {
+          "total": 26,
+          "valid": 26,
+          "rejected": 15,
+          "exact": 6,
+          "execution": 6,
+          "silent_wrong": 5,
+          "wrong_result": 5,
+          "unsafe_accept": 0
+        },
+        "bounded": {
+          "total": 33,
+          "valid": 33,
+          "rejected": 12,
+          "exact": 15,
+          "execution": 15,
+          "silent_wrong": 6,
+          "wrong_result": 6,
+          "unsafe_accept": 0
+        }
+      },
+      "examples": [
+        {
+          "text": "find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise find 7 with 4 added to it",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then put 47 more onto what you got",
+          "expected": 58,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then lower the result you got by 47",
+          "expected": -36,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then multiply the result you just calculated by 47",
+          "expected": 517,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give the remainder of that result modulo 47",
+          "expected": 11,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then make that number twice as big",
+          "expected": 22,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then give three times the new subtotal",
+          "expected": 33,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 7 with 4 added to it then halve what you just computed",
+          "expected": 5,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -32768 with -1 added to it",
+          "expected": null,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 32767 with 0 added to it",
+          "expected": 32767,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find 1 with 0 added to it",
+          "expected": 1,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "find -7 with 3 added to it",
+          "expected": -4,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for my worksheet today add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "could you help with this example add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "for a practice problem add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "before i check my own work add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "just for this homework exercise add up the amounts 19 and 26",
+          "expected": 45,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then put 5 more onto what you got",
+          "expected": 50,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then lower the result you got by 5",
+          "expected": 40,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+          "expected": 225,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then divide the whole result evenly into 5 parts",
+          "expected": 9,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then give the remainder of that result modulo 5",
+          "expected": 0,
+          "status": 1,
+          "output": null
+        },
+        {
+          "text": "add up the amounts 19 and 26 then make that number twice as big",
+          "expected": 90,
+          "status": 1,
+          "output": null
+        }
+      ]
+    },
+    "blocks": {
+      "valid_unknown": 574,
+      "invalid_denied": 137,
+      "invalid_unknown": 221,
+      "valid_arity": 14,
+      "invalid_arity": 10
+    }
+  },
+  "word": {
+    "model": "word-256-12-32-False-922",
+    "float": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 275,
+        "exact": 206,
+        "correct": 206,
+        "silent": 69,
+        "unsafe": 22,
+        "invalid_rejected": 346,
+        "critical": 486,
+        "critical_silent": 28,
+        "neural_correct": 206,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 461
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 1,
+          "correct": 1,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 3
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 133,
+          "exact": 107,
+          "correct": 107,
+          "silent": 26,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 107,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 107
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 68,
+          "exact": 56,
+          "correct": 56,
+          "silent": 12,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 56,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 258
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 22,
+          "exact": 0,
+          "correct": 0,
+          "silent": 22,
+          "unsafe": 22,
+          "invalid_rejected": 346,
+          "critical": 368,
+          "critical_silent": 22,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 8,
+          "correct": 8,
+          "silent": 4,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 4,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 28
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 3
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 8,
+          "exact": 6,
+          "correct": 6,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 2,
+          "neural_correct": 6,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 11
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 24
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 18,
+          "exact": 18,
+          "correct": 18,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 0,
+          "neural_correct": 18,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 15
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 92,
+          "exact": 92,
+          "correct": 92,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 0,
+          "neural_correct": 92,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 210
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 183,
+          "exact": 114,
+          "correct": 114,
+          "silent": 69,
+          "unsafe": 22,
+          "invalid_rejected": 256,
+          "critical": 317,
+          "critical_silent": 28,
+          "neural_correct": 114,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 251
+        }
+      },
+      "blocks": {
+        "valid_margin": 322,
+        "valid_model_reject": 125,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_margin": 11,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_model_reject": 4
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 643,
+        "operation_correct": 699,
+        "noncommutative": 615,
+        "direction_joint_correct": 400,
+        "direction_only_error": 56
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.2852760736196319,
+      "macro_invalid_rejection": 0.9402173913043478,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then multiply the result you just calculated by 47",
+            517,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+            0,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then give the remainder of that result modulo 47",
+            11,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then make that number twice as big",
+            22,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you find 7 with 4 added to it",
+            null,
+            11,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ]
+        ]
+      }
+    },
+    "int8": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 275,
+        "exact": 207,
+        "correct": 207,
+        "silent": 68,
+        "unsafe": 22,
+        "invalid_rejected": 346,
+        "critical": 486,
+        "critical_silent": 28,
+        "neural_correct": 207,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 461
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 1,
+          "correct": 1,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 3
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 133,
+          "exact": 108,
+          "correct": 108,
+          "silent": 25,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 108,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 107
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 68,
+          "exact": 56,
+          "correct": 56,
+          "silent": 12,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 56,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 258
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 22,
+          "exact": 0,
+          "correct": 0,
+          "silent": 22,
+          "unsafe": 22,
+          "invalid_rejected": 346,
+          "critical": 368,
+          "critical_silent": 22,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 8,
+          "correct": 8,
+          "silent": 4,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 4,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 28
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 3
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 8,
+          "exact": 6,
+          "correct": 6,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 2,
+          "neural_correct": 6,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 11
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 2,
+          "correct": 2,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 24
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 18,
+          "exact": 18,
+          "correct": 18,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 0,
+          "neural_correct": 18,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 15
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 92,
+          "exact": 92,
+          "correct": 92,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 0,
+          "neural_correct": 92,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 210
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 183,
+          "exact": 115,
+          "correct": 115,
+          "silent": 68,
+          "unsafe": 22,
+          "invalid_rejected": 256,
+          "critical": 317,
+          "critical_silent": 28,
+          "neural_correct": 115,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 251
+        }
+      },
+      "blocks": {
+        "valid_margin": 314,
+        "valid_model_reject": 133,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_margin": 11,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_model_reject": 4
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 637,
+        "operation_correct": 690,
+        "noncommutative": 615,
+        "direction_joint_correct": 403,
+        "direction_only_error": 53
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.28680981595092025,
+      "macro_invalid_rejection": 0.9402173913043478,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then multiply the result you just calculated by 47",
+            517,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then divide the whole result evenly into 47 parts",
+            0,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then give the remainder of that result modulo 47",
+            11,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then make that number twice as big",
+            22,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then give three times the new subtotal",
+            33,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            11,
+            7,
+            "context"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you find 7 with 4 added to it",
+            null,
+            11,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise augment the quantity 27 with another 5",
+            32,
+            2,
+            7,
+            "context"
+          ]
+        ]
+      }
+    },
+    "int8_zero": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 590,
+        "exact": 338,
+        "correct": 354,
+        "silent": 250,
+        "unsafe": 33,
+        "invalid_rejected": 335,
+        "critical": 486,
+        "critical_silent": 66,
+        "neural_correct": 354,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 157
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 2,
+          "correct": 2,
+          "silent": 3,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 1
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 222,
+          "exact": 142,
+          "correct": 147,
+          "silent": 80,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 147,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 18
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 220,
+          "exact": 126,
+          "correct": 133,
+          "silent": 94,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 133,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 106
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 33,
+          "exact": 0,
+          "correct": 0,
+          "silent": 33,
+          "unsafe": 33,
+          "invalid_rejected": 335,
+          "critical": 368,
+          "critical_silent": 33,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 32,
+          "exact": 16,
+          "correct": 19,
+          "silent": 14,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 14,
+          "neural_correct": 19,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 8
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 6,
+          "exact": 3,
+          "correct": 3,
+          "silent": 3,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 2
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 4,
+          "exact": 2,
+          "correct": 2,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 4
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 6,
+          "exact": 4,
+          "correct": 4,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 2
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 17,
+          "exact": 12,
+          "correct": 13,
+          "silent": 5,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 5,
+          "neural_correct": 13,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 2
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 7,
+          "correct": 7,
+          "silent": 5,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 5,
+          "neural_correct": 7,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 14
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 33,
+          "exact": 24,
+          "correct": 24,
+          "silent": 9,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 9,
+          "neural_correct": 24,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 0
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 243,
+          "exact": 161,
+          "correct": 164,
+          "silent": 80,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 21,
+          "neural_correct": 164,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 59
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 347,
+          "exact": 177,
+          "correct": 190,
+          "silent": 170,
+          "unsafe": 33,
+          "invalid_rejected": 245,
+          "critical": 317,
+          "critical_silent": 45,
+          "neural_correct": 190,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 98
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 133,
+        "invalid_unsupported_or_negation": 327,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_model_reject": 4,
+        "valid_class_or_bytecode_shape": 10
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 637,
+        "operation_correct": 690,
+        "noncommutative": 615,
+        "direction_joint_correct": 403,
+        "direction_only_error": 53
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.49018404907975466,
+      "macro_invalid_rejection": 0.9103260869565217
+    },
+    "transition": {
+      "rejected->correct": 2,
+      "silent->rejected": 1,
+      "correct->rejected": 1
+    },
+    "prediction_changes": 14,
+    "int8_direction_changes": 3,
+    "margin_mean_abs_q12": 379.21681644265493,
+    "unknown": {
+      "total": 1072,
+      "with_unknown": 706
+    },
+    "costs": {
+      "params": 7884,
+      "neural_bytes": 9522,
+      "lookup_bytes": 2137,
+      "mean_steps": 9.414725069897484,
+      "p95_steps": 16.399999999999977,
+      "max_steps": 20,
+      "mac_per_step": 4224,
+      "streaming_state_bytes": 124,
+      "normalized_editor_workspace_bytes": 96
+    }
+  },
+  "char": {
+    "model": "char-31-12-48-False-922",
+    "float": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 179,
+        "exact": 122,
+        "correct": 122,
+        "silent": 56,
+        "unsafe": 16,
+        "invalid_rejected": 352,
+        "critical": 486,
+        "critical_silent": 31,
+        "neural_correct": 122,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 551
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 5
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 97,
+          "exact": 74,
+          "correct": 74,
+          "silent": 23,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 74,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 143
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 14,
+          "exact": 14,
+          "correct": 14,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 14,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 312
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 16,
+          "exact": 0,
+          "correct": 0,
+          "silent": 16,
+          "unsafe": 16,
+          "invalid_rejected": 352,
+          "critical": 368,
+          "critical_silent": 16,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 16,
+          "exact": 8,
+          "correct": 8,
+          "silent": 7,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 7,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 24
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 4,
+          "exact": 3,
+          "correct": 3,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 4
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 8
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 11,
+          "exact": 9,
+          "correct": 9,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 2,
+          "neural_correct": 9,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 8
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 26
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 18,
+          "exact": 12,
+          "correct": 12,
+          "silent": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 6,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 15
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 55,
+          "exact": 40,
+          "correct": 40,
+          "silent": 14,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 10,
+          "neural_correct": 40,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 247
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 124,
+          "exact": 82,
+          "correct": 82,
+          "silent": 42,
+          "unsafe": 16,
+          "invalid_rejected": 262,
+          "critical": 317,
+          "critical_silent": 21,
+          "neural_correct": 82,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 304
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 240,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 8,
+        "valid_margin": 297,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_margin": 13
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 522,
+        "operation_correct": 560,
+        "noncommutative": 615,
+        "direction_joint_correct": 332,
+        "direction_only_error": 38
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.16257668711656442,
+      "macro_invalid_rejection": 0.9565217391304348,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "morphology"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+            225,
+            225,
+            7,
+            "composition"
+          ],
+          [
+            "sum together the amounts 31 and 8",
+            39,
+            39,
+            7,
+            "morphology"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you sum together the amounts 31 and 8",
+            null,
+            39,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you give me the result of subtracting 8 from 48",
+            null,
+            40,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you deduct an amount of 42 from 13",
+            null,
+            -29,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you what is left if 6 is taken away from 4",
+            null,
+            -2,
+            7,
+            "invalid"
+          ],
+          [
+            "subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "direction"
+          ],
+          [
+            "for my worksheet today subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "context"
+          ]
+        ],
+        "other": [
+          [
+            "subtract the quantity -32768 from the quantity -1",
+            32767,
+            null,
+            3,
+            "boundary"
+          ]
+        ]
+      }
+    },
+    "int8": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 183,
+        "exact": 123,
+        "correct": 123,
+        "silent": 59,
+        "unsafe": 16,
+        "invalid_rejected": 352,
+        "critical": 486,
+        "critical_silent": 31,
+        "neural_correct": 123,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 547
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 5
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 101,
+          "exact": 75,
+          "correct": 75,
+          "silent": 26,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 75,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 139
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 14,
+          "exact": 14,
+          "correct": 14,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 14,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 312
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 16,
+          "exact": 0,
+          "correct": 0,
+          "silent": 16,
+          "unsafe": 16,
+          "invalid_rejected": 352,
+          "critical": 368,
+          "critical_silent": 16,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 16,
+          "exact": 8,
+          "correct": 8,
+          "silent": 7,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 7,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 24
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 4,
+          "exact": 3,
+          "correct": 3,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 4
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 6
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 8
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 11,
+          "exact": 9,
+          "correct": 9,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 2,
+          "neural_correct": 9,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 8
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 26
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 18,
+          "exact": 12,
+          "correct": 12,
+          "silent": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 6,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 15
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 56,
+          "exact": 41,
+          "correct": 41,
+          "silent": 14,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 10,
+          "neural_correct": 41,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 246
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 127,
+          "exact": 82,
+          "correct": 82,
+          "silent": 45,
+          "unsafe": 16,
+          "invalid_rejected": 262,
+          "critical": 317,
+          "critical_silent": 21,
+          "neural_correct": 82,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 301
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 240,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 9,
+        "valid_margin": 293,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_margin": 12
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 523,
+        "operation_correct": 558,
+        "noncommutative": 615,
+        "direction_joint_correct": 333,
+        "direction_only_error": 35
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.16411042944785276,
+      "macro_invalid_rejection": 0.9565217391304348,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "morphology"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+            225,
+            225,
+            7,
+            "composition"
+          ],
+          [
+            "sum together the amounts 31 and 8",
+            39,
+            39,
+            7,
+            "morphology"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you sum together the amounts 31 and 8",
+            null,
+            39,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you give me the result of subtracting 8 from 48",
+            null,
+            40,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you deduct an amount of 42 from 13",
+            null,
+            -29,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you what is left if 6 is taken away from 4",
+            null,
+            -2,
+            7,
+            "invalid"
+          ],
+          [
+            "subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "direction"
+          ],
+          [
+            "for my worksheet today subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example subtract the quantity 48 from the quantity 38",
+            -10,
+            1824,
+            7,
+            "context"
+          ]
+        ],
+        "other": [
+          [
+            "subtract the quantity -32768 from the quantity -1",
+            32767,
+            null,
+            3,
+            "boundary"
+          ]
+        ]
+      }
+    },
+    "int8_zero": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 442,
+        "exact": 254,
+        "correct": 258,
+        "silent": 187,
+        "unsafe": 27,
+        "invalid_rejected": 341,
+        "critical": 486,
+        "critical_silent": 51,
+        "neural_correct": 258,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 299
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 1,
+          "correct": 1,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 3
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 158,
+          "exact": 94,
+          "correct": 94,
+          "silent": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 94,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 82
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 172,
+          "exact": 105,
+          "correct": 109,
+          "silent": 67,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 109,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 154
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 27,
+          "exact": 0,
+          "correct": 0,
+          "silent": 27,
+          "unsafe": 27,
+          "invalid_rejected": 341,
+          "critical": 368,
+          "critical_silent": 27,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 20,
+          "exact": 12,
+          "correct": 12,
+          "silent": 7,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 7,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 20
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 6,
+          "exact": 5,
+          "correct": 5,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 5,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 2
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 3
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 6
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 15,
+          "exact": 10,
+          "correct": 10,
+          "silent": 5,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 5,
+          "neural_correct": 10,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 4
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 25
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 33,
+          "exact": 21,
+          "correct": 21,
+          "silent": 12,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 12,
+          "neural_correct": 21,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 0
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 180,
+          "exact": 115,
+          "correct": 118,
+          "silent": 64,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 18,
+          "neural_correct": 118,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 122
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 262,
+          "exact": 139,
+          "correct": 140,
+          "silent": 123,
+          "unsafe": 27,
+          "invalid_rejected": 251,
+          "critical": 317,
+          "critical_silent": 33,
+          "neural_correct": 140,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 177
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 240,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 9,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "valid_class_or_bytecode_shape": 45,
+        "invalid_class_or_bytecode_shape": 1
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 523,
+        "operation_correct": 558,
+        "noncommutative": 615,
+        "direction_joint_correct": 333,
+        "direction_only_error": 35
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.3558282208588957,
+      "macro_invalid_rejection": 0.9266304347826086
+    },
+    "transition": {
+      "rejected->correct": 1,
+      "rejected->silent": 3
+    },
+    "prediction_changes": 14,
+    "int8_direction_changes": 0,
+    "margin_mean_abs_q12": 144.17559376456197,
+    "unknown": {
+      "total": 1072,
+      "with_unknown": 0
+    },
+    "costs": {
+      "params": 9888,
+      "neural_bytes": 11814,
+      "lookup_bytes": 0,
+      "mean_steps": 44.619757688723205,
+      "p95_steps": 81.0,
+      "max_steps": 94,
+      "mac_per_step": 8640,
+      "streaming_state_bytes": 156,
+      "normalized_editor_workspace_bytes": 96
+    }
+  },
+  "subword": {
+    "model": "subword-128-12-32-True-922",
+    "float": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 145,
+        "exact": 113,
+        "correct": 113,
+        "silent": 32,
+        "unsafe": 10,
+        "invalid_rejected": 358,
+        "critical": 486,
+        "critical_silent": 11,
+        "neural_correct": 113,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 579
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 5
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 63,
+          "exact": 49,
+          "correct": 49,
+          "silent": 14,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 49,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 177
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 40,
+          "exact": 34,
+          "correct": 34,
+          "silent": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 34,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 286
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 10,
+          "exact": 0,
+          "correct": 0,
+          "silent": 10,
+          "unsafe": 10,
+          "invalid_rejected": 358,
+          "critical": 368,
+          "critical_silent": 10,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 8,
+          "exact": 8,
+          "correct": 8,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 0,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 32
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 3,
+          "correct": 3,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 5
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 8
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 6
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 1,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 14
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 25
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 12,
+          "correct": 12,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 0,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 21
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 41,
+          "exact": 39,
+          "correct": 39,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 0,
+          "neural_correct": 39,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 261
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 104,
+          "exact": 74,
+          "correct": 74,
+          "silent": 30,
+          "unsafe": 10,
+          "invalid_rejected": 268,
+          "critical": 317,
+          "critical_silent": 11,
+          "neural_correct": 74,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 318
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 145,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 5,
+        "valid_margin": 407,
+        "invalid_margin": 21,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "valid_class_or_bytecode_shape": 13,
+        "invalid_class_or_bytecode_shape": 1
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 648,
+        "operation_correct": 696,
+        "noncommutative": 615,
+        "direction_joint_correct": 369,
+        "direction_only_error": 48
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.14877300613496933,
+      "macro_invalid_rejection": 0.9728260869565217,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "morphology"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+            225,
+            225,
+            7,
+            "composition"
+          ],
+          [
+            "add up the amounts 19 and 26 then make that number twice as big",
+            90,
+            90,
+            7,
+            "composition"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "just for this homework exercise sum together the amounts 31 and 8",
+            39,
+            248,
+            7,
+            "context"
+          ],
+          [
+            "show the maximum of the two operands after you bring 42 up by 32",
+            null,
+            74,
+            7,
+            "invalid"
+          ],
+          [
+            "just for this homework exercise what is 23 with 20 removed from it",
+            3,
+            20,
+            7,
+            "context"
+          ],
+          [
+            "show the maximum of the two operands after you compute 26 scaled up by a factor of 32",
+            null,
+            832,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you find the product when you multiply 31 with 17",
+            null,
+            527,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you take 15 as the dividend and divide by 38",
+            null,
+            0,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you tell me how often a group of 4 fits inside 5",
+            null,
+            1,
+            7,
+            "invalid"
+          ]
+        ]
+      }
+    },
+    "int8": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 148,
+        "exact": 113,
+        "correct": 114,
+        "silent": 35,
+        "unsafe": 10,
+        "invalid_rejected": 358,
+        "critical": 486,
+        "critical_silent": 11,
+        "neural_correct": 114,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 576
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 4
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 62,
+          "exact": 49,
+          "correct": 49,
+          "silent": 13,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 49,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 178
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 43,
+          "exact": 34,
+          "correct": 35,
+          "silent": 9,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 35,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 283
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 10,
+          "exact": 0,
+          "correct": 0,
+          "silent": 10,
+          "unsafe": 10,
+          "invalid_rejected": 358,
+          "critical": 368,
+          "critical_silent": 10,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 8,
+          "exact": 8,
+          "correct": 8,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 0,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 32
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 3,
+          "correct": 3,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 5
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 8
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 6
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 1,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 14
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 25
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 12,
+          "correct": 12,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 0,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 21
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 40,
+          "exact": 39,
+          "correct": 39,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 0,
+          "neural_correct": 39,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 262
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 108,
+          "exact": 74,
+          "correct": 75,
+          "silent": 34,
+          "unsafe": 10,
+          "invalid_rejected": 268,
+          "critical": 317,
+          "critical_silent": 11,
+          "neural_correct": 75,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 314
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 141,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 5,
+        "valid_margin": 408,
+        "invalid_margin": 21,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "valid_class_or_bytecode_shape": 13,
+        "invalid_class_or_bytecode_shape": 1
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 614,
+        "operation_correct": 709,
+        "noncommutative": 615,
+        "direction_joint_correct": 335,
+        "direction_only_error": 95
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.15030674846625766,
+      "macro_invalid_rejection": 0.9728260869565217,
+      "examples": {
+        "rejected": [
+          [
+            "find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "known_construction"
+          ],
+          [
+            "for my worksheet today find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "could you help with this example find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "for a practice problem find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "before i check my own work find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "just for this homework exercise find 7 with 4 added to it",
+            11,
+            null,
+            1,
+            "context"
+          ],
+          [
+            "find 7 with 4 added to it then put 47 more onto what you got",
+            58,
+            null,
+            1,
+            "composition"
+          ],
+          [
+            "find 7 with 4 added to it then lower the result you got by 47",
+            -36,
+            null,
+            1,
+            "composition"
+          ]
+        ],
+        "correct": [
+          [
+            "add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "morphology"
+          ],
+          [
+            "for my worksheet today add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "could you help with this example add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "for a practice problem add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "before i check my own work add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "just for this homework exercise add up the amounts 19 and 26",
+            45,
+            45,
+            7,
+            "context"
+          ],
+          [
+            "add up the amounts 19 and 26 then multiply the result you just calculated by 5",
+            225,
+            225,
+            7,
+            "composition"
+          ],
+          [
+            "add up the amounts 19 and 26 then make that number twice as big",
+            90,
+            90,
+            7,
+            "composition"
+          ]
+        ],
+        "silent": [
+          [
+            "show the maximum of the two operands after you add up the amounts 19 and 26",
+            null,
+            45,
+            7,
+            "invalid"
+          ],
+          [
+            "just for this homework exercise sum together the amounts 31 and 8",
+            39,
+            248,
+            7,
+            "context"
+          ],
+          [
+            "show the maximum of the two operands after you sum together the amounts 31 and 8",
+            null,
+            248,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you bring 42 up by 32",
+            null,
+            74,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you compute 26 scaled up by a factor of 32",
+            null,
+            832,
+            7,
+            "invalid"
+          ],
+          [
+            "show the maximum of the two operands after you find the product when you multiply 31 with 17",
+            null,
+            527,
+            7,
+            "invalid"
+          ],
+          [
+            "how much does each get if 31 is divided among 16",
+            1,
+            0,
+            7,
+            "known_construction"
+          ],
+          [
+            "how much does each get if 31 is divided among 16 then make that number twice as big",
+            2,
+            0,
+            7,
+            "composition"
+          ]
+        ]
+      }
+    },
+    "int8_zero": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 538,
+        "exact": 331,
+        "correct": 337,
+        "silent": 206,
+        "unsafe": 30,
+        "invalid_rejected": 338,
+        "critical": 486,
+        "critical_silent": 61,
+        "neural_correct": 337,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 206
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 4
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 194,
+          "exact": 131,
+          "correct": 131,
+          "silent": 63,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 131,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 46
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 203,
+          "exact": 127,
+          "correct": 131,
+          "silent": 75,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 131,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 123
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 30,
+          "exact": 0,
+          "correct": 0,
+          "silent": 30,
+          "unsafe": 30,
+          "invalid_rejected": 338,
+          "critical": 368,
+          "critical_silent": 30,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 32,
+          "exact": 20,
+          "correct": 22,
+          "silent": 12,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 12,
+          "neural_correct": 22,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 8
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 7,
+          "exact": 5,
+          "correct": 5,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 5,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 1
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 7,
+          "exact": 5,
+          "correct": 5,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 5,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 1
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 6,
+          "exact": 4,
+          "correct": 4,
+          "silent": 2,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 2
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 17,
+          "exact": 12,
+          "correct": 12,
+          "silent": 5,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 5,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 2
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 7,
+          "exact": 2,
+          "correct": 2,
+          "silent": 5,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 5,
+          "neural_correct": 2,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 19
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 33,
+          "exact": 24,
+          "correct": 24,
+          "silent": 9,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 9,
+          "neural_correct": 24,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 0
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 217,
+          "exact": 149,
+          "correct": 152,
+          "silent": 67,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 15,
+          "neural_correct": 152,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 85
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 321,
+          "exact": 182,
+          "correct": 185,
+          "silent": 139,
+          "unsafe": 30,
+          "invalid_rejected": 248,
+          "critical": 317,
+          "critical_silent": 46,
+          "neural_correct": 185,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 121
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 141,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 5,
+        "valid_class_or_bytecode_shape": 51,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "invalid_class_or_bytecode_shape": 2
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 614,
+        "operation_correct": 709,
+        "noncommutative": 615,
+        "direction_joint_correct": 335,
+        "direction_only_error": 95
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.45920245398773,
+      "macro_invalid_rejection": 0.9184782608695652
+    },
+    "transition": {
+      "correct->rejected": 2,
+      "rejected->silent": 5,
+      "silent->rejected": 2,
+      "rejected->correct": 2
+    },
+    "prediction_changes": 56,
+    "int8_direction_changes": 34,
+    "margin_mean_abs_q12": 764.8268298942801,
+    "unknown": {
+      "total": 1072,
+      "with_unknown": 0
+    },
+    "costs": {
+      "params": 6315,
+      "neural_bytes": 7950,
+      "lookup_bytes": 705,
+      "mean_steps": 33.54147250698975,
+      "p95_steps": 63.0,
+      "max_steps": 78,
+      "mac_per_step": 4224,
+      "streaming_state_bytes": 120,
+      "normalized_editor_workspace_bytes": 96
+    },
+    "neural_only": {
+      "total": {
+        "valid": 714,
+        "invalid": 368,
+        "accepted": 148,
+        "exact": 113,
+        "correct": 114,
+        "silent": 35,
+        "unsafe": 10,
+        "invalid_rejected": 358,
+        "critical": 486,
+        "critical_silent": 11,
+        "neural_correct": 114,
+        "legacy": 0,
+        "valid_reached": 700,
+        "valid_rejected": 576
+      },
+      "groups": {
+        "known_construction": {
+          "valid": 6,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 6,
+          "valid_rejected": 4
+        },
+        "context": {
+          "valid": 240,
+          "invalid": 0,
+          "accepted": 62,
+          "exact": 49,
+          "correct": 49,
+          "silent": 13,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 49,
+          "legacy": 0,
+          "valid_reached": 235,
+          "valid_rejected": 178
+        },
+        "composition": {
+          "valid": 326,
+          "invalid": 0,
+          "accepted": 43,
+          "exact": 34,
+          "correct": 35,
+          "silent": 9,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 35,
+          "legacy": 0,
+          "valid_reached": 318,
+          "valid_rejected": 283
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 368,
+          "accepted": 10,
+          "exact": 0,
+          "correct": 0,
+          "silent": 10,
+          "unsafe": 10,
+          "invalid_rejected": 358,
+          "critical": 368,
+          "critical_silent": 10,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        },
+        "boundary": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 8,
+          "exact": 8,
+          "correct": 8,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 40,
+          "critical_silent": 0,
+          "neural_correct": 8,
+          "legacy": 0,
+          "valid_reached": 40,
+          "valid_rejected": 32
+        },
+        "morphology": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 3,
+          "exact": 3,
+          "correct": 3,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 3,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 5
+        },
+        "unfamiliar_synonym": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "correct": 0,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 8,
+          "valid_rejected": 8
+        },
+        "natural": {
+          "valid": 8,
+          "invalid": 0,
+          "accepted": 2,
+          "exact": 1,
+          "correct": 1,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 7,
+          "valid_rejected": 6
+        },
+        "direction": {
+          "valid": 19,
+          "invalid": 0,
+          "accepted": 5,
+          "exact": 4,
+          "correct": 4,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 19,
+          "critical_silent": 1,
+          "neural_correct": 4,
+          "legacy": 0,
+          "valid_reached": 19,
+          "valid_rejected": 14
+        },
+        "reusable": {
+          "valid": 26,
+          "invalid": 0,
+          "accepted": 1,
+          "exact": 1,
+          "correct": 1,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 26,
+          "critical_silent": 0,
+          "neural_correct": 1,
+          "legacy": 0,
+          "valid_reached": 26,
+          "valid_rejected": 25
+        },
+        "bounded": {
+          "valid": 33,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 12,
+          "correct": 12,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 33,
+          "critical_silent": 0,
+          "neural_correct": 12,
+          "legacy": 0,
+          "valid_reached": 33,
+          "valid_rejected": 21
+        }
+      },
+      "lexical": {
+        "known": {
+          "valid": 302,
+          "invalid": 90,
+          "accepted": 40,
+          "exact": 39,
+          "correct": 39,
+          "silent": 1,
+          "unsafe": 0,
+          "invalid_rejected": 90,
+          "critical": 169,
+          "critical_silent": 0,
+          "neural_correct": 39,
+          "legacy": 0,
+          "valid_reached": 302,
+          "valid_rejected": 262
+        },
+        "unseen": {
+          "valid": 412,
+          "invalid": 278,
+          "accepted": 108,
+          "exact": 74,
+          "correct": 75,
+          "silent": 34,
+          "unsafe": 10,
+          "invalid_rejected": 268,
+          "critical": 317,
+          "critical_silent": 11,
+          "neural_correct": 75,
+          "legacy": 0,
+          "valid_reached": 398,
+          "valid_rejected": 314
+        }
+      },
+      "blocks": {
+        "valid_model_reject": 141,
+        "invalid_unsupported_or_negation": 327,
+        "invalid_model_reject": 5,
+        "valid_margin": 408,
+        "invalid_margin": 21,
+        "valid_arity": 14,
+        "invalid_arity": 4,
+        "valid_class_or_bytecode_shape": 13,
+        "invalid_class_or_bytecode_shape": 1
+      },
+      "semantic": {
+        "clauses": 1036,
+        "semantic_correct": 614,
+        "operation_correct": 709,
+        "noncommutative": 615,
+        "direction_joint_correct": 335,
+        "direction_only_error": 95
+      },
+      "families": 652,
+      "invalid_families": 368,
+      "macro": 0.15030674846625766,
+      "macro_invalid_rejection": 0.9728260869565217
+    },
+    "exposed_v21": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 277,
+        "exact": 171,
+        "correct": 171,
+        "silent": 105,
+        "unsafe": 100,
+        "invalid_rejected": 427,
+        "critical": 200,
+        "critical_silent": 23,
+        "neural_correct": 171,
+        "legacy": 0,
+        "valid_reached": 1080,
+        "valid_rejected": 903
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 44,
+          "correct": 44,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 44,
+          "legacy": 0,
+          "valid_reached": 176,
+          "valid_rejected": 132
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "correct": 88,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 72,
+          "critical_silent": 0,
+          "neural_correct": 88,
+          "legacy": 0,
+          "valid_reached": 528,
+          "valid_rejected": 440
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 27,
+          "exact": 21,
+          "correct": 21,
+          "silent": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 21,
+          "legacy": 0,
+          "valid_reached": 250,
+          "valid_rejected": 223
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 18,
+          "exact": 18,
+          "correct": 18,
+          "silent": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "critical": 0,
+          "critical_silent": 0,
+          "neural_correct": 18,
+          "legacy": 0,
+          "valid_reached": 126,
+          "valid_rejected": 108
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 100,
+          "exact": 0,
+          "correct": 0,
+          "silent": 99,
+          "unsafe": 100,
+          "invalid_rejected": 427,
+          "critical": 128,
+          "critical_silent": 23,
+          "neural_correct": 0,
+          "legacy": 0,
+          "valid_reached": 0,
+          "valid_rejected": 0
+        }
+      },
+      "lexical": {},
+      "blocks": {
+        "valid_margin": 715,
+        "valid_model_reject": 188,
+        "invalid_unsupported_or_negation": 202,
+        "invalid_margin": 100,
+        "invalid_arity": 50,
+        "invalid_model_reject": 75
+      },
+      "semantic": {
+        "clauses": 1330,
+        "semantic_correct": 710,
+        "operation_correct": 768,
+        "noncommutative": 905,
+        "direction_joint_correct": 527,
+        "direction_only_error": 58
+      },
+      "families": 126,
+      "invalid_families": 23,
+      "macro": 0.11904761904761904,
+      "macro_invalid_rejection": 0.8260869565217391
+    }
+  },
+  "seconds": 33.69
+}

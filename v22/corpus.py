@@ -13,7 +13,8 @@ def prior_audit():
     base=HERE.parent/"v21"
     data=[json.loads(x) for x in (base/"training-forms.jsonl").read_text().splitlines()]
     from manifest import load
-    final=[r for r in load() if r["split"]=="final" and r["labels"]]
+    exposed=[r for r in load() if r["split"]=="final"]
+    final=[r for r in exposed if r["labels"]]
     counts={}
     reasons={}
     for size in (128,192,256,384,512,906):
@@ -32,13 +33,13 @@ def prior_audit():
     model.load_state_dict(cp["state"])
     fixed=Fixed(model)
     lib=baseline()
-    plan=logit_plan(final,lambda texts:fixed.infer(texts,cp["vocab"]),cp["vocab"],lib)
+    plan=logit_plan(exposed,lambda texts:fixed.infer(texts,cp["vocab"]),cp["vocab"],lib)
     # V2.1 evaluator itself accepts scalar thresholds. Its per-class
     # argmax margins can be shifted so the original zero comparison applies.
     routing,guesses,margins,blocked=plan
     from benchmark import CLASSES
     thresholds=[selection["margin"][CLASSES[i]] for i in guesses]
-    replay=evaluate(final,(routing,guesses,margins-thresholds,blocked),lib)["total"]
+    replay=evaluate(exposed,(routing,guesses,margins-thresholds,blocked),lib)["total"]
     return dict(total=len(final),counts=counts,reasons=reasons,replayed_v21=replay,
                 inherited_classes=Counter(r[1] for r in data),
                 inherited_sources=Counter(r[2] for r in data),

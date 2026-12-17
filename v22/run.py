@@ -268,8 +268,8 @@ def main():
     final=[r for r in records if r["split"]=="final"]
     unigrams={w for t,_,_ in data for w in t.split()}
     results=dict(chosen=chosen,device=torch.cuda.get_device_name() if torch.cuda.is_available() else "CPU")
-    empty=lambda t:np.zeros((len(t),12))
-    results["v1"]=Evaluation(final,lib,empty).score(known=unigrams)
+    from benchmark import report
+    results["v1"]=report(final,lambda row:run(lib,row["text"],row["bindings"]))
     # Explicit old-system comparison on the same new final manifest.
     from diagnose import load_v2
     results["v2"]=load_v2()(final,lib)
@@ -284,7 +284,6 @@ def main():
     # V2.1's calibration uses class-specific thresholds. Run its actual bytecode path.
     from train import lower as old_lower
     old_plan,old_preds,old_margins,old_blocks=logit_plan(final,lambda t:old_fx.infer(t,cp["vocab"]),cp["vocab"],lib)
-    from benchmark import report
     predicted=[]
     for r,(legacy,prepared,offset) in zip(final,old_plan):
         result=legacy or (None,1,None)
