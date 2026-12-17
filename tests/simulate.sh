@@ -12,5 +12,5 @@ export LD_LIBRARY_PATH="$lib:${LD_LIBRARY_PATH:-}"
 ulimit -c 0
 release_dir=${RELEASE_DIR:-release}
 tools-local/neuro-sim "$release_dir/diagnostic.elf" diagnostic
-tools-local/neuro-sim "$release_dir/final.elf" final
+tools-local/neuro-sim "$release_dir/final.elf" "${SIM_FINAL_MODE:-final}"
 tools-local/neuro-sim tools-local/target.elf cases

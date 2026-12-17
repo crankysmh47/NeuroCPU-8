@@ -1,5 +1,6 @@
 /* Drives the actual firmware through the simulated keypad pins. */
 #include <assert.h>
+#include <stdbool.h>
 #include <stdio.h>
 #include <string.h>
 #include "sim_avr.h"
@@ -177,7 +178,7 @@ int main(int argc, char **argv)
         advance(500);
         avr_ioctl(avr,AVR_IOCTL_IOPORT_GETSTATE('B'),&b);
         assert((a.port ^ b.port) & 32);
-    } else if (!strcmp(argv[2],"final")) {
+    } else if (!strcmp(argv[2],"final") || language) {
         for (const char *p = "23B3*12222*2663*5555"; *p; ++p) press(*p);
         expect("add 12 and 5","");
         measure("RESULT","17");
@@ -203,6 +204,28 @@ int main(int argc, char **argv)
         measure("RESULT","8");
         enter(long_line); expect("RESULT","8");
         assert(strstr(serial,"ERROR 04\n"));
+        if (language) {
+            const char *const commands[]={
+                "increase 12 by 5","remove 5 from 12","find the product of 7 and 8",
+                "divide 3 into 12","double 12","triple 12","halve 12",
+                "increase 12 by 5 then triple the result",
+                "take 3 away from 10 then multiply the answer by 4"
+            };
+            const char *const answers[]={"17","7","56","4","24","36","6","51","28"};
+            for (unsigned i=0;i<sizeof commands/sizeof commands[0];i++) {
+                measure("RESULT",answers[i]);
+                enter(commands[i]);
+                expect("RESULT",answers[i]);
+            }
+            measure("ENTER A","");
+            enter("make a program that finds the sum of two numbers");expect("ENTER A","");
+            enter("7");expect("ENTER B","");
+            enter("5");expect("RESULT","12");
+            enter("find the maximum after adding 1 and 2");expect("ERROR","SYNTAX ERROR");
+            press('D');advance(200);expect("ENTER A","");
+            enter("2");expect("ENTER B","");
+            enter("9");expect("RESULT","11");
+        }
         four_bit = low = last = 0;
         avr_reset(avr);
         advance(200);

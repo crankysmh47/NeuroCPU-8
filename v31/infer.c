@@ -1,5 +1,29 @@
 #include "model.h"
 #include "weights.h"
+#include <stdbool.h>
+#if defined(DIAGNOSTIC) || defined(V31_TRACE)
+#include "trace.h"
+static bool check_ok, check_on;
+static uint16_t check_index;
+#ifdef __AVR__
+#define READ32(p) pgm_read_dword(p)
+#else
+#define READ32(p) (*(p))
+#endif
+static void observed(int32_t n)
+{
+    if (!check_on) return;
+    if (check_index >= sizeof trace_expected/sizeof trace_expected[0] ||
+            (uint32_t)n != (uint32_t)READ32(trace_expected+check_index))
+        check_ok=false;
+    check_index++;
+}
+#define OBS(n) observed(n)
+#define ARR(a,n) do { for (uint8_t oi=0;oi<(n);oi++) OBS((a)[oi]); } while (0)
+#else
+#define OBS(n) ((void)0)
+#define ARR(a,n) ((void)0)
+#endif
 
 #ifdef __AVR__
 #define READ(p) pgm_read_byte(p)
@@ -42,16 +66,21 @@ static void norm(int8_t x[DIM], const int8_t gains[DIM])
     uint16_t den = root((sum/DIM+1)*256);
     for (uint8_t i=0;i<DIM;i++)
         x[i]=sat(nearest((int32_t)nearest((int32_t)x[i]*512,den)*(int8_t)READ(gains+i),32));
+    ARR(x,DIM);
 }
 
 static void embed(int8_t x[DIM],uint8_t token,uint8_t pos)
 {
     for (uint8_t i=0;i<DIM;i++)
         x[i]=sat((int8_t)READ(&w_emb[token][i])+(int8_t)READ(&w_pos[pos][i]));
+    ARR(x,DIM);
 }
 
 static void project(int8_t *out,const int8_t *x,const int8_t *w,uint8_t in,uint8_t rows)
 {
+    int8_t *start=out;
+    uint8_t count=rows;
+    (void)start;(void)count;
     while (rows--) {
         *out++=sat(nearest(dot(x,w,in),32));
         w+=in;
@@ -60,6 +89,7 @@ static void project(int8_t *out,const int8_t *x,const int8_t *w,uint8_t in,uint8
 
 int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
 {
+    ARR(ids,n);
     int8_t x[DIM], q[DIM], ctx[DIM], row[HEAD];
     embed(x,ids[0],0);
     norm(x,w_g1);
@@ -81,6 +111,7 @@ int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
         for (uint8_t i=0;i<n;i++) {
             uint32_t distance=(uint32_t)(max-logits[i]+ATT_SCALE/2)/ATT_SCALE;
             uint8_t w=READ(w_exp+(distance<128 ? distance : 128));
+            OBS(w);
             embed(x,ids[i],i);
             norm(x,w_g1);
             project(row,x,w_v[offset],DIM,HEAD);
@@ -89,6 +120,7 @@ int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
             trace+=(uint16_t)w*(i+1+head*24);
         }
         for (uint8_t j=0;j<HEAD;j++) ctx[offset+j]=sat(nearest(sums[j],weights));
+        ARR(ctx+offset,HEAD);
     }
     project(q,ctx,w_o[0],DIM,DIM);
     embed(x,ids[0],0);
@@ -102,7 +134,9 @@ int32_t infer_ids(const uint8_t *ids,uint8_t n,int32_t raw[12])
         ctx[i]=sat(ctx[i]+q[i]);
         trace+=(int16_t)(i+1)*ctx[i];
     }
+    ARR(ctx,DIM);
     for (uint8_t i=0;i<12;i++) raw[i]=dot(ctx,w_out[i],DIM);
+    ARR(raw,12);
     return trace;
 }
 
@@ -134,3 +168,15 @@ void infer(const uint8_t tokens[4],int32_t scores[CLASSES])
 {
     (void)infer_trace(tokens,scores);
 }
+#if defined(DIAGNOSTIC) || defined(V31_TRACE)
+bool v31_check_trace(void)
+{
+    uint8_t ids[sizeof trace_ids];
+    int32_t raw[12];
+    for (uint8_t i=0;i<sizeof ids;i++) ids[i]=READ(trace_ids+i);
+    check_index=0; check_ok=true; check_on=true;
+    infer_ids(ids,sizeof ids,raw);
+    check_on=false;
+    return check_ok && check_index==sizeof trace_expected/sizeof trace_expected[0];
+}
+#endif

@@ -10,13 +10,17 @@ root = Path(__file__).resolve().parents[1]
 lib = root / "host" / "neuro.dll"
 language = os.environ.get("NEURO_V31") == "1"
 transformer = language or os.environ.get("NEURO_V3") == "1"
-variant = (["-DNEURO_V3", "-DNEURO_V31", "v31/infer.c", "v31/expanded.c"] if language else
+variant = (["-DNEURO_V3", "-DNEURO_V31", "-DV31_TRACE", "v31/infer.c", "v31/expanded.c"] if language else
            ["-DNEURO_V3", "v3/infer.c"] if transformer else [])
 subprocess.run(["gcc", "-std=c11", "-Wall", "-Wextra", "-Werror", "-O2", "-shared",
                 "-Icore", "-Igenerated", "generated/model.c", "core/compiler.c",
                 "core/bytecode.c", "core/ui.c", "reference/runtime.c", "host/shim.c",
                 *variant, "-o", str(lib)], cwd=root, check=True)
 cpu = c.CDLL(str(lib))
+if language:
+    cpu.v31_check_trace.restype = c.c_bool
+    assert cpu.v31_check_trace()
+    print("Exact V3.1 intermediate tensor witness passed")
 u8, u32, i16 = c.c_uint8, c.c_uint32, c.c_int16
 
 class Program(c.Structure):
