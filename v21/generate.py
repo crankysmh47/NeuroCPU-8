@@ -41,6 +41,15 @@ For division use integer calculator division; for remainder explicitly request r
 Avoid ambiguous difference between, multiple operations, filler-only variants and spelling variants.
 Only lowercase letters and spaces. Max 72 characters. No numbering or punctuation.
 One clause per line. Output just the clauses."""
+    if index>=120:
+        reverse_examples={
+            "RSUB":"take p away from q; p less than q; with p removed what remains of q",
+            "RDIV":"use p as the divisor for q; how many groups of p fit into q; divide p into q",
+            "RMOD":"with groups of size p what is left from q; using p as modulus find the remainder of q",
+            "REJECT":"add p or q; subtract p from q and also divide them; do not add p and q"}
+        prompt+=f"\nExamples of the required operand order: {reverse_examples[label]}. " \
+                "Every line must begin with words involving p or mention p before q. " \
+                "Keep the operand roles identical to the examples. Do not write expressions using symbols."
     raw,usage,seconds=request(prompt,10000+index)
     candidates=[]
     for line in raw.splitlines():
@@ -90,7 +99,9 @@ def main():
     old=[json.loads(x) for x in file.read_text().splitlines()] if file.exists() else []
     done={x["index"] for x in old}
     accepted={(x["label"],s) for x in old for s in x["verified"]}
-    tasks=[(i,list(OPERATIONS)[i%len(OPERATIONS)]) for i in range(args.batches) if i not in done]
+    targeted=("RSUB","RDIV","RMOD","REJECT")
+    tasks=[(i,list(OPERATIONS)[i%len(OPERATIONS)] if i<120 else targeted[i%len(targeted)])
+           for i in range(args.batches) if i not in done]
     start=time.monotonic()
     initial=len(accepted)
     with ThreadPoolExecutor(args.workers) as executor,file.open("a",encoding="ascii",buffering=1) as output:
@@ -109,4 +120,3 @@ def main():
 
 if __name__=="__main__":
     main()
-
