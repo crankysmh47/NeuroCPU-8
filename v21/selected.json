@@ -1,0 +1,17 @@
+{
+  "model": "15471-256-12-32-336",
+  "margin": {
+    "ADD": 12288,
+    "SUB": 0,
+    "RSUB": 0,
+    "MUL": 0,
+    "DIV": 0,
+    "RDIV": 0,
+    "MOD": 0,
+    "RMOD": 0,
+    "DOUBLE": 0,
+    "TRIPLE": 0,
+    "HALF": 0,
+    "REJECT": 12288
+  }
+}

@@ -1,0 +1,2950 @@
+{
+  "selected": "15471-256-12-32-336",
+  "margin_q12": {
+    "ADD": 12288,
+    "SUB": 0,
+    "RSUB": 0,
+    "MUL": 0,
+    "DIV": 0,
+    "RDIV": 0,
+    "MOD": 0,
+    "RMOD": 0,
+    "DOUBLE": 0,
+    "TRIPLE": 0,
+    "HALF": 0,
+    "REJECT": 12288
+  },
+  "neural_bytes": 9522,
+  "vocab_string_bytes": 1625,
+  "seconds": 27.25,
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "final": {
+    "v1": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 0,
+        "exact": 0,
+        "execution": 0,
+        "unsafe": 0,
+        "invalid_rejected": 527,
+        "valid_rejected": 1080,
+        "silent": 0,
+        "critical_silent": 0,
+        "critical": 200,
+        "neural_exact": 0,
+        "neural_execution": 0,
+        "legacy": 0
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 176,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 528,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 72,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 250,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 126,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 527,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 128,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 886,
+        "invalid_denied": 177,
+        "invalid_unknown": 225,
+        "invalid_arity": 50
+      },
+      "semantic_correct": {},
+      "semantic_total": {
+        "RSUB": 70,
+        "MUL": 56,
+        "SUB": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18,
+        "RMOD": 18
+      }
+    },
+    "float_zero": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 247,
+        "exact": 122,
+        "execution": 122,
+        "unsafe": 75,
+        "invalid_rejected": 452,
+        "valid_rejected": 908,
+        "silent": 125,
+        "critical_silent": 18,
+        "critical": 200,
+        "neural_exact": 122,
+        "neural_execution": 122,
+        "legacy": 0
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 132,
+          "silent": 44,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 44,
+          "execution": 44,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 484,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 72,
+          "neural_exact": 44,
+          "neural_execution": 44,
+          "legacy": 0
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 6,
+          "execution": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 238,
+          "silent": 6,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 6,
+          "neural_execution": 6,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 54,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 72,
+          "neural_execution": 72,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 75,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 75,
+          "invalid_rejected": 452,
+          "valid_rejected": 0,
+          "silent": 75,
+          "critical_silent": 18,
+          "critical": 128,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 886,
+        "invalid_denied": 177,
+        "invalid_unknown": 225,
+        "invalid_arity": 50
+      },
+      "semantic_correct": {
+        "RSUB": 70,
+        "MUL": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18
+      },
+      "semantic_total": {
+        "RSUB": 70,
+        "MUL": 56,
+        "SUB": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18,
+        "RMOD": 18
+      }
+    },
+    "int8_zero": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 265,
+        "exact": 122,
+        "execution": 122,
+        "unsafe": 75,
+        "invalid_rejected": 452,
+        "valid_rejected": 890,
+        "silent": 143,
+        "critical_silent": 18,
+        "critical": 200,
+        "neural_exact": 122,
+        "neural_execution": 122,
+        "legacy": 0
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 132,
+          "silent": 44,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 44,
+          "execution": 44,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 484,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 72,
+          "neural_exact": 44,
+          "neural_execution": 44,
+          "legacy": 0
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 6,
+          "execution": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 238,
+          "silent": 6,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 6,
+          "neural_execution": 6,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 90,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 36,
+          "silent": 18,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 72,
+          "neural_execution": 72,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 75,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 75,
+          "invalid_rejected": 452,
+          "valid_rejected": 0,
+          "silent": 75,
+          "critical_silent": 18,
+          "critical": 128,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 886,
+        "invalid_denied": 177,
+        "invalid_unknown": 225,
+        "invalid_arity": 50
+      },
+      "semantic_correct": {
+        "RSUB": 70,
+        "MUL": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18
+      },
+      "semantic_total": {
+        "RSUB": 70,
+        "MUL": 56,
+        "SUB": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18,
+        "RMOD": 18
+      }
+    },
+    "int8_calibrated": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 247,
+        "exact": 104,
+        "execution": 104,
+        "unsafe": 75,
+        "invalid_rejected": 452,
+        "valid_rejected": 908,
+        "silent": 143,
+        "critical_silent": 18,
+        "critical": 200,
+        "neural_exact": 104,
+        "neural_execution": 104,
+        "legacy": 0
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 132,
+          "silent": 44,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 44,
+          "execution": 44,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 484,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 72,
+          "neural_exact": 44,
+          "neural_execution": 44,
+          "legacy": 0
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 6,
+          "execution": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 238,
+          "silent": 6,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 6,
+          "neural_execution": 6,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 54,
+          "execution": 54,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 54,
+          "silent": 18,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 54,
+          "neural_execution": 54,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 75,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 75,
+          "invalid_rejected": 452,
+          "valid_rejected": 0,
+          "silent": 75,
+          "critical_silent": 18,
+          "critical": 128,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 886,
+        "invalid_denied": 177,
+        "invalid_unknown": 225,
+        "invalid_arity": 50
+      },
+      "semantic_correct": {
+        "RSUB": 70,
+        "MUL": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18
+      },
+      "semantic_total": {
+        "RSUB": 70,
+        "MUL": 56,
+        "SUB": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18,
+        "RMOD": 18
+      }
+    },
+    "int8_neural_only": {
+      "total": {
+        "valid": 1080,
+        "invalid": 527,
+        "accepted": 247,
+        "exact": 104,
+        "execution": 104,
+        "unsafe": 75,
+        "invalid_rejected": 452,
+        "valid_rejected": 908,
+        "silent": 143,
+        "critical_silent": 18,
+        "critical": 200,
+        "neural_exact": 104,
+        "neural_execution": 104,
+        "legacy": 0
+      },
+      "groups": {
+        "binary": {
+          "valid": 176,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 132,
+          "silent": 44,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 528,
+          "invalid": 0,
+          "accepted": 44,
+          "exact": 44,
+          "execution": 44,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 484,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 72,
+          "neural_exact": 44,
+          "neural_execution": 44,
+          "legacy": 0
+        },
+        "composition": {
+          "valid": 250,
+          "invalid": 0,
+          "accepted": 12,
+          "exact": 6,
+          "execution": 6,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 238,
+          "silent": 6,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 6,
+          "neural_execution": 6,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 126,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 54,
+          "execution": 54,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 54,
+          "silent": 18,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 54,
+          "neural_execution": 54,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 527,
+          "accepted": 75,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 75,
+          "invalid_rejected": 452,
+          "valid_rejected": 0,
+          "silent": 75,
+          "critical_silent": 18,
+          "critical": 128,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 886,
+        "invalid_denied": 177,
+        "invalid_unknown": 225,
+        "invalid_arity": 50
+      },
+      "semantic_correct": {
+        "RSUB": 70,
+        "MUL": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18
+      },
+      "semantic_total": {
+        "RSUB": 70,
+        "MUL": 56,
+        "SUB": 4,
+        "TRIPLE": 4,
+        "ADD": 22,
+        "DIV": 18,
+        "MOD": 18,
+        "RMOD": 18
+      }
+    },
+    "v2_reference": {
+      "0": {
+        "groups": {
+          "binary": {
+            "total": 176,
+            "valid": 176,
+            "rejected": 176,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 528,
+            "valid": 528,
+            "rejected": 528,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "composition": {
+            "total": 250,
+            "valid": 250,
+            "rejected": 250,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "reusable": {
+            "total": 126,
+            "valid": 126,
+            "rejected": 126,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 527,
+            "valid": 0,
+            "rejected": 502,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 25,
+            "wrong_result": 25,
+            "unsafe_accept": 25
+          }
+        },
+        "examples": [
+          {
+            "text": "sum these quantities -62 together with 81",
+            "expected": 19,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 25 together with -43",
+            "expected": -18,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -49 together with -81",
+            "expected": -130,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 36 together with -91",
+            "expected": -55,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 8 together with -80",
+            "expected": -72,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -62 together with -22",
+            "expected": -84,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -59 together with 27",
+            "expected": -32,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 16 together with -24",
+            "expected": -8,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 87 together with 34",
+            "expected": 121,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -90 together with -14",
+            "expected": -104,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 19 together with -69",
+            "expected": -50,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with 14",
+            "expected": 96,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 4 together with -79",
+            "expected": -75,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -63 together with -8",
+            "expected": -71,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -69 together with -81",
+            "expected": -150,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 83 together with 46",
+            "expected": 129,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 81 together with 30",
+            "expected": 111,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -17 together with -8",
+            "expected": -25,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 37 together with -16",
+            "expected": 21,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 23 together with 46",
+            "expected": 69,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 87 together with -6",
+            "expected": 81,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -68 together with -57",
+            "expected": -125,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -3 together with -81",
+            "expected": -84,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 28 together with 11",
+            "expected": 39,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 72 together with -34",
+            "expected": 38,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with -65",
+            "expected": 17,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -66 together with 75",
+            "expected": 9,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with 86",
+            "expected": 168,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 35 together with 44",
+            "expected": 79,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -53 together with -33",
+            "expected": -86,
+            "status": 1,
+            "output": null
+          }
+        ]
+      },
+      "16384": {
+        "groups": {
+          "binary": {
+            "total": 176,
+            "valid": 176,
+            "rejected": 176,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 528,
+            "valid": 528,
+            "rejected": 528,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "composition": {
+            "total": 250,
+            "valid": 250,
+            "rejected": 250,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "reusable": {
+            "total": 126,
+            "valid": 126,
+            "rejected": 126,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 527,
+            "valid": 0,
+            "rejected": 527,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          }
+        },
+        "examples": [
+          {
+            "text": "sum these quantities -62 together with 81",
+            "expected": 19,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 25 together with -43",
+            "expected": -18,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -49 together with -81",
+            "expected": -130,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 36 together with -91",
+            "expected": -55,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 8 together with -80",
+            "expected": -72,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -62 together with -22",
+            "expected": -84,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -59 together with 27",
+            "expected": -32,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 16 together with -24",
+            "expected": -8,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 87 together with 34",
+            "expected": 121,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -90 together with -14",
+            "expected": -104,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 19 together with -69",
+            "expected": -50,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with 14",
+            "expected": 96,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 4 together with -79",
+            "expected": -75,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -63 together with -8",
+            "expected": -71,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -69 together with -81",
+            "expected": -150,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 83 together with 46",
+            "expected": 129,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 81 together with 30",
+            "expected": 111,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -17 together with -8",
+            "expected": -25,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 37 together with -16",
+            "expected": 21,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 23 together with 46",
+            "expected": 69,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 87 together with -6",
+            "expected": 81,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -68 together with -57",
+            "expected": -125,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -3 together with -81",
+            "expected": -84,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 28 together with 11",
+            "expected": 39,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 72 together with -34",
+            "expected": 38,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with -65",
+            "expected": 17,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -66 together with 75",
+            "expected": 9,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 82 together with 86",
+            "expected": 168,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities 35 together with 44",
+            "expected": 79,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "sum these quantities -53 together with -33",
+            "expected": -86,
+            "status": 1,
+            "output": null
+          }
+        ]
+      }
+    },
+    "raw_semantics": {
+      "clauses": 1330,
+      "float_correct": 562,
+      "int8_correct": 562,
+      "disagreements": 18,
+      "wrong_direction": 135,
+      "segments_skipped": 0
+    }
+  },
+  "v2_regression": {
+    "v1": {
+      "total": {
+        "valid": 524,
+        "invalid": 320,
+        "accepted": 160,
+        "exact": 160,
+        "execution": 160,
+        "unsafe": 0,
+        "invalid_rejected": 320,
+        "valid_rejected": 364,
+        "silent": 0,
+        "critical_silent": 0,
+        "critical": 0,
+        "neural_exact": 0,
+        "neural_execution": 0,
+        "legacy": 160
+      },
+      "groups": {
+        "legacy": {
+          "valid": 36,
+          "invalid": 0,
+          "accepted": 36,
+          "exact": 36,
+          "execution": 36,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 36
+        },
+        "new_values": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 72
+        },
+        "context": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 72,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "wording": {
+          "valid": 88,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 88,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 110,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 110,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 168,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 168,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "negated": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "unsupported": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "oov": {
+          "valid": 0,
+          "invalid": 40,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 40,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "combinations": {
+          "valid": 64,
+          "invalid": 0,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 64,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 10,
+          "exact": 10,
+          "execution": 10,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 30,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 10
+        },
+        "arithmetic": {
+          "valid": 42,
+          "invalid": 0,
+          "accepted": 42,
+          "exact": 42,
+          "execution": 42,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 42
+        }
+      },
+      "blocks": {
+        "v1_path": 160,
+        "valid_unknown": 34,
+        "invalid_arity": 88,
+        "invalid_adjacent": 24,
+        "invalid_denied": 88,
+        "invalid_unknown": 72
+      },
+      "semantic_correct": {},
+      "semantic_total": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      }
+    },
+    "float_zero": {
+      "total": {
+        "valid": 524,
+        "invalid": 320,
+        "accepted": 514,
+        "exact": 490,
+        "execution": 490,
+        "unsafe": 24,
+        "invalid_rejected": 296,
+        "valid_rejected": 34,
+        "silent": 24,
+        "critical_silent": 0,
+        "critical": 0,
+        "neural_exact": 330,
+        "neural_execution": 330,
+        "legacy": 160
+      },
+      "groups": {
+        "legacy": {
+          "valid": 36,
+          "invalid": 0,
+          "accepted": 36,
+          "exact": 36,
+          "execution": 36,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 36
+        },
+        "new_values": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 72
+        },
+        "context": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 64,
+          "exact": 64,
+          "execution": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 8,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 64,
+          "neural_execution": 64,
+          "legacy": 0
+        },
+        "wording": {
+          "valid": 88,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 110,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 22,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 168,
+          "accepted": 24,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 24,
+          "invalid_rejected": 144,
+          "valid_rejected": 0,
+          "silent": 24,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "negated": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "unsupported": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "oov": {
+          "valid": 0,
+          "invalid": 40,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 40,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "combinations": {
+          "valid": 64,
+          "invalid": 0,
+          "accepted": 60,
+          "exact": 60,
+          "execution": 60,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 4,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 60,
+          "neural_execution": 60,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 40,
+          "exact": 40,
+          "execution": 40,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 30,
+          "neural_execution": 30,
+          "legacy": 10
+        },
+        "arithmetic": {
+          "valid": 42,
+          "invalid": 0,
+          "accepted": 42,
+          "exact": 42,
+          "execution": 42,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 42
+        }
+      },
+      "blocks": {
+        "v1_path": 160,
+        "valid_unknown": 34,
+        "invalid_arity": 88,
+        "invalid_adjacent": 24,
+        "invalid_denied": 88,
+        "invalid_unknown": 72
+      },
+      "semantic_correct": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      },
+      "semantic_total": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      }
+    },
+    "int8_zero": {
+      "total": {
+        "valid": 524,
+        "invalid": 320,
+        "accepted": 514,
+        "exact": 490,
+        "execution": 490,
+        "unsafe": 24,
+        "invalid_rejected": 296,
+        "valid_rejected": 34,
+        "silent": 24,
+        "critical_silent": 0,
+        "critical": 0,
+        "neural_exact": 330,
+        "neural_execution": 330,
+        "legacy": 160
+      },
+      "groups": {
+        "legacy": {
+          "valid": 36,
+          "invalid": 0,
+          "accepted": 36,
+          "exact": 36,
+          "execution": 36,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 36
+        },
+        "new_values": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 72
+        },
+        "context": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 64,
+          "exact": 64,
+          "execution": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 8,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 64,
+          "neural_execution": 64,
+          "legacy": 0
+        },
+        "wording": {
+          "valid": 88,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 110,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 22,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 168,
+          "accepted": 24,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 24,
+          "invalid_rejected": 144,
+          "valid_rejected": 0,
+          "silent": 24,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "negated": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "unsupported": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "oov": {
+          "valid": 0,
+          "invalid": 40,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 40,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "combinations": {
+          "valid": 64,
+          "invalid": 0,
+          "accepted": 60,
+          "exact": 60,
+          "execution": 60,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 4,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 60,
+          "neural_execution": 60,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 40,
+          "exact": 40,
+          "execution": 40,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 30,
+          "neural_execution": 30,
+          "legacy": 10
+        },
+        "arithmetic": {
+          "valid": 42,
+          "invalid": 0,
+          "accepted": 42,
+          "exact": 42,
+          "execution": 42,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 42
+        }
+      },
+      "blocks": {
+        "v1_path": 160,
+        "valid_unknown": 34,
+        "invalid_arity": 88,
+        "invalid_adjacent": 24,
+        "invalid_denied": 88,
+        "invalid_unknown": 72
+      },
+      "semantic_correct": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      },
+      "semantic_total": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      }
+    },
+    "int8_calibrated": {
+      "total": {
+        "valid": 524,
+        "invalid": 320,
+        "accepted": 488,
+        "exact": 480,
+        "execution": 480,
+        "unsafe": 8,
+        "invalid_rejected": 312,
+        "valid_rejected": 44,
+        "silent": 8,
+        "critical_silent": 0,
+        "critical": 0,
+        "neural_exact": 320,
+        "neural_execution": 320,
+        "legacy": 160
+      },
+      "groups": {
+        "legacy": {
+          "valid": 36,
+          "invalid": 0,
+          "accepted": 36,
+          "exact": 36,
+          "execution": 36,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 36
+        },
+        "new_values": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 72,
+          "exact": 72,
+          "execution": 72,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 72
+        },
+        "context": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 64,
+          "exact": 64,
+          "execution": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 8,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 64,
+          "neural_execution": 64,
+          "legacy": 0
+        },
+        "wording": {
+          "valid": 88,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 110,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 22,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 168,
+          "accepted": 8,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 8,
+          "invalid_rejected": 160,
+          "valid_rejected": 0,
+          "silent": 8,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "negated": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "unsupported": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "oov": {
+          "valid": 0,
+          "invalid": 40,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 40,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "combinations": {
+          "valid": 64,
+          "invalid": 0,
+          "accepted": 60,
+          "exact": 60,
+          "execution": 60,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 4,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 60,
+          "neural_execution": 60,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 30,
+          "exact": 30,
+          "execution": 30,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 10,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 20,
+          "neural_execution": 20,
+          "legacy": 10
+        },
+        "arithmetic": {
+          "valid": 42,
+          "invalid": 0,
+          "accepted": 42,
+          "exact": 42,
+          "execution": 42,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 42
+        }
+      },
+      "blocks": {
+        "v1_path": 160,
+        "valid_unknown": 34,
+        "invalid_arity": 88,
+        "invalid_adjacent": 24,
+        "invalid_denied": 88,
+        "invalid_unknown": 72
+      },
+      "semantic_correct": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      },
+      "semantic_total": {
+        "ADD": 121,
+        "SUB": 58,
+        "RSUB": 38,
+        "MUL": 78,
+        "DIV": 63,
+        "MOD": 35,
+        "RMOD": 15,
+        "DOUBLE": 21,
+        "TRIPLE": 24,
+        "HALF": 23
+      }
+    },
+    "int8_neural_only": {
+      "total": {
+        "valid": 524,
+        "invalid": 320,
+        "accepted": 469,
+        "exact": 461,
+        "execution": 461,
+        "unsafe": 8,
+        "invalid_rejected": 312,
+        "valid_rejected": 63,
+        "silent": 8,
+        "critical_silent": 0,
+        "critical": 0,
+        "neural_exact": 461,
+        "neural_execution": 461,
+        "legacy": 0
+      },
+      "groups": {
+        "legacy": {
+          "valid": 36,
+          "invalid": 0,
+          "accepted": 32,
+          "exact": 32,
+          "execution": 32,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 4,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 32,
+          "neural_execution": 32,
+          "legacy": 0
+        },
+        "new_values": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 64,
+          "exact": 64,
+          "execution": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 8,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 64,
+          "neural_execution": 64,
+          "legacy": 0
+        },
+        "context": {
+          "valid": 72,
+          "invalid": 0,
+          "accepted": 64,
+          "exact": 64,
+          "execution": 64,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 8,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 64,
+          "neural_execution": 64,
+          "legacy": 0
+        },
+        "wording": {
+          "valid": 88,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "direction": {
+          "valid": 110,
+          "invalid": 0,
+          "accepted": 88,
+          "exact": 88,
+          "execution": 88,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 22,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 88,
+          "neural_execution": 88,
+          "legacy": 0
+        },
+        "invalid": {
+          "valid": 0,
+          "invalid": 168,
+          "accepted": 8,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 8,
+          "invalid_rejected": 160,
+          "valid_rejected": 0,
+          "silent": 8,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "negated": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "unsupported": {
+          "valid": 0,
+          "invalid": 56,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 56,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "oov": {
+          "valid": 0,
+          "invalid": 40,
+          "accepted": 0,
+          "exact": 0,
+          "execution": 0,
+          "unsafe": 0,
+          "invalid_rejected": 40,
+          "valid_rejected": 0,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 0,
+          "neural_execution": 0,
+          "legacy": 0
+        },
+        "combinations": {
+          "valid": 64,
+          "invalid": 0,
+          "accepted": 60,
+          "exact": 60,
+          "execution": 60,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 4,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 60,
+          "neural_execution": 60,
+          "legacy": 0
+        },
+        "reusable": {
+          "valid": 40,
+          "invalid": 0,
+          "accepted": 30,
+          "exact": 30,
+          "execution": 30,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 10,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 30,
+          "neural_execution": 30,
+          "legacy": 0
+        },
+        "arithmetic": {
+          "valid": 42,
+          "invalid": 0,
+          "accepted": 35,
+          "exact": 35,
+          "execution": 35,
+          "unsafe": 0,
+          "invalid_rejected": 0,
+          "valid_rejected": 7,
+          "silent": 0,
+          "critical_silent": 0,
+          "critical": 0,
+          "neural_exact": 35,
+          "neural_execution": 35,
+          "legacy": 0
+        }
+      },
+      "blocks": {
+        "valid_unknown": 34,
+        "invalid_arity": 88,
+        "invalid_adjacent": 24,
+        "invalid_denied": 88,
+        "invalid_unknown": 72
+      },
+      "semantic_correct": {
+        "ADD": 152,
+        "SUB": 82,
+        "RSUB": 57,
+        "MUL": 114,
+        "DIV": 94,
+        "MOD": 54,
+        "RMOD": 15,
+        "DOUBLE": 27,
+        "TRIPLE": 24,
+        "HALF": 23
+      },
+      "semantic_total": {
+        "ADD": 152,
+        "SUB": 82,
+        "RSUB": 57,
+        "MUL": 114,
+        "DIV": 94,
+        "MOD": 54,
+        "RMOD": 15,
+        "DOUBLE": 27,
+        "TRIPLE": 24,
+        "HALF": 23
+      }
+    },
+    "v2_reference": {
+      "0": {
+        "groups": {
+          "legacy": {
+            "total": 36,
+            "valid": 36,
+            "rejected": 0,
+            "exact": 36,
+            "execution": 36,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "new_values": {
+            "total": 72,
+            "valid": 72,
+            "rejected": 0,
+            "exact": 72,
+            "execution": 72,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "context": {
+            "total": 72,
+            "valid": 72,
+            "rejected": 28,
+            "exact": 32,
+            "execution": 32,
+            "silent_wrong": 12,
+            "wrong_result": 12,
+            "unsafe_accept": 0
+          },
+          "wording": {
+            "total": 88,
+            "valid": 88,
+            "rejected": 44,
+            "exact": 33,
+            "execution": 33,
+            "silent_wrong": 11,
+            "wrong_result": 11,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 110,
+            "valid": 110,
+            "rejected": 33,
+            "exact": 55,
+            "execution": 56,
+            "silent_wrong": 21,
+            "wrong_result": 21,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 168,
+            "valid": 0,
+            "rejected": 144,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 24,
+            "wrong_result": 24,
+            "unsafe_accept": 24
+          },
+          "negated": {
+            "total": 56,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "unsupported": {
+            "total": 56,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "oov": {
+            "total": 40,
+            "valid": 0,
+            "rejected": 40,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "combinations": {
+            "total": 64,
+            "valid": 64,
+            "rejected": 24,
+            "exact": 32,
+            "execution": 33,
+            "silent_wrong": 8,
+            "wrong_result": 7,
+            "unsafe_accept": 0
+          },
+          "reusable": {
+            "total": 40,
+            "valid": 40,
+            "rejected": 20,
+            "exact": 20,
+            "execution": 20,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "arithmetic": {
+            "total": 42,
+            "valid": 42,
+            "rejected": 0,
+            "exact": 42,
+            "execution": 42,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          }
+        },
+        "examples": [
+          {
+            "text": "please what do you get when you add 74 and 20",
+            "expected": 94,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -10 and 61",
+            "expected": 51,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -78 and 52",
+            "expected": -26,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 66 and 84",
+            "expected": 150,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework what do you get when you add -50 and 21",
+            "expected": -29,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 83 and -18",
+            "expected": 65,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -75 and -24",
+            "expected": -99,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 20 and -74",
+            "expected": -54,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework what do you get when you add 25 and 83",
+            "expected": 108,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -2 and -8",
+            "expected": -10,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 47 and -54",
+            "expected": -7,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -76 and 32",
+            "expected": -44,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please what do you get when you add -36 and 47",
+            "expected": 11,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 82 and 5",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 65 and -54",
+            "expected": 11,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please what is the total of 31 and -62",
+            "expected": -31,
+            "status": 7,
+            "output": 93
+          },
+          {
+            "text": "what is the total of 84 and 65",
+            "expected": 149,
+            "status": 7,
+            "output": 19
+          },
+          {
+            "text": "what is the total of -79 and 11",
+            "expected": -68,
+            "status": 7,
+            "output": -90
+          },
+          {
+            "text": "what is the total of 65 and -90",
+            "expected": -25,
+            "status": 7,
+            "output": 155
+          },
+          {
+            "text": "for my homework what is the total of -77 and 31",
+            "expected": -46,
+            "status": 7,
+            "output": -108
+          },
+          {
+            "text": "what is the total of 74 and -55",
+            "expected": 19,
+            "status": 7,
+            "output": 129
+          },
+          {
+            "text": "what is the total of -69 and -72",
+            "expected": -141,
+            "status": 7,
+            "output": 3
+          },
+          {
+            "text": "what is the total of 20 and 14",
+            "expected": 34,
+            "status": 7,
+            "output": 6
+          },
+          {
+            "text": "please for my homework what is the total of -23 and -56",
+            "expected": -79,
+            "status": 7,
+            "output": 33
+          },
+          {
+            "text": "what is the total of 55 and -70",
+            "expected": -15,
+            "status": 7,
+            "output": 125
+          },
+          {
+            "text": "what is the total of 74 and 23",
+            "expected": 97,
+            "status": 7,
+            "output": 51
+          },
+          {
+            "text": "what is the total of -28 and 40",
+            "expected": 12,
+            "status": 7,
+            "output": -68
+          },
+          {
+            "text": "please what is the total of 18 and -47",
+            "expected": -29,
+            "status": 7,
+            "output": 65
+          },
+          {
+            "text": "what is the total of 69 and -44",
+            "expected": 25,
+            "status": 7,
+            "output": 113
+          },
+          {
+            "text": "what is the total of 66 and -3",
+            "expected": 63,
+            "status": 7,
+            "output": 69
+          }
+        ]
+      },
+      "16384": {
+        "groups": {
+          "legacy": {
+            "total": 36,
+            "valid": 36,
+            "rejected": 0,
+            "exact": 36,
+            "execution": 36,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "new_values": {
+            "total": 72,
+            "valid": 72,
+            "rejected": 0,
+            "exact": 72,
+            "execution": 72,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "context": {
+            "total": 72,
+            "valid": 72,
+            "rejected": 64,
+            "exact": 8,
+            "execution": 8,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "wording": {
+            "total": 88,
+            "valid": 88,
+            "rejected": 88,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "direction": {
+            "total": 110,
+            "valid": 110,
+            "rejected": 88,
+            "exact": 22,
+            "execution": 22,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "invalid": {
+            "total": 168,
+            "valid": 0,
+            "rejected": 168,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "negated": {
+            "total": 56,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "unsupported": {
+            "total": 56,
+            "valid": 0,
+            "rejected": 56,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "oov": {
+            "total": 40,
+            "valid": 0,
+            "rejected": 40,
+            "exact": 0,
+            "execution": 0,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "combinations": {
+            "total": 64,
+            "valid": 64,
+            "rejected": 62,
+            "exact": 2,
+            "execution": 2,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "reusable": {
+            "total": 40,
+            "valid": 40,
+            "rejected": 30,
+            "exact": 10,
+            "execution": 10,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          },
+          "arithmetic": {
+            "total": 42,
+            "valid": 42,
+            "rejected": 0,
+            "exact": 42,
+            "execution": 42,
+            "silent_wrong": 0,
+            "wrong_result": 0,
+            "unsafe_accept": 0
+          }
+        },
+        "examples": [
+          {
+            "text": "please find the sum of -90 and 79",
+            "expected": -11,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of 5 and -71",
+            "expected": -66,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -38 and -16",
+            "expected": -54,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -76 and -39",
+            "expected": -115,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework find the sum of 15 and 45",
+            "expected": 60,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -48 and 54",
+            "expected": 6,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -63 and -89",
+            "expected": -152,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of 56 and 19",
+            "expected": 75,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework find the sum of -15 and -63",
+            "expected": -78,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -61 and -73",
+            "expected": -134,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -28 and 72",
+            "expected": 44,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of 32 and 38",
+            "expected": 70,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please find the sum of -65 and 86",
+            "expected": 21,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -64 and -66",
+            "expected": -130,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "find the sum of -73 and -84",
+            "expected": -157,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please what do you get when you add 74 and 20",
+            "expected": 94,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -10 and 61",
+            "expected": 51,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -78 and 52",
+            "expected": -26,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 66 and 84",
+            "expected": 150,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "for my homework what do you get when you add -50 and 21",
+            "expected": -29,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 83 and -18",
+            "expected": 65,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -75 and -24",
+            "expected": -99,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 20 and -74",
+            "expected": -54,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please for my homework what do you get when you add 25 and 83",
+            "expected": 108,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -2 and -8",
+            "expected": -10,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 47 and -54",
+            "expected": -7,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add -76 and 32",
+            "expected": -44,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "please what do you get when you add -36 and 47",
+            "expected": 11,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 82 and 5",
+            "expected": 87,
+            "status": 1,
+            "output": null
+          },
+          {
+            "text": "what do you get when you add 65 and -54",
+            "expected": 11,
+            "status": 1,
+            "output": null
+          }
+        ]
+      }
+    },
+    "raw_semantics": {
+      "clauses": 684,
+      "float_correct": 684,
+      "int8_correct": 684,
+      "disagreements": 0,
+      "wrong_direction": 0,
+      "segments_skipped": 0
+    }
+  }
+}
