@@ -15,7 +15,7 @@ FINAL={
 "ADD":["find {x} with {y} added to it","add up the amounts {x} and {y}","what do {x} and {y} make when combined",
        "add {x} then include {y} in the same total","augment the quantity {x} with another {y}",
        "sum together the amounts {x} and {y}","bring {x} up by {y}"],
-"SUB":["take {x} and subtract {y} from that number","by subtracting {y} from {x}~",
+"SUB":["take {x} and subtract {y} from that number","give me the result of subtracting {y} from {x}~",
        "what is {x} with {y} removed from it","diminish the amount {x} by {y}",
        "reduce the starting balance {x} by {y}","deduct an amount of {y} from {x}~"],
 "RSUB":["with {x} deducted what remains of {y}","what is left if {x} is taken away from {y}",
@@ -120,6 +120,8 @@ def partition(split,forms):
     for i,(label,form) in enumerate(pairs):
         n=dict(zip("xyz",rng.sample(range(2,49),3)))
         text,values=materialize(form,n)
+        if form.endswith("~"):
+            label={"SUB":"RSUB","RSUB":"SUB","DIV":"RDIV","RDIV":"DIV","MOD":"RMOD","RMOD":"MOD"}.get(label,label)
         group=("direction" if label in ("RSUB","RDIV","RMOD") else
                ["known_construction","morphology","unfamiliar_synonym","natural"][i%4])
         yield emit(group,form,text,(label,),values,critical=group=="direction")
@@ -171,4 +173,3 @@ if __name__=="__main__":
     with (HERE/"manifest.jsonl").open("xb") as f: f.write(raw)
     (HERE/"manifest.sha256").write_text(hashlib.sha256(raw).hexdigest()+"\n")
     print(dict(Counter((r["split"],bool(r["bytecode"])) for r in rows)))
-
