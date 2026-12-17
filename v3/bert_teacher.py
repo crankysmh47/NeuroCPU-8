@@ -2,7 +2,7 @@
 import json, time
 import torch
 from torch import nn
-from huggingface_hub import HfApi,snapshot_download
+from huggingface_hub import snapshot_download
 from transformers import AutoModel,AutoTokenizer
 from train import HERE,OUT,Model,encode,corpus,load,normalize,label,supervised,correct
 from torch.nn import functional as F
@@ -10,7 +10,7 @@ from torch.nn import functional as F
 def main():
     start=time.monotonic()
     model_id="google/bert_uncased_L-2_H-128_A-2"
-    rev=HfApi().model_info(model_id).sha
+    rev="30b0a37ccaaa32f332884b96992754e246e48c5f"
     path=snapshot_download(model_id,revision=rev,allow_patterns=["*.json","vocab.txt","model.safetensors"])
     torch.manual_seed(336)
     torch.set_num_threads(2)
