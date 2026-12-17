@@ -3,3 +3,4 @@
 *.size.txt -whitespace
 experiment/manifest.jsonl text eol=lf
 v21/*.jsonl text eol=lf
+v22/*.jsonl text eol=lf
