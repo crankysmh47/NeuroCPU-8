@@ -1,0 +1,10 @@
+{
+  "firmware_dialect": "V1 restricted arithmetic grammar",
+  "grammar_source": "core/compiler.c",
+  "research_only": ["increase x by y","take x away from y","divide x into y","find the remainder of x divided by y","triple the result","halve the result"],
+  "division": "signed truncation toward zero",
+  "remainder": "dividend-signed; quotient truncates toward zero",
+  "half": "division by 2",
+  "reject": ["ambiguous unordered differences","unsupported operations","negation","extra operands"],
+  "maximum_positions_including_cls": 24
+}
